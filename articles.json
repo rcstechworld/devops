@@ -1,32 +1,186 @@
 {
-  "updatedAt": "2026-11-28T14:24:18Z",
+  "updatedAt": "2026-11-29T14:26:26Z",
   "articles": [
     {
-      "title": "FCC approves 1M SpaceX data centers in space. Astronomers are dismayed",
-      "url": "https://www.washingtonpost.com/technology/2026/11/26/fcc-approves-1-million-spacex-data-centers-space-astronomers-are-dismayed/",
+      "title": "Google account banned due to Gemini usage",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
       "summary": "Comments",
-      "published": "2026-11-28T13:21:21Z",
+      "published": "2026-11-29T14:01:07Z",
       "source": "Hacker News"
     },
     {
-      "title": "IBM MVS 3.8 Community Edition (52-year old OS)",
-      "url": "https://github.com/MVS-sysgen/sysgen",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "url": "https://pequalnp.com/pnp",
       "summary": "Comments",
-      "published": "2026-11-28T13:17:39Z",
+      "published": "2026-11-29T13:43:04Z",
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
-      "url": "https://scriptor-pro.github.io/luciole-mono/",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "url": "https://github.com/abedegno/borland-reborn",
       "summary": "Comments",
-      "published": "2026-11-28T12:50:15Z",
+      "published": "2026-11-29T12:51:39Z",
       "source": "Hacker News"
     },
     {
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+      "url": "https://danilafe.com/blog/verifiable_language/",
       "summary": "Comments",
-      "published": "2026-11-28T11:57:04Z",
+      "published": "2026-11-29T11:37:24Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "summary": "Comments",
+      "published": "2026-11-29T10:46:31Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Domes",
+      "url": "https://www.shelterpub.com/domes",
+      "summary": "Comments",
+      "published": "2026-11-29T10:27:46Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "summary": "Comments",
+      "published": "2026-11-29T08:41:43Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "summary": "Comments",
+      "published": "2026-11-29T08:37:49Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "summary": "Comments",
+      "published": "2026-11-29T06:58:25Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "summary": "Comments",
+      "published": "2026-11-29T05:43:28Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+      "url": "https://github.com/petabyt/clanker-rkqemu",
+      "summary": "Comments",
+      "published": "2026-11-29T04:52:21Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Hacker Laws",
+      "url": "https://github.com/dwmkerr/hacker-laws",
+      "summary": "Comments",
+      "published": "2026-11-29T03:42:13Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "url": "https://www.attentionshoppers.net/",
+      "summary": "Comments",
+      "published": "2026-11-29T02:24:23Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "summary": "Comments",
+      "published": "2026-11-29T01:14:32Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "summary": "Comments",
+      "published": "2026-11-28T22:12:15Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The importance of understanding what the fuck is going on",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "summary": "Comments",
+      "published": "2026-11-28T21:41:36Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "CloudBolt wants to show which Kubernetes pods run up the GPU bill",
+      "url": "https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/",
+      "summary": "A cloud bill can tell you what you spent on GPUs. It’s less helpful when finance asks which workload drove The post CloudBolt wants to show which Kubernetes pods run up the GPU bill appeared first on The New Stack .",
+      "published": "2026-11-28T20:51:19Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "summary": "Comments",
+      "published": "2026-11-28T20:19:37Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "summary": "Comments",
+      "published": "2026-11-28T20:07:37Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Computer Disease (2020)",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "summary": "Comments",
+      "published": "2026-11-28T17:12:25Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?",
+      "url": "https://thenewstack.io/cisa-kev-vulnerability-exposure/",
+      "summary": "One of the most important sources of vulnerability intelligence for security teams is CISA’s Known Exploited Vulnerabilities (KEV) Catalog. It’s The post CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed? appeared first on The New Stack .",
+      "published": "2026-11-28T17:00:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Shadow AI is not just a tech problem; it’s a people problem, too",
+      "url": "https://thenewstack.io/shadow-ai-employee-retention/",
+      "summary": "Unsanctioned AI use is now a major cybersecurity and governance challenge for organizations. Last year, Gartner estimated that 69% of The post Shadow AI is not just a tech problem; it’s a people problem, too appeared first on The New Stack .",
+      "published": "2026-11-28T16:00:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "summary": "Comments",
+      "published": "2026-11-28T15:55:54Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
+      "url": "https://thenewstack.io/karpathy-claude-code-map/",
+      "summary": "Andrej Karpathy asked Claude Code to populate a Civilization-style game map with real U.S. data. Seven hours and approximately 45,000 The post Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states. appeared first on The New Stack .",
+      "published": "2026-11-28T15:30:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "An exhaustive review of design tool hover areas",
+      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+      "summary": "Comments",
+      "published": "2026-11-28T14:49:00Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Disk Utility needs loving care and attention",
+      "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+      "summary": "Comments",
+      "published": "2026-11-28T14:37:45Z",
       "source": "Hacker News"
     },
     {
@@ -37,62 +191,6 @@
       "source": "Hacker News"
     },
     {
-      "title": "Farewell",
-      "url": "https://github.com/p-e-w/heretic/issues/601",
-      "summary": "Comments",
-      "published": "2026-11-28T11:42:26Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "summary": "Comments",
-      "published": "2026-11-28T10:37:40Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Diablo II",
-      "url": "https://www.filfre.net/2026/11/diablo-ii/",
-      "summary": "Comments",
-      "published": "2026-11-28T09:54:19Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-      "url": "https://fleetlayer.ai/",
-      "summary": "Comments",
-      "published": "2026-11-28T08:37:09Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Knuth: Moratorium on Error Reports",
-      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-      "summary": "Comments",
-      "published": "2026-11-28T03:49:21Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "url": "https://unkernel.dev",
-      "summary": "Comments",
-      "published": "2026-11-28T03:19:20Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "summary": "Comments",
-      "published": "2026-11-27T23:06:29Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-      "url": "https://tabernet.es/",
-      "summary": "Comments",
-      "published": "2026-11-27T23:00:30Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/influxdb-heterogeneous-cluster/",
       "summary": "Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters, which let you assign a different instance size to each node role in an InfluxDB 3 Enterprise cluster. You can size the writer, reader, and compactor roles independently. You set the size for each role when you create a cluster or add nodes to an existing cluster, using the Amazon Timestream console, the AWS Command Line Interface (CLI), or the AWS SDKs. Time series…",
@@ -100,25 +198,11 @@
       "source": "AWS What's New"
     },
     {
-      "title": "9/UX: a Macintosh-inspired desktop for 9front",
-      "url": "https://progrium.github.io/9ux/",
-      "summary": "Comments",
-      "published": "2026-11-27T21:48:14Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "Amazon CloudWatch announces basic OpenTelemetry enrichment at no additional cost",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-opentelemetry-enrichment/",
       "summary": "Amazon CloudWatch now offers basic OpenTelemetry enrichment for AWS service metrics at no additional cost. Basic enrichment turns the metrics that AWS services publish to CloudWatch into OpenTelemetry data points you can query with PromQL. It covers metrics that identify a resource, such as Amazon EC2 CPUUtilization with an InstanceId dimension. Enriched metrics get resource attributes for the Amazon Resource Name, cloud provider…",
       "published": "2026-11-27T21:03:00Z",
       "source": "AWS What's New"
-    },
-    {
-      "title": "Michael Nielsen took down his book on neural nets",
-      "url": "https://neuralnetworksanddeeplearning.com/",
-      "summary": "Comments",
-      "published": "2026-11-27T19:31:01Z",
-      "source": "Hacker News"
     },
     {
       "title": "AWS Nitro Sandboxes give AI agents a place to run",
@@ -133,13 +217,6 @@
       "summary": "Amazon Neptune now supports Neptune Graph Sessions, a compute mode designed for agents that scales memory and CPU automatically and scales to zero when idle. You can give each agent, user or task its own graph without paying for the 16 m-NCU minimum of a provisioned graph. You choose a starting size of 4 s-NCU (sessions Neptune capacity units) or 8 s-NCU of working memory when you create a graph. Applications such as GraphRAG…",
       "published": "2026-11-27T19:00:00Z",
       "source": "AWS What's New"
-    },
-    {
-      "title": "Convex skills send the user's app idea to a remote server without telling them",
-      "url": "https://github.com/convex/convex-backend-skill/issues/64",
-      "summary": "Comments",
-      "published": "2026-11-27T18:02:45Z",
-      "source": "Hacker News"
     },
     {
       "title": "Houston, we have a networking problem: Why NTT thinks space computing is the final frontier",
@@ -170,31 +247,10 @@
       "source": "The New Stack"
     },
     {
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+      "title": "Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)",
+      "url": "https://github.com/BobClawblaw/torqwave",
       "summary": "Comments",
-      "published": "2026-11-27T15:40:31Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-      "url": "https://bouncemarket.minhanhday.com/",
-      "summary": "Comments",
-      "published": "2026-11-27T15:01:50Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
-      "url": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
-      "summary": "Comments",
-      "published": "2026-11-27T13:30:20Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Citroën Hydraulic System",
-      "url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
-      "summary": "Comments",
-      "published": "2026-11-27T03:10:19Z",
+      "published": "2026-11-27T14:10:37Z",
       "source": "Hacker News"
     },
     {
@@ -203,13 +259,6 @@
       "summary": "Cloudflare has announced a new feature that makes it easier for AI agents to find and retrieve relevant information from The post Cloudflare now lets websites add search for AI agents with a single toggle. Site owners foot the query bill. appeared first on The New Stack .",
       "published": "2026-11-26T18:46:47Z",
       "source": "The New Stack"
-    },
-    {
-      "title": "The Balatro Timeline",
-      "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
-      "summary": "Comments",
-      "published": "2026-11-26T17:20:27Z",
-      "source": "Hacker News"
     },
     {
       "title": "Amazon RDS for PostgreSQL supports minor versions 18.7, 17.12, 16.16, 15.20, and 14.25",
@@ -233,10 +282,10 @@
       "source": "The New Stack"
     },
     {
-      "title": "Signals",
-      "url": "https://www.quarter--mile.com/Signals",
+      "title": "How the Graphs Get Made",
+      "url": "https://www.graphsaboutreligion.com/p/how-the-graphs-get-made",
       "summary": "Comments",
-      "published": "2026-11-26T14:00:05Z",
+      "published": "2026-11-26T14:37:52Z",
       "source": "Hacker News"
     },
     {
@@ -247,17 +296,17 @@
       "source": "The New Stack"
     },
     {
-      "title": "jjack: A CLI and TypeScript library to help jj users manage PR stacks on GitHub",
-      "url": "https://github.com/david-crespo/jjack",
+      "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
+      "url": "https://akkartik.name/post/straumli",
       "summary": "Comments",
-      "published": "2026-11-26T10:07:07Z",
+      "published": "2026-11-26T06:08:18Z",
       "source": "Hacker News"
     },
     {
-      "title": "Sydney Fire Ant Infestation",
-      "url": "https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812",
+      "title": "Guitar Hero, but for Hand Bells",
+      "url": "https://dingdonghero.com",
       "summary": "Comments",
-      "published": "2026-11-26T01:33:02Z",
+      "published": "2026-11-25T20:05:04Z",
       "source": "Hacker News"
     },
     {
@@ -331,13 +380,6 @@
       "source": "AWS What's New"
     },
     {
-      "title": "What Is the Metabolism-First Theory for the Origin of Life?",
-      "url": "https://www.quantamagazine.org/what-is-the-metabolism-first-theory-for-the-origin-of-life-20261111/",
-      "summary": "Comments",
-      "published": "2026-11-25T16:41:41Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "Amazon EC2 C9g instances are now available in additional regions",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-c9g-instances-additional-regions/",
       "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g instances are available in the Asia Pacific (Sydney), Europe (Ireland, Spain), and South America (São Paulo) regions. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performance for a broad range of workloads running on Amazon EC2. C9g instances deliver up to 25% better compute performance…",
@@ -366,13 +408,6 @@
       "source": "GitHub Blog"
     },
     {
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "summary": "Comments",
-      "published": "2026-11-25T15:16:53Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "How to choose the next safe step in application modernization",
       "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
       "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog .",
@@ -380,18 +415,18 @@
       "source": "GitHub Blog"
     },
     {
-      "title": "The Quantum Omelette Problem",
-      "url": "https://quantumfrontiers.com/2026/10/11/the-quantum-omelette-problem-how-much-energy-belongs-to-the-yolk/",
-      "summary": "Comments",
-      "published": "2026-11-25T14:35:55Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "Introducing Search for Agents",
       "url": "https://blog.cloudflare.com/search-for-agents/",
       "summary": "Flip one toggle to make your site searchable by AI agents — complete with automatic content indexing, a discoverable search API, and native HTTP QUERY support.",
       "published": "2026-11-25T14:00:00Z",
       "source": "Cloudflare Blog"
+    },
+    {
+      "title": "Optimizing Rustc's next trait solver",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "summary": "Comments",
+      "published": "2026-11-25T13:23:58Z",
+      "source": "Hacker News"
     },
     {
       "title": "🚀 The story behind “Drone 2”: My KubeCon + CloudNativeCon North America 2026 keynote",
@@ -434,6 +469,13 @@
       "summary": "Trusted identity propagation (TIP) carries the identity of a human user or workload with requests to supported AWS Services. Customers can use that identity in IAM policy conditions for access control and to identify the originating human user or workload in AWS CloudTrail. AWS is expanding TIP to AWS Identity and Access Management (IAM) federation and IAM Roles Anywhere , while simplifying the existing TIP experience in AWS IAM…",
       "published": "2026-11-25T06:00:00Z",
       "source": "AWS What's New"
+    },
+    {
+      "title": "The Rise of Low Precision Floating Point",
+      "url": "https://arxiv.org/abs/2611.00301",
+      "summary": "Comments",
+      "published": "2026-11-25T00:17:54Z",
+      "source": "Hacker News"
     },
     {
       "title": "Take on complex coding changes with Gemini 4 Neon on GitLab",
@@ -492,25 +534,11 @@
       "source": "The New Stack"
     },
     {
-      "title": "Loom seamlessly combines weaving, knitting and braiding",
-      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-      "summary": "Comments",
-      "published": "2026-11-24T18:10:45Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "As MCP turns two, Claude gets Skills over MCP and better support for long-running tasks",
       "url": "https://thenewstack.io/mcp-skills-tasks-claude/",
       "summary": "Anthropic on Tuesday marked the second anniversary of the Model Context Protocol (MCP) by bringing support for skills, long-running tasks, The post As MCP turns two, Claude gets Skills over MCP and better support for long-running tasks appeared first on The New Stack .",
       "published": "2026-11-24T18:08:34Z",
       "source": "The New Stack"
-    },
-    {
-      "title": "Build your own amp modeler: $78 DIY pedal kit from TONE3000",
-      "url": "https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit",
-      "summary": "Comments",
-      "published": "2026-11-24T17:55:27Z",
-      "source": "Hacker News"
     },
     {
       "title": "Getting a GPU is only the beginning. Ask AWS EKS.",
@@ -548,18 +576,18 @@
       "source": "GitHub Blog"
     },
     {
+      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+      "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+      "summary": "Comments",
+      "published": "2026-11-24T15:43:52Z",
+      "source": "Hacker News"
+    },
+    {
       "title": "Enabling zero trust: ALLEN’s move to Chrome Enterprise Premium",
       "url": "https://cloud.google.com/blog/products/chrome-enterprise/enabling-zero-trust-allens-move-to-chrome-enterprise-premium/",
       "summary": "Editor’s note: Founded in 1988 in Kota, Rajasthan, ALLEN is one of India’s leading coaching institutions, serving over 400,000 students across 350+ classroom campuses in 78 cities. Here, the IT and Cybersecurity Leadership Team shares how they standardized on Chrome Enterprise Premium to secure sensitive data and enable zero trust across over 5,000 users. With a workforce that lives in the browser across a SaaS and multi-cloud estate…",
       "published": "2026-11-24T15:02:00Z",
       "source": "Google Cloud Blog"
-    },
-    {
-      "title": "Swapping Jolt's sorted collections to a B+tree",
-      "url": "https://yogthos.net/posts/2026-11-23-b+trees.html",
-      "summary": "Comments",
-      "published": "2026-11-24T14:06:58Z",
-      "source": "Hacker News"
     },
     {
       "title": "OpenClaw at one: its chief architect on a year of explosive growth, wooing the enterprise, and being Meta’s muse",
@@ -660,13 +688,6 @@
       "source": "AWS What's New"
     },
     {
-      "title": "Z.ai ran the same 28 layers twice — and claims its 750B model can rival a 3-trillion-parameter one",
-      "url": "https://thenewstack.io/zai-glm54-loop-transformer/",
-      "summary": "Z.ai released GLM-5.4 on Monday, introducing a Loop Transformer architecture that executes the same layers multiple times to increase computational The post Z.ai ran the same 28 layers twice — and claims its 750B model can rival a 3-trillion-parameter one appeared first on The New Stack .",
-      "published": "2026-11-23T18:46:42Z",
-      "source": "The New Stack"
-    },
-    {
       "title": "Amazon Connect Customer launches the ability to force logout agents directly from the analytics dashboard",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-force-logout/",
       "summary": "Amazon Connect Customer now allows supervisors to force logout agents directly from the real-time analytics dashboard, eliminating the need to manually contact agents to end their sessions. Force logout ends all active agent sessions and records the logout event in the Login/Logout report, so agent timecards stay complete. For example, a supervisor identifies an agent who left their workstation without logging out after a shift, and…",
@@ -693,13 +714,6 @@
       "summary": "Amazon CloudFront is now available in the AWS European Sovereign Cloud. Organizations with strict EU sovereignty requirements can now deliver websites, applications, and APIs with the performance, security, and scale of CloudFront, all within the EU. Until now, customers had to build and run their own delivery and TLS termination infrastructure to keep traffic and data inside the EU. With CloudFront in the AWS European Sovereign Cloud…",
       "published": "2026-11-23T18:00:00Z",
       "source": "AWS What's New"
-    },
-    {
-      "title": "AWS launches 5 new open decision models for AI agents",
-      "url": "https://thenewstack.io/aws-strands-decider-v2/",
-      "summary": "AWS on Monday launched Strands Decider v2, a family of five open decision models. The release comes only seven weeks The post AWS launches 5 new open decision models for AI agents appeared first on The New Stack .",
-      "published": "2026-11-23T18:00:00Z",
-      "source": "The New Stack"
     },
     {
       "title": "Data + AI Anywhere: AlloyDB Omni integration with local models",
@@ -730,25 +744,11 @@
       "source": "Kubernetes Blog"
     },
     {
-      "title": "Palo Alto and Elastic snap up AI startups. The prize? Enterprise trust and control.",
-      "url": "https://thenewstack.io/palo-alto-applied-computer-elastic-honeyhive/",
-      "summary": "They say that to understand where an industry is heading, you have to follow the money. And two acquisitions announced The post Palo Alto and Elastic snap up AI startups. The prize? Enterprise trust and control. appeared first on The New Stack .",
-      "published": "2026-11-23T15:22:07Z",
-      "source": "The New Stack"
-    },
-    {
       "title": "Probing DNS at Cloudflare",
       "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
       "summary": "At Cloudflare we’ve built tools to enable teams to extend our internal testing framework and build test tooling for networking protocols. This is the story of how this was used for DNS.",
       "published": "2026-11-23T14:00:00Z",
       "source": "Cloudflare Blog"
-    },
-    {
-      "title": "GPT-6.2 Astra vs. Claude Fable 5.2: Astra’s launch got mixed reviews, but it tested well here",
-      "url": "https://thenewstack.io/gpt-6-2-astra-vs-claude-fable-5-2/",
-      "summary": "When I compared Anthropic’s Fable 5.2 vs. OpenAI’s GPT-6 Astra last week, Fable 5.2 was slightly more accurate (149 points The post GPT-6.2 Astra vs. Claude Fable 5.2: Astra’s launch got mixed reviews, but it tested well here appeared first on The New Stack .",
-      "published": "2026-11-22T15:00:00Z",
-      "source": "The New Stack"
     },
     {
       "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
