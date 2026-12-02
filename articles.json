@@ -1,12 +1,642 @@
 {
-  "updatedAt": "2026-11-30T17:13:51Z",
+  "updatedAt": "2026-12-02T00:05:35Z",
   "articles": [
+    {
+      "title": "Tell HN: Warren Buffet Dies at 96",
+      "url": "https://news.ycombinator.com/item?id=50722441",
+      "summary": "Comments",
+      "published": "2026-12-01T23:16:22Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Warren Buffett has died",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "summary": "Comments",
+      "published": "2026-12-01T23:04:12Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The Moat Is Sinking",
+      "url": "https://sharamp.com/personal/moat/",
+      "summary": "Comments",
+      "published": "2026-12-01T22:15:36Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "“There is no scalable way to find them all”: AWS Continuum wants to illuminate agent security blind spots",
+      "url": "https://thenewstack.io/aws-continuum-agent-security-blindspots/",
+      "summary": "In mathematics, a continuum is a theory or model that defines and guarantees a gradual transition from one condition to The post “There is no scalable way to find them all”: AWS Continuum wants to illuminate agent security blind spots appeared first on The New Stack .",
+      "published": "2026-12-01T21:27:12Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "summary": "Comments",
+      "published": "2026-12-01T21:20:01Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Jovial J73 Compiler",
+      "url": "https://github.com/Zaneham/jovial-compiler",
+      "summary": "Comments",
+      "published": "2026-12-01T21:15:48Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The cost of a story, and how it’s gone since we removed the paywall",
+      "url": "https://www.sltrib.com/annual-report-2026/",
+      "summary": "Comments",
+      "published": "2026-12-01T21:14:21Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "GTA 6 and the weaponization of copyright",
+      "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+      "summary": "Comments",
+      "published": "2026-12-01T21:01:18Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Unnatural Maths",
+      "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+      "summary": "Comments",
+      "published": "2026-12-01T21:00:51Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Google tried to wall off its coding agent, Antigravity. Developers had other plans.",
+      "url": "https://thenewstack.io/google-antigravity-orchestration-terms/",
+      "summary": "Google has revised its Antigravity terms of service after developers pushed back against restrictions on third-party agent orchestration. Developers can The post Google tried to wall off its coding agent, Antigravity. Developers had other plans. appeared first on The New Stack .",
+      "published": "2026-12-01T20:58:30Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "summary": "Comments",
+      "published": "2026-12-01T20:39:45Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "SpaceX folds Cursor into Grok Build, touting speed and model choice. Where OpenAI fits remains unclear.",
+      "url": "https://thenewstack.io/spacex-cursor-grok-build/",
+      "summary": "Cursor, one of the most prominent players in AI coding, is no more — in name, at least. After mounting The post SpaceX folds Cursor into Grok Build, touting speed and model choice. Where OpenAI fits remains unclear. appeared first on The New Stack .",
+      "published": "2026-12-01T20:32:47Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+      "summary": "Comments",
+      "published": "2026-12-01T20:30:45Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "GitHub now has 1.4 million AGENTS.md files — and AI agents are rewriting their own rules",
+      "url": "https://thenewstack.io/agents-md-instruction-files/",
+      "summary": "Coding agents are helping rewrite the repository instructions that govern their behavior, raising concerns about how developers review and enforce The post GitHub now has 1.4 million AGENTS.md files — and AI agents are rewriting their own rules appeared first on The New Stack .",
+      "published": "2026-12-01T19:12:16Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "ATProto's private data protocol is now in beta",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "summary": "Comments",
+      "published": "2026-12-01T19:07:37Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Google Cloud Next 2027 registration is officially open",
+      "url": "https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open/",
+      "summary": "Google Cloud Next is heading back to Mandalay Bay Convention Center on April 13–15, 2027, and registration is live . If you lock in your ticket before January 28, 2027, you can get it for $1,099 USD, and get the earliest access to available hotels. With agentic transformation on practically every organization’s plan right now, Next is where you get the tools and skills to make it happen. Whether your laptop is already running out of…",
+      "published": "2026-12-01T18:30:00Z",
+      "source": "Google Cloud Blog"
+    },
+    {
+      "title": "Bridging the hybrid gap: How Broadcom and Kubernetes are tackling workload portability",
+      "url": "https://thenewstack.io/kubernetes-workload-portability-vmware/",
+      "summary": "A major airline wanted developers to have the same experience deploying to Amazon EKS in the cloud and to VMware’s The post Bridging the hybrid gap: How Broadcom and Kubernetes are tackling workload portability appeared first on The New Stack .",
+      "published": "2026-12-01T18:15:52Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "summary": "Comments",
+      "published": "2026-12-01T18:05:55Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "summary": "Comments",
+      "published": "2026-12-01T17:52:30Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "AWS launches Ergo, a 1.1T open-weights model built to take on Kimi and DeepSeek",
+      "url": "https://thenewstack.io/aws-ergo-model/",
+      "summary": "At its annual re:Invent conference on Tuesday, AWS launched Ergo, a new 1.1-trillion-parameter frontier-level open-weights model that, at least in The post AWS launches Ergo, a 1.1T open-weights model built to take on Kimi and DeepSeek appeared first on The New Stack .",
+      "published": "2026-12-01T17:45:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Michael Caine has died",
+      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "summary": "Comments",
+      "published": "2026-12-01T17:09:12Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "summary": "Comments",
+      "published": "2026-12-01T17:06:27Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
+      "summary": "Today, the managed agent harness in AgentCore supports Ergo from Amazon, on Bedrock. Ergo is a fast, cost effective open weight reasoning model built for software engineering and agentic work. Developers can set amazon.ergo-1.0 as a harness default or switch to it for a single invocation, even mid-session, and the conversation keeps its context with no change to agent logic. The harness calls Ergo through the Amazon Bedrock Converse…",
+      "published": "2026-12-01T17:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "Process your PDFs for scalable search and analytics with BigQuery document AI",
+      "url": "https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/",
+      "summary": "You can now build an end-to-end retrieval-augmented generation and document analytics pipeline over complex PDFs and documents in BigQuery using standard SQL. By combining layout-aware document parsing and chunking, background vector maintenance in autonomous embedding tables, and natural-language retrieval, you can turn raw files from Google Cloud Storage into searchable, analytics-ready tables that join directly with your structured…",
+      "published": "2026-12-01T17:00:00Z",
+      "source": "Google Cloud Blog"
+    },
+    {
+      "title": "From borderless data to borderless context: context engineering for cross-cloud agents",
+      "url": "https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context/",
+      "summary": "In our previous post, Cross-cloud conversational analytics made simple with open standards , we showed how Google Cloud's borderless Lakehouse lets you query Snowflake, Databricks and AWS Glue data in place from BigQuery. Once the data is reachable, the next step is to make sure that AI agents answer questions the same way your business does. We see that in many organizations, each team or domain defines its key metrics in the tools it…",
+      "published": "2026-12-01T17:00:00Z",
+      "source": "Google Cloud Blog"
+    },
+    {
+      "title": "Turn unstructured data into structured SQL insights with BigQuery AI.AGG (now GA)",
+      "url": "https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/",
+      "summary": "Since we first introduced AI.AGG() in Preview , data teams have used it to synthesize millions of rows of unstructured text and multimodal data directly in SQL, from distilling product feedback to investigating application logs. The AI.AGG() function in BigQuery recently reached general availability (GA). Alongside the GA release, we also rolled out one of the most requested capabilities from our preview users: custom structured output…",
+      "published": "2026-12-01T17:00:00Z",
+      "source": "Google Cloud Blog"
+    },
+    {
+      "title": "Customers cite 319% ROI with Gemini in Google Security Operations",
+      "url": "https://cloud.google.com/blog/products/identity-security/customers-cite-319-percent-roi-with-gemini-in-google-security-operations/",
+      "summary": "The most time-consuming part of a security investigation usually happens before anyone makes a decision. Analysts look up indicators, jump between the SIEM, EDR, and cloud consoles to piece together what happened, and then write a final report once the case closes. This work falls on teams that are already stretched thin. Two new reports look at what happens when Gemini in Google Security Operations automates that manual legwork inside…",
+      "published": "2026-12-01T17:00:00Z",
+      "source": "Google Cloud Blog"
+    },
+    {
+      "title": "Bridge app-to-network diagnostics with Network Services Monitoring",
+      "url": "https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/",
+      "summary": "When a Google Kubernetes Engine (GKE) service drops connections or hits timeouts, triage often bounces between application owners and network admins. And as workloads evolve from static microservices to sidecarless service meshes and AI agents, correlating application signals with the underlying network only gets more important. We’re announcing the preview of Network Services Monitoring , which was first announced at Google Cloud Next…",
+      "published": "2026-12-01T17:00:00Z",
+      "source": "Google Cloud Blog"
+    },
+    {
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "summary": "Comments",
+      "published": "2026-12-01T16:55:20Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "AWS is rebuilding its analytics stack for AI agents. DuckDB is at the center of it.",
+      "url": "https://thenewstack.io/aws-duckdb-athena-redshift-emr/",
+      "summary": "Amazon’s cloud computing subsidiary has announced a major overhaul of its analytics portfolio, betting that the rise of AI agents The post AWS is rebuilding its analytics stack for AI agents. DuckDB is at the center of it. appeared first on The New Stack .",
+      "published": "2026-12-01T16:30:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "AWS Greenlight proves what your AI agents can’t do",
+      "url": "https://thenewstack.io/aws-greenlight-automated-reasoning/",
+      "summary": "AWS on Tuesday launched AWS Greenlight, a new service that uses automated reasoning to prove what AI agents can and The post AWS Greenlight proves what your AI agents can’t do appeared first on The New Stack .",
+      "published": "2026-12-01T16:30:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "summary": "Comments",
+      "published": "2026-12-01T16:27:59Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/",
+      "summary": "Today, AWS announces the general availability of AWS Assurance, an AI-powered compliance service that removes the manual toil of evidence collection and helps governance, risk, and compliance (GRC) teams stay audit-ready. AWS Assurance continuously discovers resources across your AWS environment, collects evidence, and maps it to 15+ regulatory frameworks, including SOC 2, PCI DSS, NIST 800-53, and FedRAMP, across 4,000+ controls. You…",
+      "published": "2026-12-01T16:11:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "Introducing AWS Continuum for software supply chain (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
+      "summary": "Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents…",
+      "published": "2026-12-01T16:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "AWS Agent Registry now includes fleet view for centralized agent governance",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
+      "summary": "AWS Agent Registry now includes new capabilities for fleet view, which gives platform administrators one view of every agent running across their AWS organization, with risk signals, one-click quarantine and discovery policies. Registry already finds agents automatically on AgentCore runtime, as well as AgentCore gateway. Fleet view adds agents on Amazon Quick, Amazon EKS and AWS DevOps Agent. To declare an EKS agent, teams add a…",
+      "published": "2026-12-01T16:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "Amazon Bedrock AgentCore runtime now supports Strands Box",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
+      "summary": "Today, Amazon Bedrock AgentCore runtime announces support for Strands Box, the open source sandbox that confines AI agents and governs their actions with policies written in Dogwood, an open source policy language for agents. Until now, running Strands Box in the cloud meant packaging it yourself and setting up the AWS resources by hand. With the AgentCore CLI, you can create an agent project that runs in a Box from the start, test it…",
+      "published": "2026-12-01T16:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+      "summary": "Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike traditional applications, AI agents dynamically select models, invoke tools, and execute multi-step workflows, making costs difficult to predict. AgentCore now provides near-real-time cost estimates across agents, sessions, and AWS accounts, helping…",
+      "published": "2026-12-01T16:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+      "summary": "Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while…",
+      "published": "2026-12-01T16:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+      "summary": "Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with…",
+      "published": "2026-12-01T16:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol & GPT-6 Luna from OpenAI are now available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/",
+      "summary": "Starting today, eligible customers can access Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol and Daybreak Blue: GPT-6 Luna from OpenAI on Amazon Bedrock. All three models are part of Daybreak, the cyber defense initiative from OpenAI that gives defenders governed access to frontier AI for cybersecurity work. Daybreak Blue provides GPT-6 Sol and GPT-6 Luna with safeguards tailored for authorized defensive security work…",
+      "published": "2026-12-01T16:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/",
+      "summary": "Today, AWS announces third-party guardrails for Amazon Bedrock AgentCore, a new capability in AgentCore policy, in general availability. It lets organizations building AI agents apply security checks from providers they already use. AgentCore then makes consistent allow or deny decisions before selected agent actions proceed. Customers can use guardrails from Check Point Lakera Guard, Netskope AI Guardrails, Rubrik Agent Cloud…",
+      "published": "2026-12-01T16:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "Context is the new schema: Why shared meaning is an engineering problem now.",
+      "url": "https://thenewstack.io/context-is-new-schema/",
+      "summary": "AI agents rarely fail because the data is malformed. They fail because the same word means different things in different The post Context is the new schema: Why shared meaning is an engineering problem now. appeared first on The New Stack .",
+      "published": "2026-12-01T16:00:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Cryptopocalypse",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "summary": "Comments",
+      "published": "2026-12-01T15:37:49Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Service-affiliated operating mode is now generally available for AWS Private CA",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-service-affiliated-mode/",
+      "summary": "AWS Private Certificate Authority (AWS Private CA) announces the general availability of a service-affiliated operating mode for certificate authorities (CAs). A service-affiliated CA is a private CA in your account that only a single AWS service can request certificates from, and only for the resources that the CA is associated with. At launch, you can use a service-affiliated CA with AWS IAM for agents, now in preview, to issue…",
+      "published": "2026-12-01T15:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "AI can find open-source vulnerabilities. Fixing them is another matter.",
+      "url": "https://thenewstack.io/broadcom-ai-vulnerability-remediation/",
+      "summary": "Artificial intelligence has made finding software vulnerabilities considerably easier. Fixing them is another matter, as Broadcom discovered when it began The post AI can find open-source vulnerabilities. Fixing them is another matter. appeared first on The New Stack .",
+      "published": "2026-12-01T15:00:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Amazon Athena powered by DuckDB, now available in preview",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb",
+      "summary": "Amazon Athena powered by DuckDB, now in preview, brings the speed and simplicity of DuckDB, the open-source analytical database, to Athena’s serverless, fully managed query service. Queries now run up to 2x faster and cost up to 50% less on large datasets compared to Athena version 3. Athena can spread a single query across many nodes, returning results in seconds on tens of terabytes of data. AI agents often run many exploratory…",
+      "published": "2026-12-01T14:59:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "Deployment throughput shows where AI coding gains stall",
+      "url": "https://thenewstack.io/deployment-throughput-shows-where-ai-coding-gains-stall/",
+      "summary": "Despite the introduction and evolution of AI assistants and agents, deployment rates remained flat through 2024 and 2025. However, in The post Deployment throughput shows where AI coding gains stall appeared first on The New Stack .",
+      "published": "2026-12-01T14:44:18Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "url": "https://hugo0.com/micromorts",
+      "summary": "Comments",
+      "published": "2026-12-01T14:13:59Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The invention of the supermarket",
+      "url": "https://www.worksinprogress.news/p/the-invention-of-the-supermarket",
+      "summary": "Comments",
+      "published": "2026-12-01T14:08:49Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Announcing Docker VMM GA",
+      "url": "https://www.docker.com/blog/announcing-docker-vmm-ga/",
+      "summary": "Docker VMM is now generally available in Docker Desktop 4.101 for macOS, Windows (x86), and Linux, with faster file access and memory returned after jobs.",
+      "published": "2026-12-01T14:07:23Z",
+      "source": "Docker Blog"
+    },
+    {
+      "title": "Amazon Redshift Serverless now lets you run SQL within seconds with no setup",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/",
+      "summary": "Amazon Redshift now offers a new Amazon Redshift Serverless express configuration experience that lets you start running SQL on your data in about 2 seconds, with no compute or networking setup required. Through a service-managed regional endpoint, you can query data registered in the AWS Glue Data Catalog , including Redshift Managed Storage registered through Amazon Redshift federated permissions , Amazon S3 Tables , and Amazon S3…",
+      "published": "2026-12-01T14:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "Runpod can now manage the GPUs you already own",
+      "url": "https://thenewstack.io/runpod-hybrid-cloud-gpus/",
+      "summary": "Runpod on Tuesday launched Runpod Hybrid Cloud, which brings the GPUs a company already owns or rents under Runpod’s orchestration The post Runpod can now manage the GPUs you already own appeared first on The New Stack .",
+      "published": "2026-12-01T14:00:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "My team kept hiring for a year. We didn’t hire a single junior engineer.",
+      "url": "https://thenewstack.io/ai-agents-junior-engineers/",
+      "summary": "I’ve been on the same team for a year. In that time, we’ve hired steadily and never once brought on The post My team kept hiring for a year. We didn’t hire a single junior engineer. appeared first on The New Stack .",
+      "published": "2026-12-01T14:00:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Amazon Redshift extension for DuckDB brings warehouse scale to local SQL",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension/",
+      "summary": "Amazon Redshift now offers the Redshift extension for DuckDB , an open source extension that lets you run Amazon Redshift SQL from a local DuckDB session. Query results come back as DuckDB relations, so you can join them with local Parquet and CSV files in the same statement. The extension works with Amazon Redshift provisioned clusters and Amazon Redshift Serverless. AI agents, applications, and analysts that use DuckDB can now run a…",
+      "published": "2026-12-01T13:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "Anthropic says Claude can get stuck following rules it made up",
+      "url": "https://thenewstack.io/claude-sabotage-ml-research/",
+      "summary": "Anthropic is pushing back against a week of viral social media posts from developers who say Claude quietly undermines AI The post Anthropic says Claude can get stuck following rules it made up appeared first on The New Stack .",
+      "published": "2026-12-01T13:00:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Baggins End",
+      "url": "https://www.bagginsend.net/",
+      "summary": "Comments",
+      "published": "2026-12-01T11:48:09Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Goals don't work. Rely on your values",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "summary": "Comments",
+      "published": "2026-12-01T11:00:09Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Building secure AI agent infrastructure with OpenShell",
+      "url": "https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell/",
+      "summary": "A rich AI ecosystem needs more than powerful models and agents. It needs a shared foundation where developers can build the security, infrastructure, and operational tools that AI applications depend on. Kubernetes gave the cloud ecosystem...",
+      "published": "2026-12-01T10:00:00Z",
+      "source": "CNCF Blog"
+    },
+    {
+      "title": "AWS announces AI cost governance in AWS Billing and Cost Management",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/",
+      "summary": "AWS Billing and Cost Management now includes AI cost governance, a free capability that shows your AI spend across Amazon Bedrock, AWS Quick, and Kiro and gives you tools to alert when spend reaches a threshold you set. AI workloads grow faster and less predictably than traditional cloud workloads, and a single request can fan out into many model invocations. With AI cost governance, you can see that spend within minutes and set…",
+      "published": "2026-12-01T08:54:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "Introducing AWS Continuum for agents (Gated Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/",
+      "summary": "Today, AWS announces the gated preview of Continuum for agents, a capability of AWS Continuum that finds the AI agents running across AWS, Microsoft Azure, and Google Cloud, including the shadow agents no one registered, and flags access that goes beyond each agent's intended job. As developers build and deploy AI agents quickly, some run inside containers or serverless functions, where they look like any other application. Security…",
+      "published": "2026-12-01T08:19:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "Introducing High-Frequency Graviton5-based Amazon EC2 X9gdz instances",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/high-frequency-graviton5-ec2-x9gdz/",
+      "summary": "AWS is announcing the preview of Amazon EC2 X9gdz instances, the fastest instances in AWS for electronic design automation (EDA) workloads and the highest-frequency Graviton-based instances available. X9gdz instances are powered by a high-frequency variant of AWS Graviton5 processors and are purpose-built for workloads that demand high per-core performance, including EDA, relational databases, real-time analytics, and simulation…",
+      "published": "2026-12-01T08:08:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "AWS Quick Now Consumes Agent Context from AWS Context",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-in-aws-quick/",
+      "summary": "AWS Quick can now consume agent context from AWS Context, enhancing agentic interactions in Quick with all of your enterprise knowledge. Most organizations use their own terms, phrases, and acronyms that are scattered across internal resources and not known to foundation AI models. AWS Context is a service that builds a live, governed context layer from your enterprise data estate for every agent to understand the business and make…",
+      "published": "2026-12-01T08:07:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/",
+      "summary": "Today, AWS announces that AWS Continuum for code vulnerabilities integrates with OpenAI Daybreak. Continuum validates and prioritizes Daybreak findings against your AWS environment, so developers can fix the vulnerabilities that matter without leaving Codex. A vulnerability can be unreachable in one deployment while it can expose customer data in another, depending on network exposure and access permissions. Without environment…",
+      "published": "2026-12-01T08:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "AWS Greenlight (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview",
+      "summary": "Today, AWS announced the preview of AWS Greenlight, a new automated reasoning service that keeps your agent within bounds and on task, so you can trust it with complex work. It's for builders who want their agents to do more without a person approving every step. The rules an agent needs are spread across regulations, procedures, and your experts' knowledge. Greenlight drafts them for you to review, infers the ones no one wrote down…",
+      "published": "2026-12-01T08:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "AWS Context is now generally available",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+      "summary": "Today, AWS announces the general availability of AWS Context, a new service that gives your agents a shared understanding of how your business works, so they provide answers and actions you can validate and rely on. AWS Context connects to your data and knowledge where they already live, including AWS Glue Data Catalog, Amazon S3, Amazon Redshift, Amazon Aurora, Amazon RDS, Amazon DynamoDB, SharePoint, Google Drive, Confluence…",
+      "published": "2026-12-01T08:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "Amazon Bedrock Gateway and smart routing are now available in gated preview",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
+      "summary": "Amazon Bedrock Gateway is a fully managed capability that helps organizations control model access, enforce spending limits, and monitor inference across Amazon Bedrock and supported external model providers. Smart routing in Amazon Bedrock sends each request to the best-fit model, so you pay for the intelligence each task needs. With Amazon Bedrock Gateway, you connect your identity provider, such as Okta or Microsoft Entra ID, or use…",
+      "published": "2026-12-01T08:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "Amazon EKS announces support for agent and workload identity (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-supports-iam-for-agents-preview/",
+      "summary": "Today, Amazon Elastic Kubernetes Service (Amazon EKS) announces support for agent and workload identity from AWS Identity and Access Management (IAM) , in preview. An IAM role controls what a pod can access in AWS. Now Amazon EKS Pod Identity also gives each agent or workload its own verifiable identity. That identity stays with the workload regardless of which role it uses. So you can grant access to a specific workload and audit its…",
+      "published": "2026-12-01T08:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "Introducing AWS Continuum web app (Gated Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-web-app-gated-preview/",
+      "summary": "Today, AWS announces the gated preview of the AWS Continuum web app, a unified agentic experience that brings your security findings and Continuum actions together. It gives security teams one interface to engage with Continuum, investigate security findings, and respond to security issues across their Continuum capabilities. Security teams can understand and act on risk in one place, without switching between tools. With the Continuum…",
+      "published": "2026-12-01T08:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "​​​​Amazon EC2 M6 and Amazon EC2 M5 Pro Mac instances now in preview​​​",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m6-m5-pro-mac-preview/",
+      "summary": "​​​​​​​Amazon EC2 M6 and Amazon EC2 M5 Pro Mac instances are now available in preview for iOS and macOS developers. These instances, built on Apple M6 and M5 Pro chips, deliver performance improvements for application builds, testing, CI/CD pipelines, and AI coding agents.​​​​​​ ​​​​​​​​​​Amazon EC2 M6 Mac instances are powered by the Apple M6 chip with a 12-core CPU, 12-core GPU, and 32GB of unified memory, offering up to 34% better…",
+      "published": "2026-12-01T08:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances are now generally available",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+      "summary": "Today, AWS announces the general availability of Amazon Elastic Compute Cloud (Amazon EC2) P7-VeraRubin UltraServers, accelerated by NVIDIA Vera Rubin NVL72, and Amazon EC2 P7-Rubin instances, accelerated by NVIDIA Rubin GPUs. Together, they offer the highest GPU performance in Amazon EC2 for AI training and inference. Each P7-VeraRubin UltraServer connects 72 NVIDIA Rubin GPUs in a single NVLink domain, delivering 2.3x the GPU compute…",
+      "published": "2026-12-01T08:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+      "summary": "Today, AWS Identity and Access Management (IAM) announces support for verifiable AI agent and workload identities, now in preview. Each agent or workload (a non-human caller, such as an application, service, or automated workflow) gets its own identity that builds on your existing IAM roles. The role defines what it can do. The identity shows exactly which agent made each request. You can reference the identity in IAM policies and…",
+      "published": "2026-12-01T08:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "​Introducing AWS Continuum for threats (Gated Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/",
+      "summary": "​Today, AWS announces the gated preview of Continuum for threats, a capability of AWS Continuum that autonomously detects, investigates, and responds to threats in your AWS environment. It combines security findings with your infrastructure context to deliver high-fidelity detections, investigate them, and recommend or take response actions within the guardrails you define. Security teams can confirm which threats are real and respond…",
+      "published": "2026-12-01T08:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "Introducing storage-optimized Amazon EC2 I9g and I9ge instances",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-i9g-and-i9ge-instances/",
+      "summary": "Announcing the general availability of Amazon EC2 I9g and I9ge, the next generation of storage optimized instances powered by AWS Graviton5 processors and 3rd generation AWS Nitro SSDs. Both I9g and I9ge instances offer up to 25% better compute performance over prior generation storage optimized instances. I9g instances deliver up to 45TB of NVMe storage, the highest compute and storage performance per TB among storage optimized…",
+      "published": "2026-12-01T08:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "AWS Continuum for penetration testing: continuous penetration testing and threat modeling now generally available",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-continuous-pentest-ga/",
+      "summary": "AWS Continuum for penetration testing, formerly AWS Security Agent, now offers continuous penetration testing and threat modeling as generally available. Both capabilities were previously in preview. A new console experience for Continuum for penetration testing is now available in the AWS Continuum console alongside other capabilities like Continuum for code vulnerabilities. Teams can identify and address vulnerabilities earlier in…",
+      "published": "2026-12-01T08:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "AWS announces preview of AWS Credential Daemon for on-host credentials management",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-credential-daemon/",
+      "summary": "AWS announces the preview of AWS Credential Daemon (credsd) , a new open-source local credential manager that securely seals AWS credentials and third-party secrets under a hardware-backed key in your machine's keystore instead of writing them to plaintext files on disk. With this release, the AWS CLI (in preview) can now securely store your credentials in the daemon, refreshing sessions in the background and vending temporary security…",
+      "published": "2026-12-01T08:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "Amazon EC2 C9gn instances powered by AWS Graviton5 now in preview",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9gn-instances-preview/",
+      "summary": "​​Starting today, new network-optimized Amazon Elastic Compute Cloud (Amazon EC2) C9gn instances, powered by AWS Graviton5 processors, are available in preview. AWS Graviton5 processors are custom designed by AWS to provide the best price performance for workloads in Amazon EC2. C9gn instances are the first EC2 compute instances to feature AWS Nitro v7 Cards, the next generation of AWS networking technology. They offer up to 600 Gbps…",
+      "published": "2026-12-01T08:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "Introducing memory-optimized Amazon EC2 X9g and X9gd instances",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/memory-optimized-ec2-x9g-x9gd-instances/",
+      "summary": "AWS is announcing the general availability of new memory-optimized Amazon EC2 X9g and X9gd instances. X9g and X9gd instances are powered by AWS Graviton5 processors that deliver up to 25% better compute performance than prior generation Graviton4-based X8g instances. They are ideal for memory-intensive workloads including real-time data analytics, in-memory databases, vector databases, high-performance relational databases, and…",
+      "published": "2026-12-01T08:00:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "Amazon CloudWatch Omni now includes agent experiments, agent cost, and SLOs",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2/",
+      "summary": "Amazon CloudWatch Omni now includes agent experiments, agent cost visibility (in preview), Service Level Objectives (SLOs). With these features, teams can catch agent quality regressions before release, understand agent costs, measure their applications' reliability goals over time, and auto-trigger investigations. With agent experiments, you test a new agent version against your datasets, score each test case with your evaluators, and…",
+      "published": "2026-12-01T08:00:00Z",
+      "source": "AWS What's New"
+    },
     {
       "title": "Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents",
       "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/",
       "summary": "Enterprise Natural Language to SQL (NL2SQL) systems have evolved from single-shot query translators into autonomous data agents. Built with frameworks like Google's Agent Development Kit (ADK) and connected to cloud data warehouses like BigQuery, these agents inspect schemas, validate queries, and synthesize answers from live data. While ADK makes it straightforward to build an NL2SQL data agent, you need metrics that are tailored to…",
       "published": "2026-12-01T03:44:00Z",
       "source": "Google Cloud Blog"
+    },
+    {
+      "title": "AWS’s Kiro Crew goes multiplayer with shared AI agent crews",
+      "url": "https://thenewstack.io/aws-kiro-crew-shared-teams/",
+      "summary": "AWS’s Kiro Crew already lets developers give work to a group of AI coding agents. But until now, it’s only The post AWS’s Kiro Crew goes multiplayer with shared AI agent crews appeared first on The New Stack .",
+      "published": "2026-12-01T03:30:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "AWS says its new tool finds the bugs the best AI models miss",
+      "url": "https://thenewstack.io/aws-c2-automated-reasoning/",
+      "summary": "AWS on Monday announced Project C2, a service that uses large language models to write mathematical proofs about code in The post AWS says its new tool finds the bugs the best AI models miss appeared first on The New Stack .",
+      "published": "2026-12-01T03:30:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "AWS once again tries to make its Amplify app platform a thing",
+      "url": "https://thenewstack.io/aws-amplify-coding-agents/",
+      "summary": "AWS is taking a third swing at Amplify, the company’s service for hosting web apps and running their backends. At The post AWS once again tries to make its Amplify app platform a thing appeared first on The New Stack .",
+      "published": "2026-12-01T03:30:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
+      "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+      "summary": "Comments",
+      "published": "2026-12-01T02:45:29Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Post-quantum cryptography is still safe",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
+      "published": "2026-12-01T01:04:14Z",
+      "source": "Cloudflare Blog"
+    },
+    {
+      "title": "From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno",
+      "url": "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/",
+      "summary": "Kubernetes has become the standard platform for running business applications, from ecommerce services to cloud-native network functions. Workloads are created, scaled and replaced every few minutes, and every container is a potential entry point for an...",
+      "published": "2026-11-30T21:25:45Z",
+      "source": "CNCF Blog"
+    },
+    {
+      "title": "Google overtook Anthropic in OpenRouter spend — for just one day",
+      "url": "https://thenewstack.io/google-overtakes-anthropic-openrouter/",
+      "summary": "Google overtook Anthropic in daily spending on OpenRouter on Sunday for the first time in 2026, following a series of The post Google overtook Anthropic in OpenRouter spend — for just one day appeared first on The New Stack .",
+      "published": "2026-11-30T19:54:24Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
+      "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with AT&T. You can now connect your data center, branch office, or colocation facility to AWS through AT&T's network. AWS Interconnect - last mile gives you managed, private, resilient connections to AWS, so you don't have to order cross-connects or configure routers. Every connection is provisioned by default across two physically diverse locations with four…",
+      "published": "2026-11-30T19:30:00Z",
+      "source": "AWS What's New"
+    },
+    {
+      "title": "Anthropic found 18,000 security holes in its own systems",
+      "url": "https://thenewstack.io/anthropic-claude-dependency-security/",
+      "summary": "Anthropic says it has found and fixed more than 18,000 security issues across its internal systems and is using Claude The post Anthropic found 18,000 security holes in its own systems appeared first on The New Stack .",
+      "published": "2026-11-30T18:14:45Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "“Our costs keep going up”: JetBrains hikes IDE prices again, by up to 38% in 16 months",
+      "url": "https://thenewstack.io/jetbrains-ide-subscription-price-hikes/",
+      "summary": "JetBrains has revealed that it’s raising its subscription prices yet again, citing inflation and rising infrastructure and service costs. The The post “Our costs keep going up”: JetBrains hikes IDE prices again, by up to 38% in 16 months appeared first on The New Stack .",
+      "published": "2026-11-30T18:11:43Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "The bill for agentic AI: Why agent-ready schemas are a cost strategy",
+      "url": "https://thenewstack.io/agent-ready-schemas-cost-strategy/",
+      "summary": "Nvidia reported a record quarter on November 17, posting $115.8 billion in revenue for its fiscal third quarter, up 103% The post The bill for agentic AI: Why agent-ready schemas are a cost strategy appeared first on The New Stack .",
+      "published": "2026-11-30T18:00:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
+      "published": "2026-11-30T17:30:00Z",
+      "source": "GitHub Blog"
     },
     {
       "title": "What’s new in AI infrastructure and orchestration in November",
@@ -23,32 +653,11 @@
       "source": "Google Cloud Blog"
     },
     {
-      "title": "Ray-Kubernetes observability: Comprehensive logs, events, and TPU traces for Ray on GKE",
-      "url": "https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces/",
-      "summary": "When a distributed Ray job fails, the first question is rarely \"what happened?\" It's \"which layer did it happen in?\" A RayActorError in your training script might be a bug in your code, a worker Pod that Kubernetes evicted, or a failing GPU on the node underneath. Answering that question has traditionally meant context-switching between the Ray Dashboard, kubectl describe , Cloud Logging, and whatever node-level tooling your platform…",
-      "published": "2026-11-30T17:00:00Z",
-      "source": "Google Cloud Blog"
-    },
-    {
       "title": "The five checks that show what your AI agent carries into its next session",
       "url": "https://thenewstack.io/five-ai-agent-memory-checks/",
       "summary": "When you build memory for an agent, useful instructions need to survive without carrying every past exchange into the next The post The five checks that show what your AI agent carries into its next session appeared first on The New Stack .",
       "published": "2026-11-30T17:00:00Z",
       "source": "The New Stack"
-    },
-    {
-      "title": "Tech Lost Its Dream Job Status",
-      "url": "https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct",
-      "summary": "Comments",
-      "published": "2026-11-30T16:37:44Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Six questions Jensen Huang will be grilled on by Congress tomorrow",
-      "url": "https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill",
-      "summary": "Comments",
-      "published": "2026-11-30T16:15:09Z",
-      "source": "Hacker News"
     },
     {
       "title": "Cloud CISO Perspectives: Security Summit 2026: A CISO's guide to machine-speed defense",
@@ -59,7 +668,7 @@
     },
     {
       "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
       "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog .",
       "published": "2026-11-30T16:00:00Z",
       "source": "GitHub Blog"
@@ -72,41 +681,6 @@
       "source": "The New Stack"
     },
     {
-      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
-      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-      "summary": "Comments",
-      "published": "2026-11-30T15:52:05Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Goldman Sachs values Stack Overflow, which Prosus acquired for $1.8B, at $50M",
-      "url": "https://twitter.com/refsrc/status/2127426272737612080",
-      "summary": "Comments",
-      "published": "2026-11-30T15:36:53Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Self-improving software is inevitable",
-      "url": "https://boristane.com/blog/self-improving-software-is-inevitable/",
-      "summary": "Comments",
-      "published": "2026-11-30T15:33:41Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
-      "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
-      "summary": "Comments",
-      "published": "2026-11-30T15:30:16Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "The TV Mahjong Game: Straight and to the Point",
-      "url": "https://nicole.express/2026/girlfriend-mode-activated.html",
-      "summary": "Comments",
-      "published": "2026-11-30T15:06:39Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "GLM-5.4 vs. Claude Sonnet 5.5: Similar results on small jobs, paid for in time and tokens",
       "url": "https://thenewstack.io/glm54-vs-sonnet55-coding/",
       "summary": "Z.ai makes a family of AI models called GLM, and it released the newest one, GLM-5.4, on November 23. Built The post GLM-5.4 vs. Claude Sonnet 5.5: Similar results on small jobs, paid for in time and tokens appeared first on The New Stack .",
@@ -114,102 +688,25 @@
       "source": "The New Stack"
     },
     {
-      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/",
       "summary": "Comments",
-      "published": "2026-11-30T13:15:32Z",
+      "published": "2026-11-30T11:52:50Z",
       "source": "Hacker News"
     },
     {
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-      "url": "https://weights-as-code.pages.dev/",
+      "title": "Ray-Kubernetes observability: Comprehensive logs, events, and TPU traces for Ray on GKE",
+      "url": "https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces/",
+      "summary": "When a distributed Ray job fails, the first question is rarely \"what happened?\" It's \"which layer did it happen in?\" A RayActorError in your training script might be a bug in your code, a worker Pod that Kubernetes evicted, or a failing GPU on the node underneath. Answering that question has traditionally meant context-switching between the Ray Dashboard, kubectl describe , Cloud Logging, and whatever node-level tooling your platform…",
+      "published": "2026-11-30T08:00:00Z",
+      "source": "Google Cloud Blog"
+    },
+    {
+      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
       "summary": "Comments",
-      "published": "2026-11-30T13:00:19Z",
+      "published": "2026-11-30T04:25:25Z",
       "source": "Hacker News"
-    },
-    {
-      "title": "Letter to a Junior Technical Writer",
-      "url": "https://passo.uno/letter-to-a-junior-tech-writer/",
-      "summary": "Comments",
-      "published": "2026-11-30T12:48:22Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
-      "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
-      "summary": "Comments",
-      "published": "2026-11-30T12:41:57Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Leaving vSphere behind: Rebuilding a 2,500-VM test lab on KubeVirt with KubeVirtBMC",
-      "url": "https://www.cncf.io/blog/2026/11/30/leaving-vsphere-behind-rebuilding-a-2500-vm-test-lab-on-kubevirt-with-kubevirtbmc/",
-      "summary": "One of KubeVirtBMC’s adopters rebuilt its 2,500-VM test lab on CNCF projects: Kubernetes as the platform, KubeVirt to run the VMs, and Metal3 to provision and manage them over IPMI, with cert-manager and Helm handling certificates...",
-      "published": "2026-11-30T12:30:00Z",
-      "source": "CNCF Blog"
-    },
-    {
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "summary": "Comments",
-      "published": "2026-11-30T12:24:47Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Roc version 0.1.0, eight years in the making",
-      "url": "https://rtfeldman.com/roc-0.1.0",
-      "summary": "Comments",
-      "published": "2026-11-30T12:15:41Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "People report Claude sabotages any ML-related projects/tasks",
-      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-      "summary": "Comments",
-      "published": "2026-11-30T12:09:28Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
-      "url": "https://github.com/0xSufi/fieldforge",
-      "summary": "Comments",
-      "published": "2026-11-30T12:05:44Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
-      "summary": "AWS CloudFormation and AWS CDK now support 88 new AWS-managed proactive controls for data protection and business continuity. The controls help your developers and AI agents that deploy with CloudFormation and AWS CDK prevent common deployment mistakes, such as deleting data or disrupting a running application. AWS already offers proactive controls that you can enable to check security and compliance requirements. The new controls are…",
-      "published": "2026-11-30T06:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "Emulator for Symbolics XL-1200 Lisp machine",
-      "url": "https://unya.github.io/xl1200-emu/",
-      "summary": "Comments",
-      "published": "2026-11-30T04:17:15Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Sudoku's Hidden Rule",
-      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-      "summary": "Comments",
-      "published": "2026-11-30T03:49:48Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "AWS Quick now catches what changes in your work and follows up the way you would (Preview)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/",
-      "summary": "Today, AWS announces that AWS Quick now proactively assists with the changes that affect your work, catching what matters and doing the follow-up the way you would without needing a prompt. Quick already answers your questions and collects your updates in Feed, and now it also keeps up with the changes that matter in meetings you missed or threads you weren't on. With Quick keeping you up to date, knowledge workers and leaders can…",
-      "published": "2026-11-30T02:51:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "New features for AWS Quick include Kiro integration and a shared license",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/",
-      "summary": "Today, AWS launches a deeper integration between AWS Quick and Kiro, making it easier for every user to do their best work with the right tool for each task. Kiro is the agentic engineering system for developers who care about quality. People who know what software their team needs can plan in the Quick desktop app, then bring in Kiro to build the right software, without explaining the context again. For example, an operations lead can…",
-      "published": "2026-11-30T00:58:00Z",
-      "source": "AWS What's New"
     },
     {
       "title": "How to verify your GitLab Duo Agent Platform sandbox rules",
@@ -219,270 +716,11 @@
       "source": "GitLab Blog"
     },
     {
-      "title": "Claude and I found a dwarf planet candidate",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "title": "The cost of misdiagnosing a performance problem",
+      "url": "https://www.modernleader.is/p/the-cost-of-misdiagnosing-a-performance-problem",
       "summary": "Comments",
-      "published": "2026-11-29T23:39:37Z",
+      "published": "2026-11-29T17:43:20Z",
       "source": "Hacker News"
-    },
-    {
-      "title": "Cyanobacterium can adapt to simulated Martian conditions",
-      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-      "summary": "Comments",
-      "published": "2026-11-29T23:36:54Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Self-hosted software development factory",
-      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-      "summary": "Comments",
-      "published": "2026-11-29T23:36:19Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Post-quantum encryption adoption",
-      "url": "https://radar.cloudflare.com/post-quantum",
-      "summary": "Comments",
-      "published": "2026-11-29T23:31:48Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Find, buy, and pull premium container content on Amazon ECR Public",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content",
-      "summary": "Amazon Elastic Container Registry (Amazon ECR) Public now supports premium content, so customers can find, buy, and pull paid container images in the same registry they already use. Software publishers sell these images through AWS Marketplace and distribute them from the same registry they use for free public content. Customers purchase premium products on the Amazon ECR Public Gallery , in addition to AWS Marketplace, and can pull…",
-      "published": "2026-11-29T23:19:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "Banned from Google?",
-      "url": "https://bannedfromgoogle.com/",
-      "summary": "Comments",
-      "published": "2026-11-29T23:02:27Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
-      "summary": "AWS Glue Data Catalog (GDC) now captures lineage for your data and AI assets automatically, helping you to see how data moves through your pipelines and understand how datasets and models depend on each other. With this capability, you can evaluate data dependencies to make changes without disrupting production applications, troubleshoot pipeline issues, and trace models back to their training data. Lineage is now built into the…",
-      "published": "2026-11-29T22:49:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "AWS Certificate Manager announces Essentials and Pro plans",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans/",
-      "summary": "Today, AWS Certificate Manager (ACM) announces the general availability of ACM plans, Essentials and Pro. ACM plans give central security and platform teams in multi-account AWS environments one view of the certificates across the accounts and Regions in their AWS organization, and let them act on those certificates from one place. Previously, finding or acting on a certificate meant signing in to each account and Region, or building…",
-      "published": "2026-11-29T22:30:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs/",
-      "summary": "AWS Glue now offers worker types powered by AWS Graviton processors. Compared to x86-based workers, Graviton workers deliver up to 30% faster performance for Apache Spark data integration jobs with a 10% lower price, so you save on every run. These savings come on top of the lower pricing introduced with AWS Glue 6.0. Graviton is available for both general-purpose and memory-optimized workers in every size. You can use them for your…",
-      "published": "2026-11-29T21:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
-      "summary": "AWS Glue 6.1 is now generally available. It runs your Spark pipelines faster and at lower cost, and adds built-in data lineage, usage tracking with system tables, and improves coverage of incremental refresh for Apache Iceberg materialized views. By default, jobs now run on Graviton-based workers with optimized auto-scaling. Compared with Glue 6.0 on its default x86 workers of the same size, existing pipelines finish up to 35% faster…",
-      "published": "2026-11-29T21:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "Amazon OpenSearch Service now supports trillion-scale vector search with fast, accurate results",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-trillion-scale-vectors/",
-      "summary": "Amazon OpenSearch Service now lets you store and search trillion-scale vectors in a single domain, with p90 latency for hot data under 25 ms and recall above 90% for OpenSearch 3.9 and above. With cost-optimized vector storage, Amazon OpenSearch Service lets you run trillion-scale vector workloads at more than 40x lower cost per vector than default settings. Agents run more queries and generate more data with every task they complete…",
-      "published": "2026-11-29T20:18:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "Amazon S3 Files now supports mounting from agents outside your VPC",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/",
-      "summary": "You can now mount your Amazon S3 Files file systems from your agents that run outside your virtual private cloud (VPC), so your agents can work directly with your data in Amazon S3 as files. Many agents run in containers on Amazon Bedrock AgentCore Runtime or AWS Lambda MicroVMs, which have no connection to your VPC by default. Previously, to mount your file systems from these agents, you configured AgentCore Runtime and Lambda MicroVM…",
-      "published": "2026-11-29T20:05:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "Amazon SageMaker AI announces SageMaker AI optimizer, an agent-guided experience to evaluate, improve, and monitor models",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-optimizer-agent-guided/",
-      "summary": "Amazon SageMaker AI now offers SageMaker AI optimizer, an agent-guided experience that helps ML engineers and data scientists find or build a model that meets your quality, latency, and cost criteria. It also keeps that model meeting those criteria in production. Teams moving generative AI applications to production often spend weeks building an evaluation dataset, improving models that fall short, and checking quality after launch…",
-      "published": "2026-11-29T18:56:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "AWS Glue Data Catalog adds Snowflake and Databricks integrations for search and query",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations/",
-      "summary": "AWS Glue Data Catalog (GDC) now integrates with Snowflake Horizon Catalog and Databricks Unity Catalog, making the datasets in these catalogs queryable using AWS analytics engines and bringing in any metadata that describes them. You can then annotate these datasets in GDC with additional business context that you define and search them by their meaning, giving your teams and AI agents one understanding of your data, whichever catalog…",
-      "published": "2026-11-29T18:51:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "AWS Glue Data Catalog now supports automatic metadata ingestion, annotation, and semantic search for your datasets",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-semantic-search/",
-      "summary": "Today, AWS announces that AWS Glue Data Catalog (GDC) can now ingest metadata for the datasets in your AWS Account, and then annotate and search for those datasets based on business context that you define. This gives agents the context that they need to efficiently find the right data to answer questions, and to produce high-quality analysis. GDC ingests metadata for unstructured and tabular data in Amazon S3, operational databases…",
-      "published": "2026-11-29T18:29:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/",
-      "summary": "Amazon SageMaker, AWS Lake Formation, AWS Glue, Amazon EMR, Amazon Redshift, Amazon Managed Workflows for Apache Airflow Serverless (MWAA Serverless), and Amazon S3 Access Grants now support trusted identity propagation for IAM federation , in addition to AWS IAM Identity Center. AWS is also simplifying how you set up trusted identity propagation with IAM Identity Center . If your workforce signs in through an identity provider such as…",
-      "published": "2026-11-29T18:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "Amazon Connect Customer now attributes evaluation scores to specific self-service AI agents",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-attributes-evaluation-scores-self-service-ai-agents/",
-      "summary": "Amazon Connect Customer can now separately evaluate each AI agent that worked on a contact, providing managers with insight on which agents perform well and which need improvement. Managers can set up automated evaluations using out-of-the-box criteria — such as handoff rates and response completeness — or custom criteria, such as whether the AI agent offered to solve additional issues. Managers can then view aggregated evaluation…",
-      "published": "2026-11-29T18:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "AWS publishes an open-source Terraform provider for agentic CX designer",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-acxd-terraform-provider/",
-      "summary": "AWS has published an open-source Terraform provider for agentic CX designer in Amazon Connect Customer. A Terraform provider connects Terraform to a service, allowing you to define and manage agentic CX designer resources as code. You can now version, review, and deploy these applications with the same version control and change review processes your engineering and DevOps teams use for the rest of your infrastructure. With this…",
-      "published": "2026-11-29T18:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "AWS Quick for legal teams (Preview)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-legal-preview/",
-      "summary": "Announcing legal capabilities for AWS Quick, available through specialized plugins that brings legal work into one governed workspace. Legal professionals have long coordinated across disconnected systems, re-establishing context in each one. Now, Quick connects those systems so attorneys can move from research to advice, and from first draft to final work product, in one place. With AWS Quick, litigators can build out chronologies and…",
-      "published": "2026-11-29T17:42:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "AWS Quick now includes Quick Docs (Preview)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/",
-      "summary": "AWS Quick now offers Quick Docs in preview, AI-native documents where your team and agents work from first draft to final version in one place. Most work starts with one person and finishes with many, but drafts often lose their context when teams export them for review. With Quick Docs, the work and its context stay together and you can find and browse the docs you created or that were shared with you in your Library. For example, a…",
-      "published": "2026-11-29T17:37:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "Nearly 2B credentials exposed in a publicly accessible database",
-      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-      "summary": "Comments",
-      "published": "2026-11-29T17:26:09Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "url": "https://arxiv.org/abs/2611.27425",
-      "summary": "Comments",
-      "published": "2026-11-29T17:12:02Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "If you want failover to work well, use it often",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-      "summary": "Comments",
-      "published": "2026-11-29T17:02:54Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/",
-      "summary": "Amazon S3 general purpose buckets can now be configured with S3 Intelligent-Tiering as the default storage class, so objects uploaded without a specified storage class are automatically stored in S3 Intelligent-Tiering instead of S3 Standard. S3 Intelligent-Tiering automatically moves objects between access tiers as access patterns change, delivering storage cost savings with no retrieval fees and no operational overhead. To date, AWS…",
-      "published": "2026-11-29T17:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "Amazon Bedrock Guardrails announces stateful guardrails in gated preview",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/",
-      "summary": "Amazon Bedrock Guardrails now offers stateful guardrails in gated preview for multi-turn chat assistants and AI agents. Stateful guardrails evaluate each request with the application’s system prompt and the relevant session history, not only the current message. Your application sends its system prompt and the earlier turns. Amazon Bedrock Guardrails selects the context that matters for each turn. The preview includes two checks on the…",
-      "published": "2026-11-29T17:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "Amazon S3 Metadata removes the monthly fee for live inventory tables",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-metadata-removes-monthly-fee-live-inventory-tables/",
-      "summary": "Amazon S3 Metadata now offers the same live inventory table pricing for buckets of every size. Before this launch, buckets with more than 1 billion objects paid a monthly fee to keep their live inventory tables up to date, and that fee is now removed. A live inventory table is a continuously updated, queryable list of every object in a bucket and its metadata, stored as an Apache Iceberg table. Applications and AI agents can query it…",
-      "published": "2026-11-29T17:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables at up to 80% lower cost",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion/",
-      "summary": "Amazon S3 Tables now support direct streaming ingestion, so you can write rows directly to Apache Iceberg tables with a single API call. With the new PutRows API, your applications, devices, and services can stream rows directly into Iceberg tables without running ingestion infrastructure. For workloads that require near real-time data freshness, PutRows can lower costs by up to 80% compared to building and managing your own streaming…",
-      "published": "2026-11-29T17:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
-      "summary": "Amazon S3 now makes each part of a multipart upload readable as soon as it arrives, before the object upload completes. Your applications can begin downstream processing as each part lands, and run uploads and processing in parallel. This helps you accelerate processing pipelines such as media ingest, transcoding, analytics, and AI transcription. With the new GetPart API, you can read a full part or a byte range within a part, both…",
-      "published": "2026-11-29T17:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "Amazon S3 Storage Lens now supports metrics for S3 Tables",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-storage-lens-supports-s3-tables-metrics/",
-      "summary": "Amazon S3 Storage Lens now delivers metrics for S3 Tables, so you can optimize the performance and costs of your fully managed Apache Iceberg tables without building custom analytics tools. You can view metrics at any level, from individual tables up to your entire organization. Previously, to get the visibility into your table workloads, you had to build your own infrastructure and manage pipelines to scan table metadata and aggregate…",
-      "published": "2026-11-29T17:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "Simplified external tool integration for AgentCore harness is now available in preview",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-connections-preview/",
-      "summary": "Amazon Bedrock AgentCore now provides a simplified console experience for connecting AgentCore harness agents to external tools in preview. Previously, developers needed to manage complex gateway constructions directly in their workflows. With this new console experience, an administrator sets up a tool once and approves the actions agents can take. Developers then attach it to an AgentCore harness without handling credentials or…",
-      "published": "2026-11-29T17:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "AgentCore payments introduces agentic commerce capabilities, with Stripe, Paypal and Amazon Pay",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
-      "summary": "Today, AWS introduces AgentCore payments for agentic e-commerce purchases as part of Amazon Bedrock AgentCore. Shopping agents on merchants' websites and apps already help buyers find products, but when it's time to pay, they send buyers to a separate checkout page. Developers can now use AgentCore payments APIs to add checkout to their existing shopping agents and connect them to Stripe, PayPal and Amazon Pay. Buyers can then go from…",
-      "published": "2026-11-29T17:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "Amazon Connect Customer helps agents resolve cases faster with AI-powered case assistance",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-ai-case-assistance/",
-      "summary": "Amazon Connect Customer launches AI-powered case assistance that helps agents resolve cases faster, with less time spent piecing together case history or re-entering details. The agent workspace recommends the next best action based on what has happened on the case and what it needs to reach resolution. Agents can ask questions in natural language about past customer conversations and actions already taken on the case. Connect Customer…",
-      "published": "2026-11-29T17:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "Announcing Amazon EC2 M9i instances (Preview)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-m9i-instances-preview/",
-      "summary": "Starting today, new general purpose Amazon Elastic Compute Cloud (Amazon EC2) M9i instances, powered by Intel Next-Gen Xeon processors (codenamed Diamond Rapids), are available in preview. These instances deliver up to 47% higher compute performance, and higher networking and Amazon Elastic Block Store (Amazon EBS) bandwidth than M8i instances. They are up to 47% faster on Java-based workloads, up to 67% faster for CPU-based inference…",
-      "published": "2026-11-29T16:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "Amazon Bedrock AgentCore Runtime adds x86 support",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-runtime-x86-support/",
-      "summary": "Today, Amazon Bedrock AgentCore Runtime v2 supports agents built for x86 (x86_64). Until now, agents on Runtime had to run on ARM64, so teams whose agents depend on x86-native code (such as compiled libraries, vendor binaries, or tools with no ARM64 build) had to cross-compile and re-validate their images before deploying. Those agents now run unchanged, with the same hardware-isolated microVM sessions and consistent cold-start times…",
-      "published": "2026-11-29T16:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "Amazon EMR introduces system tables for observability, auditing, and usage analytics",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-emr-system-tables/",
-      "summary": "Amazon EMR now offers system tables, which automatically capture usage data for your Apache Spark jobs and interactive sessions and make it available for observability, usage analysis, and audit use cases. When you enable system tables, usage data from Amazon EMR on EC2, Amazon EMR on EKS, and Amazon EMR Serverless is available within minutes and stored as service-managed, read-only Iceberg tables on Amazon S3 Tables . AWS manages the…",
-      "published": "2026-11-29T16:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "AWS announces gated preview of Amazon EC2 at the edge",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/announces-amazon-ec2-at-the-edge-preview/",
-      "summary": "Today, AWS announces gated preview of Amazon Elastic Compute Cloud (Amazon EC2) at the edge, which lets you run your own virtual edge network and M8iden-edge instances at locations at the edge of the AWS network, delivering routing control and packet performance for network-intensive workloads. Previously, customers running edge applications for content delivery, real-time communication, network security, and telco/5G virtual functions…",
-      "published": "2026-11-29T16:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "Announcing new Amazon EC2 compute optimized C9a instances (Preview)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-c9a-instances-preview/",
-      "summary": "Starting today, new compute optimized Amazon Elastic Compute Cloud (Amazon EC2) C9a instances, powered by sixth generation AMD EPYC processors, are available in preview. These instances deliver up to 20% higher compute performance, and higher networking and Amazon Elastic Block Store (Amazon EBS) bandwidth than C8a instances. They are up to 20% faster for video encoding and up to 37% faster for CPU-based AI inference compared to C8a…",
-      "published": "2026-11-29T16:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "Amazon Virtual Private Cloud (Amazon VPC) SSE connect helps secure network access",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-vpc-sse-connect-ga/",
-      "summary": "Today, AWS announces Amazon VPC SSE connect, a new capability that simplifies secure access to applications on your AWS network, starting with networks built on AWS Transit Gateway and AWS Cloud WAN. In a few clicks, SSE connect provides built-in network access and security with services from your preferred Security Service Edge (SSE) provider. Transit Gateway and Cloud WAN already help you create a network fabric that connects your…",
-      "published": "2026-11-29T16:00:00Z",
-      "source": "AWS What's New"
     },
     {
       "title": "Three AI agents share one IAM role. Which one ran up the bill?",
@@ -499,165 +737,39 @@
       "source": "The New Stack"
     },
     {
-      "title": "Amazon WorkSpaces now lets people and AI agents collaborate side by side, securely, from first login (Preview)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/",
-      "summary": "Today, AWS announces the preview of agentic capabilities in Amazon WorkSpaces, where people and AI agents can work together in the same secure and governed cloud work environment. Each user's WorkSpace now includes an AI agent that works alongside them, configured for their role and governed by organizational policies. There are no separate AI tools to install, configure, or secure, so users start working with their agent from their…",
-      "published": "2026-11-29T10:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "AWS announces the public preview of AWS IAM Credential Broker",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/",
-      "summary": "Today, AWS announces the public preview of AWS IAM Credential Broker. Your applications and agents can now reach systems such as Snowflake, Databricks, Salesforce, and services in Azure and GCP without your teams rebuilding OAuth and credential handling in every app. Credential Broker gets credentials through the identity provider you already use, such as Okta, Microsoft Entra ID, or Auth0. It works alongside IAM, so your workloads use…",
-      "published": "2026-11-29T08:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "Zen of Palm (2003) [pdf]",
-      "url": "https://aresluna.org/ui-style-guides/Palm%20OS/Zen%20of%20Palm%20(2003).pdf",
+      "title": "TCP/IP over the air with LinHT",
+      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
       "summary": "Comments",
-      "published": "2026-11-28T20:57:03Z",
+      "published": "2026-11-29T12:59:16Z",
       "source": "Hacker News"
     },
     {
-      "title": "CloudBolt wants to show which Kubernetes pods run up the GPU bill",
-      "url": "https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/",
-      "summary": "A cloud bill can tell you what you spent on GPUs. It’s less helpful when finance asks which workload drove The post CloudBolt wants to show which Kubernetes pods run up the GPU bill appeared first on The New Stack .",
-      "published": "2026-11-28T20:51:19Z",
-      "source": "The New Stack"
-    },
-    {
-      "title": "CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?",
-      "url": "https://thenewstack.io/cisa-kev-vulnerability-exposure/",
-      "summary": "One of the most important sources of vulnerability intelligence for security teams is CISA’s Known Exploited Vulnerabilities (KEV) Catalog. It’s The post CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed? appeared first on The New Stack .",
-      "published": "2026-11-28T17:00:00Z",
-      "source": "The New Stack"
-    },
-    {
-      "title": "Shadow AI is not just a tech problem; it’s a people problem, too",
-      "url": "https://thenewstack.io/shadow-ai-employee-retention/",
-      "summary": "Unsanctioned AI use is now a major cybersecurity and governance challenge for organizations. Last year, Gartner estimated that 69% of The post Shadow AI is not just a tech problem; it’s a people problem, too appeared first on The New Stack .",
-      "published": "2026-11-28T16:00:00Z",
-      "source": "The New Stack"
-    },
-    {
-      "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
-      "url": "https://thenewstack.io/karpathy-claude-code-map/",
-      "summary": "Andrej Karpathy asked Claude Code to populate a Civilization-style game map with real U.S. data. Seven hours and approximately 45,000 The post Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states. appeared first on The New Stack .",
-      "published": "2026-11-28T15:30:00Z",
-      "source": "The New Stack"
-    },
-    {
-      "title": "The state of Rust allocators in 2026: stabilised",
-      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+      "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
       "summary": "Comments",
-      "published": "2026-11-28T09:42:09Z",
+      "published": "2026-11-28T20:26:46Z",
       "source": "Hacker News"
     },
     {
-      "title": "Universal 3D nanoscale assembly with DNA polycubes",
-      "url": "https://www.science.org/doi/10.1126/scirobotics.aeh7974",
+      "title": "Coalescing small writes on object storage",
+      "url": "https://s2.dev/blog/segment-packing",
       "summary": "Comments",
-      "published": "2026-11-28T02:02:38Z",
+      "published": "2026-11-28T16:20:02Z",
       "source": "Hacker News"
     },
     {
-      "title": "Historic Great Lakes Bulker Departs for Boneyard",
-      "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
-      "summary": "Comments",
-      "published": "2026-11-28T01:08:30Z",
-      "source": "Hacker News"
+      "title": "Control the harness, own your sovereignty",
+      "url": "https://www.cncf.io/blog/2026/11/27/control-the-harness-own-your-sovereignty/",
+      "summary": "AI has grown up fast. It’s not a lab experiment anymore – it’s running in production, powering real decisions, in every industry one can name. But sit in on any conversation about scaling AI and it...",
+      "published": "2026-11-27T09:44:00Z",
+      "source": "CNCF Blog"
     },
     {
-      "title": "Cloth Simulation with XBPD",
-      "url": "https://ricar.do/2026/11/26/cloth-sim.html",
-      "summary": "Comments",
-      "published": "2026-11-27T19:21:54Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "AWS Nitro Sandboxes give AI agents a place to run",
-      "url": "https://thenewstack.io/aws-nitro-sandboxes-agents/",
-      "summary": "A coding agent has written a script and wants to run it. The script may do exactly what the developer The post AWS Nitro Sandboxes give AI agents a place to run appeared first on The New Stack .",
-      "published": "2026-11-27T19:16:41Z",
-      "source": "The New Stack"
-    },
-    {
-      "title": "Houston, we have a networking problem: Why NTT thinks space computing is the final frontier",
-      "url": "https://thenewstack.io/ntt-space-computing-networking/",
-      "summary": "After cloud computing comes space computing, obviously, right? There’s a neat irony here: Real-world clouds can interfere with optical satellite The post Houston, we have a networking problem: Why NTT thinks space computing is the final frontier appeared first on The New Stack .",
-      "published": "2026-11-27T17:00:00Z",
-      "source": "The New Stack"
-    },
-    {
-      "title": "Vercel’s CEO thinks the next big AI speedup won’t come from smarter models",
-      "url": "https://thenewstack.io/vercel-workflow-sdk-harness/",
-      "summary": "Some of the biggest gains in AI performance over the past year have come from improvements to the harness, not The post Vercel’s CEO thinks the next big AI speedup won’t come from smarter models appeared first on The New Stack .",
-      "published": "2026-11-27T16:50:06Z",
-      "source": "The New Stack"
-    },
-    {
-      "title": "A year from now, VMware wants AI troubleshooting your private cloud",
-      "url": "https://thenewstack.io/vmware-private-cloud-kubernetes/",
-      "summary": "A developer who needs two containers to test a change or modification has a different problem from a platform engineer The post A year from now, VMware wants AI troubleshooting your private cloud appeared first on The New Stack .",
-      "published": "2026-11-27T16:07:11Z",
-      "source": "The New Stack"
-    },
-    {
-      "title": "Same coding model, 10x the token speed. How did Cognition do it?",
-      "url": "https://thenewstack.io/cognition-swe21-coding-model/",
-      "summary": "This week, Cognition announced SWE-2.1, its latest in-house coding model trained with reinforcement learning (RL) on Moonshot AI’s open-weight model, The post Same coding model, 10x the token speed. How did Cognition do it? appeared first on The New Stack .",
-      "published": "2026-11-27T16:05:59Z",
-      "source": "The New Stack"
-    },
-    {
-      "title": "Cloudflare now lets websites add search for AI agents with a single toggle. Site owners foot the query bill.",
-      "url": "https://thenewstack.io/cloudflare-agent-search-endpoint/",
-      "summary": "Cloudflare has announced a new feature that makes it easier for AI agents to find and retrieve relevant information from The post Cloudflare now lets websites add search for AI agents with a single toggle. Site owners foot the query bill. appeared first on The New Stack .",
-      "published": "2026-11-26T18:46:47Z",
-      "source": "The New Stack"
-    },
-    {
-      "title": "AI wrote the code. Can your test data tell you if it works?",
-      "url": "https://thenewstack.io/protecting-enterprise-ai-data/",
-      "summary": "As organizations invest in AI, many are discovering a new bottleneck: obtaining data that is both protected and useful. Engineering The post AI wrote the code. Can your test data tell you if it works? appeared first on The New Stack .",
-      "published": "2026-11-26T16:18:49Z",
-      "source": "The New Stack"
-    },
-    {
-      "title": "A developer ran 50 agents at once. Then his Mac became the bottleneck.",
-      "url": "https://thenewstack.io/ai-agents-remote-sandboxes/",
-      "summary": "As developers move from working with individual AI coding agents to orchestrating dozens of concurrent sessions, the hardware they use The post A developer ran 50 agents at once. Then his Mac became the bottleneck. appeared first on The New Stack .",
-      "published": "2026-11-26T16:12:29Z",
-      "source": "The New Stack"
-    },
-    {
-      "title": "Some software engineers aren’t even downloading code anymore — here’s how they work instead",
-      "url": "https://thenewstack.io/cognition-devin-automated-engineering/",
-      "summary": "Some engineers joining Cognition no longer set up local development environments. Instead, Devin has become their primary interface for software The post Some software engineers aren’t even downloading code anymore — here’s how they work instead appeared first on The New Stack .",
-      "published": "2026-11-26T12:53:43Z",
-      "source": "The New Stack"
-    },
-    {
-      "title": "Anthropic set more than 1,700 traps for Claude — what it found is both reassuring and unsettling",
-      "url": "https://thenewstack.io/anthropic-siren-sandbox-escape/",
-      "summary": "As coding agents take on longer-running engineering tasks, Anthropic is examining how models behave when their execution environments fail to The post Anthropic set more than 1,700 traps for Claude — what it found is both reassuring and unsettling appeared first on The New Stack .",
-      "published": "2026-11-25T19:45:18Z",
-      "source": "The New Stack"
-    },
-    {
-      "title": "OpenAI claims to have solved a 57-year-old math problem at the heart of AI computation",
-      "url": "https://thenewstack.io/openai-matrix-multiplication-exponent/",
-      "summary": "OpenAI claims to have solved a problem that has occupied theoretical computer scientists since 1969. In a preprint published Tuesday The post OpenAI claims to have solved a 57-year-old math problem at the heart of AI computation appeared first on The New Stack .",
-      "published": "2026-11-25T18:14:05Z",
-      "source": "The New Stack"
-    },
-    {
-      "title": "JetBrains’ latest Mellum coding model uses 45% fewer tokens. It got there by not thinking.",
-      "url": "https://thenewstack.io/jetbrains-mellum2-1-instruct-coding-model/",
-      "summary": "JetBrains has launched a new variant of its open source coding model, one designed to tackle quick code edits, tool The post JetBrains’ latest Mellum coding model uses 45% fewer tokens. It got there by not thinking. appeared first on The New Stack .",
-      "published": "2026-11-25T17:23:47Z",
-      "source": "The New Stack"
+      "title": "What’s new with Google Cloud",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources . aside_block <ListValue: []> Nov 23 - Nov 27 Manage AI costs and privacy in Apigee Scaling…",
+      "published": "2026-11-27T08:00:00Z",
+      "source": "Google Cloud Blog"
     },
     {
       "title": "Prove your AI agent guardrails work",
@@ -668,14 +780,14 @@
     },
     {
       "title": "Art of play in the age of AI",
-      "url": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/",
-      "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
       "published": "2026-11-25T16:00:00Z",
       "source": "GitHub Blog"
     },
     {
       "title": "How to choose the next safe step in application modernization",
-      "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
       "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog .",
       "published": "2026-11-25T15:00:00Z",
       "source": "GitHub Blog"
@@ -702,41 +814,6 @@
       "source": "GitLab Blog"
     },
     {
-      "title": "Please don’t give the robot my SSH keys: How to keep AI out of trouble",
-      "url": "https://thenewstack.io/teleport-agent-delegated-identity/",
-      "summary": "Say a developer asks an AI agent to find out why a Kubernetes pod keeps crashing. The agent needs logs. The post Please don’t give the robot my SSH keys: How to keep AI out of trouble appeared first on The New Stack .",
-      "published": "2026-11-24T21:57:58Z",
-      "source": "The New Stack"
-    },
-    {
-      "title": "Move fast, don’t break 100 apps: Dan Garfield on keeping AI-powered coding on the rails",
-      "url": "https://thenewstack.io/ai-coding-delivery-bottleneck/",
-      "summary": "An AI coding agent can give a product manager a working prototype before the next planning meeting. Which is great! The post Move fast, don’t break 100 apps: Dan Garfield on keeping AI-powered coding on the rails appeared first on The New Stack .",
-      "published": "2026-11-24T19:48:46Z",
-      "source": "The New Stack"
-    },
-    {
-      "title": "Confluent spent 3 months rewriting Kafka’s Java client in Rust with AI — and had to start over",
-      "url": "https://thenewstack.io/confluent-kafka-rust-agents/",
-      "summary": "Confluent spent nearly three months using AI coding agents to translate Apache Kafka’s Java client into Rust. The engineers discarded The post Confluent spent 3 months rewriting Kafka’s Java client in Rust with AI — and had to start over appeared first on The New Stack .",
-      "published": "2026-11-24T19:26:18Z",
-      "source": "The New Stack"
-    },
-    {
-      "title": "Anthropic’s Claude Ship tackles the pull request bottleneck created by AI coding agents",
-      "url": "https://thenewstack.io/claude-ship-automated-approvals/",
-      "summary": "A year after Claude Code creator Boris Cherny began relying on AI to write all his code, he’s looking to The post Anthropic’s Claude Ship tackles the pull request bottleneck created by AI coding agents appeared first on The New Stack .",
-      "published": "2026-11-24T18:15:59Z",
-      "source": "The New Stack"
-    },
-    {
-      "title": "As MCP turns two, Claude gets Skills over MCP and better support for long-running tasks",
-      "url": "https://thenewstack.io/mcp-skills-tasks-claude/",
-      "summary": "Anthropic on Tuesday marked the second anniversary of the Model Context Protocol (MCP) by bringing support for skills, long-running tasks, The post As MCP turns two, Claude gets Skills over MCP and better support for long-running tasks appeared first on The New Stack .",
-      "published": "2026-11-24T18:08:34Z",
-      "source": "The New Stack"
-    },
-    {
       "title": "Built for trust and control: Powering the next wave of AI agents across Google Workspace and Google Cloud",
       "url": "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise/",
       "summary": "For over 20 years, we have protected 4 billion users and 13 million organizations in Workspace, and critical enterprise and government systems on Google Cloud. From personal and financial records to board materials, regulated workloads, applications, and AI models, those safeguards protect what matters most. Blocking >99.9% of spam, phishing, and malware, alongside encryption and data residency, follows one principle: your data is…",
@@ -745,8 +822,8 @@
     },
     {
       "title": "These are the gifts developers will actually want",
-      "url": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
-      "summary": "The developer you're shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+      "summary": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog .",
       "published": "2026-11-24T16:00:00Z",
       "source": "GitHub Blog"
     },
@@ -800,6 +877,13 @@
       "source": "Cloudflare Blog"
     },
     {
+      "title": "How Neo4j built a graph database in 20 years and 10 weeks",
+      "url": "https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/",
+      "summary": "Comments",
+      "published": "2026-11-23T13:51:37Z",
+      "source": "Hacker News"
+    },
+    {
       "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
       "url": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
       "summary": "ruby2shell lets attackers corrupt memory in default Rails and Sinatra apps without logging in. Cloudflare WAF blocks it for every customer, including Free plans. Upgrade Ruby now, and use the WAF to cover the gap.",
@@ -842,41 +926,6 @@
       "source": "Google Cloud Blog"
     },
     {
-      "title": "Drowning in clicks: Scaling Black Friday pipelines with Managed Airflow agents",
-      "url": "https://cloud.google.com/blog/products/data-analytics/scaling-airflow-pipelines-with-ai-agents-on-managed-airflow/",
-      "summary": "When an Airflow pipeline fails in production, the hard part is rarely the fix. It's finding out what to fix. A task dies without a traceback. Is it the code, the data, or the environment? Hard to say, as clues are scattered across task logs, scheduler logs, and worker metrics. And once you know what the problem is, the question becomes whether to add memory, rewrite the DAG , or finally take on the major version upgrade you've been…",
-      "published": "2026-11-20T17:00:00Z",
-      "source": "Google Cloud Blog"
-    },
-    {
-      "title": "What’s new in Managed Service for Apache Spark 4.0",
-      "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-in-managed-service-for-apache-spark-4-0/",
-      "summary": "As organizations move from reactive analytics to proactive systems of action powered by autonomous AI agents, data platforms face a new set of demands. Moving from human scale to agent scale changes both how data pipelines run and how they are built: Teams and AI agents now use Model Context Protocol (MCP) tools and agentic troubleshooting to build, submit, and diagnose Apache Spark pipelines while preparing multimodal datasets…",
-      "published": "2026-11-20T17:00:00Z",
-      "source": "Google Cloud Blog"
-    },
-    {
-      "title": "Ultimate guide for fixing your team’s API keys",
-      "url": "https://cloud.google.com/blog/topics/developers-practitioners/how-to-fix-your-teams-api-keys/",
-      "summary": "Most Gemini prototypes start the same way. You grab an API key from Google AI Studio , then paste it into your coding agent to start building a prototype. That speed is the point, and shouldn’t be slowed down. The trouble starts later, when the prototype gets real users and the key comes along unchanged. By then it usually isn't one key. Every developer has their own, often several, sitting in .env files, shell profiles and chat…",
-      "published": "2026-11-20T17:00:00Z",
-      "source": "Google Cloud Blog"
-    },
-    {
-      "title": "How Spanner Graph detects ads fraud and abuse at Google at multi-billion node scale",
-      "url": "https://cloud.google.com/blog/products/databases/how-spanner-graph-detects-google-ads-fraud-and-abuse/",
-      "summary": "Ever wonder how the Google Ads team keeps the massive system stable and online, despite continuous attempts by hackers to take it down? Part of the answer is using Spanner as its core operational and graph database. The Google Ads team uses a central graph-based platform to fight fraud and abuse with batch and real-time signals. Built to protect the Google Ads ecosystem and now used by multiple teams across Google, the platform…",
-      "published": "2026-11-20T17:00:00Z",
-      "source": "Google Cloud Blog"
-    },
-    {
-      "title": "How to simplify cloud access with Unified Access Policies, now in preview",
-      "url": "https://cloud.google.com/blog/products/identity-security/how-to-simplify-cloud-access-with-unified-access-policies/",
-      "summary": "As organizations scale their cloud footprint to thousands of autonomous agents and microservices, you can accidentally create an operational bottleneck with strict Identity and Access Management (IAM). Meanwhile, administrators still need to enforce least privilege across thousands of resources without slowing down engineering velocity. Enter Unified Access Policies (UAPs), Google Cloud's next-generation access control engine in Cloud…",
-      "published": "2026-11-20T17:00:00Z",
-      "source": "Google Cloud Blog"
-    },
-    {
       "title": "Nomad in 2026: A Year of Scale, Security, and Ecosystem Velocity",
       "url": "https://www.hashicorp.com/blog/nomad-in-2026-a-year-of-scale-security-and-ecosystem-velocity",
       "summary": "From the milestone release of Nomad 2.0 to the latest Nomad 2.1 capabilities, a look at how engineering advancements across Core Platform, Drivers, Autoscaler, and Terraform empower modern infrastructure teams.",
@@ -905,13 +954,6 @@
       "source": "GitLab Blog"
     },
     {
-      "title": "The Blueprint: How Kult built a gaming companion that actually knows your game",
-      "url": "https://cloud.google.com/blog/products/gaming/kult-built-a-gaming-companion-with-gemini-that-actually-knows-your-game/",
-      "summary": "Welcome to The Blueprint , our ongoing series where we highlight how Google Cloud customers are tackling unique and common challenges across industries using the latest AI and cloud technologies. We hope to inspire others looking to innovate in their work. Kult is a London-based startup building a companion experience for games. It sits alongside your session, understands the game you are playing and where you are in it, and answers by…",
-      "published": "2026-11-19T23:00:00Z",
-      "source": "Google Cloud Blog"
-    },
-    {
       "title": "Innovation at Speed: New Insights from the 2026 State of Open Source in Financial Services",
       "url": "https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services",
       "summary": "In financial services, time has always been money. Every millisecond matters on the trading floor, every redundant engineering cycle represents lost opportunity, and duplicated responses to regulatory requirements are costly, time consuming activities that could be shared.",
@@ -926,13 +968,6 @@
       "source": "Docker Blog"
     },
     {
-      "title": "What’s new with Google Cloud",
-      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
-      "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources . aside_block <ListValue: []> Nov 16 - Nov 20 Why your AI agent keeps forgetting: a 15…",
-      "published": "2026-11-19T17:00:00Z",
-      "source": "Google Cloud Blog"
-    },
-    {
       "title": "Meet the New Docker: Built to Run on Trust",
       "url": "https://www.docker.com/blog/meet-the-new-docker-built-to-run-on-trust/",
       "summary": "Docker launches a new brand built on trust. Learn why Docker is evolving for AI agents, what stays the same, and how to run agents securely with Docker.",
@@ -941,7 +976,7 @@
     },
     {
       "title": "The best things in open source are built together",
-      "url": "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+      "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
       "summary": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion. The post The best things in open source are built together appeared first on The GitHub Blog .",
       "published": "2026-11-19T16:00:00Z",
       "source": "GitHub Blog"
@@ -1015,41 +1050,6 @@
       "summary": "Clairic graduates from preview, while Clairic-flash joins the repertoire on Workers AI. We’re doing an open-weight release for both extraction models.",
       "published": "2026-11-18T22:00:00Z",
       "source": "Cloudflare Blog"
-    },
-    {
-      "title": "Linux Foundation Newsletter: November 2026",
-      "url": "https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026",
-      "summary": "Welcome to the November 2026 edition of the Linux Foundation Newsletter! LF Education’s Black Friday sale runs November 27 through December 4, with savings of up to 65% on training and certifications. Also new is the Certified Kubernetes Network Engineer (CKNE) certification and its Certification Pathway , and you can sign up to be notified when registration opens for the Secure AI Associate (SAIA) exam. This month’s biggest…",
-      "published": "2026-11-18T18:00:01Z",
-      "source": "Linux Foundation"
-    },
-    {
-      "title": "Building a secure foundation for AI on Kubernetes with HashiCorp Vault",
-      "url": "https://www.hashicorp.com/blog/building-a-secure-foundation-for-ai-on-kubernetes-with-hashicorp-vault",
-      "summary": "As AI goes cloud native, learn how HashiCorp Vault helps secure Kubernetes data, workload trust, certificates, and application credentials.",
-      "published": "2026-11-18T17:00:00Z",
-      "source": "HashiCorp Blog"
-    },
-    {
-      "title": "How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)",
-      "url": "https://blog.cloudflare.com/java4shell-waf-protection/",
-      "summary": "Java4Shell is a critical memory-corruption flaw in OpenJDK's Base64 decoder that can lead to remote code execution. Cloudflare has released six WAF managed rules for paid plans that logs matching requests by default. Patch your Java runtimes now.",
-      "published": "2026-11-18T14:52:10Z",
-      "source": "Cloudflare Blog"
-    },
-    {
-      "title": "The Trust Layer: Securing Agentic AI with Docker AI Governance",
-      "url": "https://www.docker.com/blog/agentic-ai-security-docker-governance/",
-      "summary": "Learn how Docker AI Governance secures agentic AI with sandbox policies, MCP tool governance, and audit visibility to support controlled AI agent workflows.",
-      "published": "2026-11-18T14:00:00Z",
-      "source": "Docker Blog"
-    },
-    {
-      "title": "Optimizing Kubernetes admission control: Where Kyverno’s CEL admission cost actually goes",
-      "url": "https://www.cncf.io/blog/2026/11/18/optimizing-kubernetes-admission-control-where-kyvernos-cel-admission-cost-actually-goes/",
-      "summary": "Kyverno’s CEL (Common Expression Language)-based engines exist to evaluate policy expressions. So when we profiled the admission path, we expected to find the bulk of the cost in CEL evaluation. It was not there. About 86%...",
-      "published": "2026-11-18T12:30:00Z",
-      "source": "CNCF Blog"
     }
   ],
   "sources": [
