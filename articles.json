@@ -1,25 +1,193 @@
 {
-  "updatedAt": "2026-12-11T22:12:40Z",
+  "updatedAt": "2026-12-12T20:55:30Z",
   "articles": [
     {
-      "title": "Detecting unreported random number generation in scientific papers",
-      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "title": "Is your son giving his computer an allowance?",
+      "url": "https://dennis.text-incubation.com/",
       "summary": "Comments",
-      "published": "2026-12-11T21:40:53Z",
+      "published": "2026-12-12T20:15:32Z",
       "source": "Hacker News"
     },
     {
-      "title": "Portable Markdown – A PDF Alternative",
-      "url": "https://portablemarkdown.com",
+      "title": "Show HN: OiaPeda, a tiny jukebox on your home WiFi",
+      "url": "https://github.com/victorcarrico/oiapeda",
       "summary": "Comments",
-      "published": "2026-12-11T21:32:56Z",
+      "published": "2026-12-12T19:07:04Z",
       "source": "Hacker News"
     },
     {
-      "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
       "summary": "Comments",
-      "published": "2026-12-11T21:12:51Z",
+      "published": "2026-12-12T18:11:14Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Hacker News Power Tools",
+      "url": "https://veeragoni.github.io/hackernews-powertools/",
+      "summary": "Comments",
+      "published": "2026-12-12T17:58:30Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "QEMU is wasting your time",
+      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+      "summary": "Comments",
+      "published": "2026-12-12T17:52:08Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "summary": "Comments",
+      "published": "2026-12-12T17:42:47Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "summary": "Comments",
+      "published": "2026-12-12T17:04:55Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "summary": "Comments",
+      "published": "2026-12-12T17:02:50Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "“Supply will always trail demand”: 11 leaders on AI’s pressure on cloud infrastructure",
+      "url": "https://thenewstack.io/ai-straining-cloud-infrastructure/",
+      "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post “Supply will always trail demand”: 11 leaders on AI’s pressure on cloud infrastructure appeared first on The New Stack .",
+      "published": "2026-12-12T17:00:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "You deleted the document. Why is your RAG assistant still quoting it?",
+      "url": "https://thenewstack.io/rag-failures-database-problems/",
+      "summary": "When a RAG assistant gives a confident, wrong answer, the first instinct is to blame the model. Teams swap in The post You deleted the document. Why is your RAG assistant still quoting it? appeared first on The New Stack .",
+      "published": "2026-12-12T16:20:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Southern Ocean nears shell-dissolving threshold",
+      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+      "summary": "Comments",
+      "published": "2026-12-12T15:44:21Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "OpenAI’s new coding agent is nearly 70% more likely to ignore warnings in tests",
+      "url": "https://thenewstack.io/astra-ignores-stop-warnings/",
+      "summary": "OpenAI’s newest coding model is better at pushing through obstacles to finish a job, but the company’s own evaluations show The post OpenAI’s new coding agent is nearly 70% more likely to ignore warnings in tests appeared first on The New Stack .",
+      "published": "2026-12-12T15:30:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Where we live, and where we don't",
+      "url": "https://wherewelive.bogachev.fr/",
+      "summary": "Comments",
+      "published": "2026-12-12T15:10:30Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "url": "https://github.com/dadanobel/ptolemy",
+      "summary": "Comments",
+      "published": "2026-12-12T14:46:13Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: What are your favorite niche books?",
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "summary": "Comments",
+      "published": "2026-12-12T14:19:14Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+      "url": "https://github.com/Azzurriii/egron",
+      "summary": "Comments",
+      "published": "2026-12-12T14:06:24Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Which UK city leaves you with the most money after rent?",
+      "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+      "summary": "Comments",
+      "published": "2026-12-12T12:44:34Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: No Slop UI",
+      "url": "https://no-slop-ui.dev/",
+      "summary": "Comments",
+      "published": "2026-12-12T12:34:40Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Building a peer to peer \"internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "summary": "Comments",
+      "published": "2026-12-12T10:35:10Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Apple Store subscription trial sign-ups",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "summary": "Comments",
+      "published": "2026-12-12T10:14:16Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+      "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+      "summary": "Comments",
+      "published": "2026-12-12T06:23:05Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "summary": "Comments",
+      "published": "2026-12-12T06:09:21Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Notes on the TRACE Act",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "summary": "Comments",
+      "published": "2026-12-12T05:16:54Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+      "summary": "Comments",
+      "published": "2026-12-12T01:44:48Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "summary": "Comments",
+      "published": "2026-12-12T01:09:04Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Railway Websites: host static sites for free",
+      "url": "https://blog.railway.com/p/railway-websites",
+      "summary": "Comments",
+      "published": "2026-12-12T00:43:59Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+      "url": "https://news.ycombinator.com/item?id=50859956",
+      "summary": "Comments",
+      "published": "2026-12-11T22:04:24Z",
       "source": "Hacker News"
     },
     {
@@ -30,25 +198,11 @@
       "source": "Google Cloud Blog"
     },
     {
-      "title": "IBM banning communications about HashiCorp incident",
-      "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
-      "summary": "Comments",
-      "published": "2026-12-11T20:17:24Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "NextLM switched to a bigger Nvidia AI model — and performance got worse",
       "url": "https://thenewstack.io/nextlm-restricts-nemotron-ranking/",
       "summary": "When NextLM tried replacing its existing prospect ranker with Nvidia’s Nemotron 3.5 Super VL, ranking performance deteriorated. Rather than abandoning The post NextLM switched to a bigger Nvidia AI model — and performance got worse appeared first on The New Stack .",
       "published": "2026-12-11T20:02:29Z",
       "source": "The New Stack"
-    },
-    {
-      "title": "Designing fault-tolerant industrial networks: Lessons learned the hard way",
-      "url": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
-      "summary": "Comments",
-      "published": "2026-12-11T19:56:12Z",
-      "source": "Hacker News"
     },
     {
       "title": "OpenAI’s new GPT-6.3 Astra can code for a day straight",
@@ -58,32 +212,11 @@
       "source": "The New Stack"
     },
     {
-      "title": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "summary": "Comments",
-      "published": "2026-12-11T18:57:48Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Jank is being renamed to ClojureNative",
-      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-      "summary": "Comments",
-      "published": "2026-12-11T18:53:40Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "What insurance claims say about Waymo safety",
-      "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
-      "summary": "Comments",
-      "published": "2026-12-11T18:51:46Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
-      "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
-      "summary": "Comments",
-      "published": "2026-12-11T18:23:01Z",
-      "source": "Hacker News"
+      "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+      "summary": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2 Astra, it's smarter, faster, and designed to carry context across revisions, collaborate with less direction, and complete more challenging professional work across coding, visual design, engineering, finance, legal, tax, and data analysis…",
+      "published": "2026-12-11T18:54:00Z",
+      "source": "AWS What's New"
     },
     {
       "title": "Practical steps to harden your cloud against machine-speed account takeover",
@@ -93,20 +226,6 @@
       "source": "Google Cloud Blog"
     },
     {
-      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-      "summary": "Comments",
-      "published": "2026-12-11T18:09:45Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Crush v1.0.0",
-      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-      "summary": "Comments",
-      "published": "2026-12-11T18:05:42Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "The TRACE Act aims at Chinese hackers. It would hit cheap open-weight AI.",
       "url": "https://thenewstack.io/trace-act-chinese-open-weight/",
       "summary": "A new bill introduced in Congress would require anyone who wants to download some open-weight LLMs to provide their name, The post The TRACE Act aims at Chinese hackers. It would hit cheap open-weight AI. appeared first on The New Stack .",
@@ -114,24 +233,10 @@
       "source": "The New Stack"
     },
     {
-      "title": "Lean is cool, but have you heard of Dafny?",
-      "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+      "title": "Sony's Camera BootROM Backdoor",
+      "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
       "summary": "Comments",
-      "published": "2026-12-11T17:42:32Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
-      "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
-      "summary": "Comments",
-      "published": "2026-12-11T17:36:09Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "summary": "Comments",
-      "published": "2026-12-11T17:12:56Z",
+      "published": "2026-12-11T17:10:24Z",
       "source": "Hacker News"
     },
     {
@@ -191,13 +296,6 @@
       "source": "AWS What's New"
     },
     {
-      "title": "UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material",
-      "url": "https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/",
-      "summary": "Comments",
-      "published": "2026-12-11T15:56:55Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "Stop the STOP CSAM Act",
       "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
       "summary": "Comments",
@@ -217,13 +315,6 @@
       "summary": "A failing test is annoying. A passing test that should have failed is worse because no one is expecting it. The post AI-generated tests: When they verify and when they lie appeared first on The New Stack .",
       "published": "2026-12-11T15:30:00Z",
       "source": "The New Stack"
-    },
-    {
-      "title": "Drones that land on live power lines and recharge from the magnetic field",
-      "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
-      "summary": "Comments",
-      "published": "2026-12-11T15:26:35Z",
-      "source": "Hacker News"
     },
     {
       "title": "Why curated and hardened container images must be part of the software supply chain",
@@ -254,53 +345,11 @@
       "source": "HashiCorp Blog"
     },
     {
-      "title": "Earliest evidence of human ancestors butchering an elephant, 2.6M years ago",
-      "url": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/",
-      "summary": "Comments",
-      "published": "2026-12-11T13:28:31Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "A Statement from Cryptography Researchers",
-      "url": "https://cryptography-letter.ai",
-      "summary": "Comments",
-      "published": "2026-12-11T13:13:34Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Decoding FAT12's 1.5-byte table entries by hand",
-      "url": "https://bjoern-goetz.com/articles/decoding-fat12-fat-entries",
-      "summary": "Comments",
-      "published": "2026-12-11T13:11:30Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "summary": "Comments",
-      "published": "2026-12-11T12:28:05Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "How to trace multi-stage AI agent workflows with OpenTelemetry",
       "url": "https://www.cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry/",
       "summary": "A coding workflow can finish successfully after doing the same work twice. The first implementation reaches review, the reviewer asks for changes, and the agent edits the code and runs the tests again. The final result...",
       "published": "2026-12-11T12:00:00Z",
       "source": "CNCF Blog"
-    },
-    {
-      "title": "OpenFace – A permanent archive for open-source AI models",
-      "url": "https://openface.co/",
-      "summary": "Comments",
-      "published": "2026-12-11T08:57:01Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Compromising Global Passport, Visa and Immigration Systems",
-      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-      "summary": "Comments",
-      "published": "2026-12-11T08:17:03Z",
-      "source": "Hacker News"
     },
     {
       "title": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
@@ -322,13 +371,6 @@
       "summary": "Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a no-cost unused access analyzer in IAM Access Analyzer for 120 days, once per account. Previously, the no-cost period was 90 days, and only accounts created using the new AWS experience, where role manager is enabled by default, received the no-cost analyzer. The analyzer reports unused permissions without changing any roles…",
       "published": "2026-12-11T08:00:00Z",
       "source": "AWS What's New"
-    },
-    {
-      "title": "Is your son an open source AI hacker?",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "summary": "Comments",
-      "published": "2026-12-11T05:00:21Z",
-      "source": "Hacker News"
     },
     {
       "title": "Update on the May 2026 GitHub security incident",
@@ -359,6 +401,13 @@
       "source": "AWS What's New"
     },
     {
+      "title": "Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo",
+      "summary": "Comments",
+      "published": "2026-12-10T19:53:11Z",
+      "source": "Hacker News"
+    },
+    {
       "title": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/",
       "summary": "You can now use AWS Quick in the Asia Pacific (Mumbai) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask questions across your business data and connected apps, then turn the answers into documents, presentations, and spreadsheets. You can also run research with cited sources, build custom agents, and share knowledge, agents, and dashboards with your…",
@@ -371,6 +420,13 @@
       "summary": "You can now use AWS Quick in the Europe (Paris) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask questions across your business data and connected apps, then turn the answers into documents, presentations, and spreadsheets. You can also run research with cited sources, build custom agents, and share knowledge, agents, and dashboards with your team…",
       "published": "2026-12-10T19:46:00Z",
       "source": "AWS What's New"
+    },
+    {
+      "title": "A Brain Tumor Patient's Journey",
+      "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
+      "summary": "Comments",
+      "published": "2026-12-10T19:07:16Z",
+      "source": "Hacker News"
     },
     {
       "title": "Why Fivetran thinks your AI agents need a dictionary",
@@ -527,6 +583,13 @@
       "source": "The New Stack"
     },
     {
+      "title": "Amazon Location Service increases default quotas for Routes, Places, and Maps APIs",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-location-service-api-default-quota-increase/",
+      "summary": "Amazon Location Service now has higher default service quotas for nine Routes, Places, and Maps APIs, with default request rates up to 20 times higher than before. These are the APIs for which customers most often request quota increases. Amazon Location Service is a fully managed service that lets developers add features such as maps, places, routes, geofences, and trackers to their applications. With today's increase, customers…",
+      "published": "2026-12-10T15:07:00Z",
+      "source": "AWS What's New"
+    },
+    {
       "title": "You still own the code your agent writes",
       "url": "https://thenewstack.io/own-the-code-agents-write/",
       "summary": "I was on call recently when a ticket came in that needed a careful fix. I used an agent to The post You still own the code your agent writes appeared first on The New Stack .",
@@ -574,20 +637,6 @@
       "summary": "Trust is the beating heart of Linkerd. OK, fine, we can be a little less dramatic about that. But one of the most important things that Linkerd does is set things up to allow microservices to...",
       "published": "2026-12-10T12:00:00Z",
       "source": "CNCF Blog"
-    },
-    {
-      "title": "DeepSeek weighs $250B IPO, filing by February",
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-      "summary": "Comments",
-      "published": "2026-12-10T11:40:19Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Proton takes on Claude Code with Lumo Code, a “privacy-first” open-source coding agent",
-      "url": "https://thenewstack.io/proton-lumo-code-privacy/",
-      "summary": "If there’s one thing the software development realm doesn’t lack, it’s AI coding agents. From Anthropic’s Claude Code and OpenAI’s The post Proton takes on Claude Code with Lumo Code, a “privacy-first” open-source coding agent appeared first on The New Stack .",
-      "published": "2026-12-10T11:00:00Z",
-      "source": "The New Stack"
     },
     {
       "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
@@ -688,25 +737,11 @@
       "source": "AWS What's New"
     },
     {
-      "title": "The same AI model used nearly 3x more tokens — and the model wasn’t the reason",
-      "url": "https://thenewstack.io/minimax-harness-token-benchmark/",
-      "summary": "MiniMax found that the same AI model consumed nearly three times as many tokens depending on which agent harness it The post The same AI model used nearly 3x more tokens — and the model wasn’t the reason appeared first on The New Stack .",
-      "published": "2026-12-09T19:42:00Z",
-      "source": "The New Stack"
-    },
-    {
       "title": "You can now talk with AWS Quick (Preview)",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
       "summary": "You can now have a spoken conversation with AWS Quick about your calendar, email, and messages on desktop and mobile, in preview. This update is built for moments when you need answers and typing isn’t practical, like when you’re between meetings or away from your desk. For example, you can catch up on unread email and ask Quick to draft replies while walking to your next meeting. For multi-step requests, such as research, voice mode…",
       "published": "2026-12-09T18:44:00Z",
       "source": "AWS What's New"
-    },
-    {
-      "title": "A Google DeepMind engineer deleted 90% of his AI agent harness — and cut inference costs in half",
-      "url": "https://thenewstack.io/bash-only-agent-harness/",
-      "summary": "Google DeepMind staff engineer Philipp Schmid reduced his coding agent from 16 tools and 12,400 tokens of system instructions and The post A Google DeepMind engineer deleted 90% of his AI agent harness — and cut inference costs in half appeared first on The New Stack .",
-      "published": "2026-12-09T18:43:12Z",
-      "source": "The New Stack"
     },
     {
       "title": "Creative coding from algoraves to quantum computing",
@@ -772,13 +807,6 @@
       "source": "Google Cloud Blog"
     },
     {
-      "title": "The Oscillating Pendulum Is Bamboozling",
-      "url": "https://chillphysicsenjoyer.substack.com/p/the-oscillating-pendulum-is-bamboozling",
-      "summary": "Comments",
-      "published": "2026-12-09T15:27:15Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "One year of Gemini on GenAI.mil",
       "url": "https://cloud.google.com/blog/topics/public-sector/one-year-of-gemini-on-genaimil/",
       "summary": "One year ago, the Department of War’s (DoW) Super Intelligence Office (SIO; formerly the Chief Digital and Artificial Intelligence Office) selected Google Cloud for its inaugural enterprise agentic capability on GenAI.mil. Available to roughly 3 million civilian and military personnel for unclassified work, the platform launched with a clear vision: eliminate friction and administrative toil, accelerate workflows, and place advanced…",
@@ -833,20 +861,6 @@
       "summary": "AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path before maintenance, but this wasn't always sufficient to shift traffic — particularly when customers use AS path prepending at varying lengths in their own networks. The existing prepend continues, and Direct Connect now…",
       "published": "2026-12-09T08:00:00Z",
       "source": "AWS What's New"
-    },
-    {
-      "title": "Tensordyne is making AI more efficient using logarithms",
-      "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
-      "summary": "Comments",
-      "published": "2026-12-09T06:11:44Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "CircuitPlan – paper schematics in, step-by-step breadboard guide out",
-      "url": "https://circuitplan.com/",
-      "summary": "Comments",
-      "published": "2026-12-09T04:42:53Z",
-      "source": "Hacker News"
     },
     {
       "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
@@ -919,20 +933,6 @@
       "source": "AWS What's New"
     },
     {
-      "title": "Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/",
-      "summary": "Starting today, Amazon Aurora PostgreSQL-Compatible Edition 19.0 is available in the Amazon RDS Database Preview Environment , allowing you to evaluate PostgreSQL 19.0 on Amazon Aurora PostgreSQL-Compatible Edition. This preview supports the open-source pg_textsearch extension and data groups . The pg_textsearch extension brings BM25 full-text ranking to Aurora PostgreSQL, so you can combine BM25 keyword relevance with pgvector…",
-      "published": "2026-12-08T17:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "AWS Direct Connect announces 100G expansion near Paris, France",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-digitalrealty-paris",
-      "summary": "Today, AWS announced the expansion of 10 Gbps and 100 Gbps dedicated connections with MACsec encryption capabilities at the existing AWS Direct Connect location in the Digital Realty PAR7 data center near Paris, France. You can now establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud Regions, and AWS Local Zones from this location. The Direct Connect service enables you to establish a…",
-      "published": "2026-12-08T17:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
       "title": "CVE-2026-126533",
       "url": "https://github.com/kubernetes/kubernetes/issues/144790",
       "summary": "crafted owner references can disclose the garbage collector's service account token",
@@ -954,18 +954,25 @@
       "source": "Docker Blog"
     },
     {
-      "title": "Show HN: Trained a 2B LLM for multilingual grammar checking",
-      "url": "https://github.com/arnaudsm/Relecture",
-      "summary": "Comments",
-      "published": "2026-12-08T13:09:46Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "Is your language runtime part of the app or part of the platform?",
       "url": "https://www.cncf.io/blog/2026/12/08/is-your-language-runtime-part-of-the-app-or-part-of-the-platform/",
       "summary": "Most of us never question the first line of a Dockerfile. FROM python:3.13 or FROM eclipse-temurin:25 feels like part of the application. But that line quietly decides who owns the runtime, how fast it gets patched,...",
       "published": "2026-12-08T12:30:00Z",
       "source": "CNCF Blog"
+    },
+    {
+      "title": "Interoperable Context",
+      "url": "https://interoperable-context.org/en/letter",
+      "summary": "Comments",
+      "published": "2026-12-08T11:00:19Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: I built a Simulink alternative that runs in the browser",
+      "url": "https://modeloop.app/",
+      "summary": "Comments",
+      "published": "2026-12-08T07:40:02Z",
+      "source": "Hacker News"
     },
     {
       "title": "How to use Docker Sandboxes with Zed and Claude Code",
@@ -980,13 +987,6 @@
       "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
       "published": "2026-12-07T16:54:29Z",
       "source": "GitHub Blog"
-    },
-    {
-      "title": "The Ups and Downs of Robot Sounds",
-      "url": "https://spectrum.ieee.org/robot-sounds",
-      "summary": "Comments",
-      "published": "2026-12-07T13:33:25Z",
-      "source": "Hacker News"
     },
     {
       "title": "Choosing a vendor-neutral AI coding harness",
