@@ -1,15 +1,204 @@
 {
-  "updatedAt": "2026-12-16T01:25:13Z",
+  "updatedAt": "2026-12-16T16:10:47Z",
   "articles": [
     {
-      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
-      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "summary": "Comments",
-      "published": "2026-12-16T01:02:34Z",
+      "published": "2026-12-16T16:03:28Z",
       "source": "Hacker News"
     },
     {
-      "title": "Protect Open Models. Protect Free Speech. Protect American Innovation",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "summary": "Comments",
+      "published": "2026-12-16T15:54:59Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Microsoft takes on the challenge of governing AI agents at scale",
+      "url": "https://thenewstack.io/microsoft-ignite-2026-agentic-observability/",
+      "summary": "The most in-demand tech jobs have consistently been security and site reliability engineers. It’s not just about headcount, but a The post Microsoft takes on the challenge of governing AI agents at scale appeared first on The New Stack .",
+      "published": "2026-12-16T15:51:51Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Opensky – The best open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "summary": "Comments",
+      "published": "2026-12-16T15:19:06Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Accelerating research and scientific discovery in the agentic era",
+      "url": "https://cloud.google.com/blog/topics/public-sector/accelerating-research-and-scientific-discovery-in-the-agentic-era/",
+      "summary": "In the high-stakes world of research, the most precious resource isn't funding or lab space – it’s time. For decades, the public sector and higher education institutions have operated as the primary engine for global innovation. Yet today, researchers confront a troubling reality: despite having access to exponential volumes of raw data, the actual pace of scientific breakthroughs has been decelerating for the past 15 years as…",
+      "published": "2026-12-16T15:00:00Z",
+      "source": "Google Cloud Blog"
+    },
+    {
+      "title": "GPT-6.3 vs. GPT-6.2 Astra: The difference is your bill, not your code",
+      "url": "https://thenewstack.io/gpt-astra-upgrade-comparison/",
+      "summary": "GPT-6.3 Astra came out on December 11 as the follow-up to GPT-6.2 Astra, OpenAI’s previous flagship model for coding work. The post GPT-6.3 vs. GPT-6.2 Astra: The difference is your bill, not your code appeared first on The New Stack .",
+      "published": "2026-12-16T15:00:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "FedRAMP compliance: The boundaries that most often get missed",
+      "url": "https://thenewstack.io/fedramp-authorization-boundary-compliance/",
+      "summary": "On December 7, FedRAMP’s vulnerability detection and response (VDR) and vulnerability evaluation and reporting (VER) rules became mandatory for every The post FedRAMP compliance: The boundaries that most often get missed appeared first on The New Stack .",
+      "published": "2026-12-16T15:00:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Broadcom Extends Curated Remediation Service to Additional Open Source Platforms",
+      "url": "https://devops.com/broadcom-extends-curated-remediation-service-to-additional-open-source-platforms",
+      "summary": "Broadcom extended TrueSource curated remediation to its Postgres, DocumentDB, MySQL, Valkey and RabbitMQ distributions, adding CVE scanning, AI-driven testing and bulk patching.",
+      "published": "2026-12-16T14:31:03Z",
+      "source": "DevOps.com"
+    },
+    {
+      "title": "What does a container host actually need? The Bottlerocket approach",
+      "url": "https://thenewstack.io/bottlerocket-minimal-container-os/",
+      "summary": "Containers were supposed to make the machine underneath fade into the background. You package your application once, ship it anywhere, The post What does a container host actually need? The Bottlerocket approach appeared first on The New Stack .",
+      "published": "2026-12-16T14:30:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "summary": "Comments",
+      "published": "2026-12-16T14:29:14Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "url": "https://arxiv.org/abs/2612.23815",
+      "summary": "Comments",
+      "published": "2026-12-16T14:01:47Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "A year in milliseconds: 2026 Radar Year in Review",
+      "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+      "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+      "published": "2026-12-16T14:01:07Z",
+      "source": "Cloudflare Blog"
+    },
+    {
+      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+      "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+      "published": "2026-12-16T14:00:00Z",
+      "source": "Cloudflare Blog"
+    },
+    {
+      "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+      "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+      "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
+      "published": "2026-12-16T14:00:00Z",
+      "source": "Cloudflare Blog"
+    },
+    {
+      "title": "We Used to Cover Tech for Geeks. Then It Became Everybody’s Beat",
+      "url": "https://devops.com/we-used-to-cover-tech-for-geeks-then-it-became-everybodys-beat",
+      "summary": "Michael Hirschorn spent a career in media and found Silicon Valley everywhere he looked. From my seat at Techstrong, I watched the rest of the world acquire a stake in what used to be our beat.",
+      "published": "2026-12-16T13:45:14Z",
+      "source": "DevOps.com"
+    },
+    {
+      "title": "OpenAI: Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "summary": "Comments",
+      "published": "2026-12-16T13:05:07Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Your Login System is the Last Thing You Still Configure by Hand",
+      "url": "https://devops.com/your-login-system-is-the-last-thing-you-still-configure-by-hand",
+      "summary": "DevOps teams routinely manage infrastructure as code, yet identity providers often escape the same change controls. Using Keycloak as an example, this article explores how Terraform, transactional updates and version control can help prevent widespread login failures.",
+      "published": "2026-12-16T12:34:20Z",
+      "source": "DevOps.com"
+    },
+    {
+      "title": "The neuroinclusive social contract: One year of neurodiversity in the cloud native ecosystem",
+      "url": "https://www.cncf.io/blog/2026/12/16/the-neuroinclusive-social-contract-one-year-of-neurodiversity-in-the-cloud-native-ecosystem/",
+      "summary": "KubeCon + CloudNativeCon North America 2026 in Salt Lake City marked an important milestone for the CNCF Neurodiversity community: one year of building connections, raising awareness, sharing experiences, and working towards a more inclusive cloud native...",
+      "published": "2026-12-16T12:30:00Z",
+      "source": "CNCF Blog"
+    },
+    {
+      "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+      "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+      "summary": "Comments",
+      "published": "2026-12-16T12:26:54Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "summary": "Comments",
+      "published": "2026-12-16T12:02:30Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
+      "url": "https://www.ycombinator.com/companies/truevault",
+      "summary": "Comments",
+      "published": "2026-12-16T12:00:12Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Advancing sovereign hyperscaler innovation in Germany",
+      "url": "https://cloud.google.com/blog/products/identity-security/advancing-sovereign-hyperscaler-innovation-in-germany/",
+      "summary": "Effective digital sovereignty needs more than local data storage. Today’s organizations require auditable operational independence. Following the launch of the PREMI3NS blueprint with S3NS in France, Google Cloud and Thales are marking a foundational milestone in Germany: Google Cloud Dedicated has entered its operational transition phase, initiating early-access operations ahead of general availability in 2027. As we transition…",
+      "published": "2026-12-16T11:00:00Z",
+      "source": "Google Cloud Blog"
+    },
+    {
+      "title": "Pwned Rewind: Your Data Breach History in Review",
+      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+      "summary": "Comments",
+      "published": "2026-12-16T10:19:51Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "summary": "Comments",
+      "published": "2026-12-16T10:14:21Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+      "summary": "Comments",
+      "published": "2026-12-16T09:09:48Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "I figured out how to handle cell phones in my classroom",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "summary": "Comments",
+      "published": "2026-12-16T04:54:00Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "summary": "Comments",
+      "published": "2026-12-16T03:48:24Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "summary": "Comments",
+      "published": "2026-12-16T03:26:39Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
       "url": "https://openintelligence.foundation/protect-open-models/",
       "summary": "Comments",
       "published": "2026-12-16T00:36:57Z",
@@ -58,13 +247,6 @@
       "source": "Hacker News"
     },
     {
-      "title": "AI was cheap until we couldn't work without it",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "summary": "Comments",
-      "published": "2026-12-15T21:57:34Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "Nebius says model selection should be treated as a measurement problem",
       "url": "https://thenewstack.io/open-model-inference-economics/",
       "summary": "Public benchmarks have become the default shorthand for judging open-weight models, but for engineers building production systems, they answer only The post Nebius says model selection should be treated as a measurement problem appeared first on The New Stack .",
@@ -72,17 +254,10 @@
       "source": "The New Stack"
     },
     {
-      "title": "Statement on Blacklight Findings",
-      "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+      "title": "Computing an inverse modulo a power of two",
+      "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
       "summary": "Comments",
-      "published": "2026-12-15T21:21:36Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ask HN: Is Hacker News getting slower?",
-      "url": "https://news.ycombinator.com/item?id=50910683",
-      "summary": "Comments",
-      "published": "2026-12-15T21:02:43Z",
+      "published": "2026-12-15T21:20:18Z",
       "source": "Hacker News"
     },
     {
@@ -93,25 +268,11 @@
       "source": "Hacker News"
     },
     {
-      "title": "Cornell-born detector that sees atoms now on the market",
-      "url": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
-      "summary": "Comments",
-      "published": "2026-12-15T20:34:56Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "AWS Private CA now supports synchronous issuance and higher request rates",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/",
       "summary": "AWS Private Certificate Authority (AWS Private CA) now supports synchronous certificate issuance and higher request rates for issuing certificates. Applications, workloads, and devices can get certificates when they need them, including during demand spikes from employee sign-ins, workload scale-outs, and device rollouts. With synchronous issuance, IssueCertificate returns the issued certificate and its certificate chain in the same…",
       "published": "2026-12-15T20:00:00Z",
       "source": "AWS What's New"
-    },
-    {
-      "title": "Pwned Rewind",
-      "url": "https://rewind.haveibeenpwned.com/",
-      "summary": "Comments",
-      "published": "2026-12-15T19:52:27Z",
-      "source": "Hacker News"
     },
     {
       "title": "GitHub cooks up Noodles, a shared workspace for developers and their coding agents",
@@ -149,20 +310,6 @@
       "source": "The New Stack"
     },
     {
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-      "summary": "Comments",
-      "published": "2026-12-15T18:36:08Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-      "url": "https://news.ycombinator.com/item?id=50908326",
-      "summary": "Comments",
-      "published": "2026-12-15T18:02:09Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "Amazon Connect Customer now supports automated evaluations in two new AWS Regions",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/",
       "summary": "Amazon Connect Customer now supports automated performance evaluations of human and AI agents in the Africa (Cape Town) and Asia Pacific (Seoul) Regions. Managers can describe evaluation criteria in natural language, use AI to evaluate up to 100% of customer contacts, and get aggregated performance insights over time. For each evaluation answer AI fills, it provides justification and points to the specific moments in the conversation…",
@@ -182,13 +329,6 @@
       "summary": "Read the technology press, and you’d be forgiven for thinking that there were but a few AI companies in the The post Why open AI matters appeared first on The New Stack .",
       "published": "2026-12-15T17:57:20Z",
       "source": "The New Stack"
-    },
-    {
-      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-      "url": "https://github.com/rfgplk/fibmalloc",
-      "summary": "Comments",
-      "published": "2026-12-15T17:26:23Z",
-      "source": "Hacker News"
     },
     {
       "title": "AWS Direct Connect announces new location near Santiago, Chile",
@@ -226,16 +366,16 @@
       "source": "Google Cloud Blog"
     },
     {
-      "title": "Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills",
-      "url": "https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/",
-      "summary": "BigQuery allows LLMs to query massive spatial datasets with ease. And with Google Maps Platform Geospatial Analytics datasets, you can unlock the full value of geospatial insights that involve workflows that go beyond generating a single SQL query. Geospatial Analytics brings three datasets into BigQuery — Places Insights , Roads Management Insights , and Street View Insights — and each one needs work that goes beyond writing a SELECT…",
+      "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
+      "summary": "Most engineering teams do not standardize every AI agent on one framework or language. One team builds with Agent Development Kit (ADK) , where Agents CLI now offers built-in templates across Python, Go, and experimental Java, Kotlin, and TypeScript support. Another brings an existing LangGraph workflow toward production, and a third builds with the Claude Agent SDK. Supporting them all usually pushes platform teams toward awkward…",
       "published": "2026-12-15T17:00:00Z",
       "source": "Google Cloud Blog"
     },
     {
-      "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
-      "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
-      "summary": "Most engineering teams do not standardize every AI agent on one framework or language. One team builds with Agent Development Kit (ADK) , where Agents CLI now offers built-in templates across Python, Go, and experimental Java, Kotlin, and TypeScript support. Another brings an existing LangGraph workflow toward production, and a third builds with the Claude Agent SDK. Supporting them all usually pushes platform teams toward awkward…",
+      "title": "Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills",
+      "url": "https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/",
+      "summary": "BigQuery allows LLMs to query massive spatial datasets with ease. And with Google Maps Platform Geospatial Analytics datasets, you can unlock the full value of geospatial insights that involve workflows that go beyond generating a single SQL query. Geospatial Analytics brings three datasets into BigQuery — Places Insights , Roads Management Insights , and Street View Insights — and each one needs work that goes beyond writing a SELECT…",
       "published": "2026-12-15T17:00:00Z",
       "source": "Google Cloud Blog"
     },
@@ -261,13 +401,6 @@
       "source": "The New Stack"
     },
     {
-      "title": "Sprites 2",
-      "url": "https://docs.fly.io/sprites/sprites-2/overview",
-      "summary": "Comments",
-      "published": "2026-12-15T16:32:53Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "What’s on the agenda in Barcelona? The KubeCon + CloudNativeCon Europe 2027 schedule is live",
       "url": "https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live/",
       "summary": "What happens when AI agents become another workload that platform teams need to manage? How do we balance the growing demand for compute with the realities of infrastructure costs? And how do we maintain trust and...",
@@ -287,13 +420,6 @@
       "summary": "During my 14 years building developer platforms and eCommerce services at eBay and Amazon, the most costly outages were rarely The post Ops agents have arrived. The operating model hasn’t. appeared first on The New Stack .",
       "published": "2026-12-15T16:20:18Z",
       "source": "The New Stack"
-    },
-    {
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "summary": "Comments",
-      "published": "2026-12-15T16:19:24Z",
-      "source": "Hacker News"
     },
     {
       "title": "“The age of outcome engineering”: Cognition gives Devin Bots KPIs and budgets",
@@ -324,20 +450,6 @@
       "source": "GitHub Blog"
     },
     {
-      "title": "ZRuby: A Ruby Implementation in Zig",
-      "url": "https://github.com/tenderlove/zruby",
-      "summary": "Comments",
-      "published": "2026-12-15T15:31:05Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "How much are you paying your agents to relearn your logs?",
-      "url": "https://thenewstack.io/agent-log-template-mining/",
-      "summary": "Better skills and runbooks won’t stop an agent from spending the opening turns of an investigation relearning what’s in your The post How much are you paying your agents to relearn your logs? appeared first on The New Stack .",
-      "published": "2026-12-15T15:30:00Z",
-      "source": "The New Stack"
-    },
-    {
       "title": "Fewer bugs per change, more incidents: the math of agentic development",
       "url": "https://thenewstack.io/agentic-development-incident-math/",
       "summary": "Incident.io shared a number this fall that every engineering leader running coding agents should look at closely. In September, the The post Fewer bugs per change, more incidents: the math of agentic development appeared first on The New Stack .",
@@ -345,25 +457,11 @@
       "source": "The New Stack"
     },
     {
-      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-      "url": "https://news.ycombinator.com/item?id=50905886",
-      "summary": "Comments",
-      "published": "2026-12-15T15:10:39Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "This Weight Does Not Spark Joy",
-      "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
-      "summary": "Comments",
-      "published": "2026-12-15T14:54:02Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "summary": "Comments",
-      "published": "2026-12-15T14:53:47Z",
-      "source": "Hacker News"
+      "title": "How much are you paying your agents to relearn your logs?",
+      "url": "https://thenewstack.io/agent-log-template-mining/",
+      "summary": "Better skills and runbooks won’t stop an agent from spending the opening turns of an investigation relearning what’s in your The post How much are you paying your agents to relearn your logs? appeared first on The New Stack .",
+      "published": "2026-12-15T15:30:00Z",
+      "source": "The New Stack"
     },
     {
       "title": "AWS Cost Categories now supports Amazon Bedrock product attributes",
@@ -401,6 +499,13 @@
       "source": "The New Stack"
     },
     {
+      "title": "How to run governed BigQuery forecasting from Google Antigravity",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/how-to-run-governed-bigquery-forecasting-from-google-antigravity/",
+      "summary": "Forecasting on warehouse data often means switching between your code editor, the BigQuery console, CSV exports, and a custom forecasting script. The shortcut, pasting a sensitive schema into an unmanaged chat, is worse because your data leaves the controls that your organization set up. This post shows how to keep that whole loop in one governed agent session. You govern access to the BigQuery remote Model Context Protocol (MCP)…",
+      "published": "2026-12-15T12:58:00Z",
+      "source": "Google Cloud Blog"
+    },
+    {
       "title": "The platform must account for what its agents do",
       "url": "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/",
       "summary": "Implementing the Safe Operating Model with cloud native technologies In our previous article, The boundary problem in agentic AI is a platform problem, we established that bounded autonomy is a property of the platform an agent...",
@@ -420,13 +525,6 @@
       "summary": "How much time do you really save dictating a message if you have to go back and edit it before The post Why Wispr taught its AI the difference between “Carrie” and “carry” appeared first on The New Stack .",
       "published": "2026-12-15T12:00:00Z",
       "source": "The New Stack"
-    },
-    {
-      "title": "Principles of Loop Engineering",
-      "url": "https://jonathannen.com/principles-of-loop-engineering/",
-      "summary": "Comments",
-      "published": "2026-12-15T11:35:41Z",
-      "source": "Hacker News"
     },
     {
       "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
@@ -478,11 +576,11 @@
       "source": "AWS What's New"
     },
     {
-      "title": "Why scientists can't recreate the sound of Stradivarius violins",
-      "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
-      "summary": "Comments",
-      "published": "2026-12-15T06:54:54Z",
-      "source": "Hacker News"
+      "title": "Amazon RDS is now available in AWS Local Zones in Istanbul and Hanoi",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-local-zones-istanbul-hanoi/",
+      "summary": "Amazon Relational Database Service (Amazon RDS) is now available in AWS Local Zones in Istanbul and Hanoi. Amazon RDS in AWS Local Zones helps you run managed databases close to your end users and meet data residency requirements, using the same AWS APIs and tools as AWS Regions. Instances, automated backups, and snapshots remain within the Local Zone. Amazon RDS in AWS Local Zones supports Single-AZ deployments of Amazon RDS for…",
+      "published": "2026-12-15T08:00:00Z",
+      "source": "AWS What's New"
     },
     {
       "title": "Attackers Use a Critical Vite Flaw to Steal Claude Code and Codex Logins",
@@ -590,13 +688,6 @@
       "source": "Cloudflare Blog"
     },
     {
-      "title": "The path from AI spend to AI value runs through your infrastructure",
-      "url": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
-      "summary": "At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment. The post The path from AI spend to AI value runs through your infrastructure appeared first on Microsoft Azure Blog .",
-      "published": "2026-12-14T17:00:00Z",
-      "source": "Microsoft Azure Blog"
-    },
-    {
       "title": "Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/",
       "summary": "Amazon DynamoDB now supports converting an existing single-Region table that contains data into a global table with multi-Region strong consistency (MRSC). DynamoDB copies the existing data to the new replicas while the original table continues serving reads and writes, so you can adopt MRSC for an existing application without creating a replacement table, building a data migration pipeline, or moving application traffic. After the…",
@@ -625,13 +716,6 @@
       "source": "AWS What's New"
     },
     {
-      "title": "“Mainstream harnesses have grown heavy”: Microsoft open-sourced a Bash-only agent that outscores Claude Code and Codex",
-      "url": "https://thenewstack.io/microsoft-freehand-agent-harness/",
-      "summary": "Who should decide how an AI agent tackles a task: the people who built the harness, or the model itself? The post “Mainstream harnesses have grown heavy”: Microsoft open-sourced a Bash-only agent that outscores Claude Code and Codex appeared first on The New Stack .",
-      "published": "2026-12-14T16:02:30Z",
-      "source": "The New Stack"
-    },
-    {
       "title": "Amazon MSK Express brokers, including data delivery to streaming tables for Apache Iceberg, are now available in the AWS European Sovereign Cloud (Germany) region",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-express-streaming-tables-for-apache-iceberg-additional-regions",
       "summary": "You can now create provisioned Amazon Managed Streaming for Apache Kafka (Amazon MSK) clusters with Express brokers in the AWS European Sovereign Cloud (Germany) region, on both M7g and AWS Graviton4-based M8g instances. You can also use Express brokers to deliver data to streaming tables for Apache Iceberg on Amazon S3 Tables. Express brokers are a broker type for Amazon MSK Provisioned designed to deliver up to 3x more throughput per…",
@@ -651,13 +735,6 @@
       "summary": "Regal is expanding its developer toolset to bridge the gap between no-code AI agent development and customizable enterprise integrations. With hosted JavaScript functions, enhanced APIs and expanded MCP capabilities, the company aims to simplify voice AI development while giving engineering and customer experience teams greater control.",
       "published": "2026-12-14T15:00:11Z",
       "source": "DevOps.com"
-    },
-    {
-      "title": "How Webflow built a multi-agent system in Source",
-      "url": "https://thenewstack.io/webflow-multi-agent-system/",
-      "summary": "When one agent hands work to another, the task can get passed along, and a user decision can get left The post How Webflow built a multi-agent system in Source appeared first on The New Stack .",
-      "published": "2026-12-14T15:00:00Z",
-      "source": "The New Stack"
     },
     {
       "title": "How Pyl.Tech automated its project delivery governance with the Gemini agent",
@@ -688,10 +765,10 @@
       "source": "CNCF Blog"
     },
     {
-      "title": "Trisecting an Angle with Origami",
-      "url": "https://plus.maths.org/trisecting-angle-origami",
+      "title": "WD TrackFlex switches between conventional and shingled capacity levels",
+      "url": "https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256",
       "summary": "Comments",
-      "published": "2026-12-14T11:43:46Z",
+      "published": "2026-12-14T10:22:52Z",
       "source": "Hacker News"
     },
     {
@@ -699,20 +776,6 @@
       "url": "https://devops.com/booz-allens-new-coding-agent-starts-with-a-conversation-not-a-prompt",
       "summary": "Not necessarily. Booz Allen envisages developers spending less time writing code and more time defining architecture, reviewing plans and supervising AI agents. Human oversight, security testing and code review remain important.",
       "published": "2026-12-14T09:52:50Z",
-      "source": "DevOps.com"
-    },
-    {
-      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-      "url": "https://devops.com/python-library-with-238-million-monthly-downloads-has-unpatched-code-execution-flaws",
-      "summary": "Five vulnerabilities discovered in the widely used Python JSON library orjson could expose applications to data leaks, manipulated authentication and remote code execution. With no official patch available, developers are being urged to identify affected dependencies and move to safer alternatives.",
-      "published": "2026-12-14T09:43:44Z",
-      "source": "DevOps.com"
-    },
-    {
-      "title": "AI Hulud Campaign Turns AI Coding Agent Config Files Into a Credential Stealer",
-      "url": "https://devops.com/ai-hulud-campaign-turns-ai-coding-agent-config-files-into-a-credential-stealer",
-      "summary": "AI Hulud demonstrates how attackers can turn trusted AI coding-agent configurations into a supply chain threat. Using stolen GitHub tokens, the campaign plants malicious files in developers' existing repositories, potentially exposing credentials, cloud secrets and sensitive development infrastructure.",
-      "published": "2026-12-14T09:27:53Z",
       "source": "DevOps.com"
     },
     {
@@ -786,45 +849,45 @@
       "source": "GitLab Blog"
     },
     {
-      "title": "The Delian-Hyperborean Mythos (2023)",
-      "url": "https://storymaps.arcgis.com/stories/b946e7c8e0a94ba0b676168030527ea5",
+      "title": "New Number Theory Results",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
       "summary": "Comments",
-      "published": "2026-12-13T16:16:28Z",
+      "published": "2026-12-13T19:37:06Z",
       "source": "Hacker News"
     },
     {
-      "title": "I’m running browser tests from my terminal in natural language",
-      "url": "https://thenewstack.io/natural-language-browser-testing/",
-      "summary": "I’ve found a faster way to test my code: describe what I want to test in plain English, run it The post I’m running browser tests from my terminal in natural language appeared first on The New Stack .",
-      "published": "2026-12-13T15:30:00Z",
-      "source": "The New Stack"
-    },
-    {
-      "title": "I found a bird in Gaussian primes",
-      "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
+      "title": "Mapping my living room with a toy drone",
+      "url": "https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html",
       "summary": "Comments",
-      "published": "2026-12-13T14:57:56Z",
+      "published": "2026-12-13T10:48:16Z",
       "source": "Hacker News"
     },
     {
-      "title": "Build a zero-shot time series forecast with Chronos-2 and InfluxDB 3",
-      "url": "https://thenewstack.io/zero-shot-forecast-chronos-influxdb/",
-      "summary": "On July 22, hourly electricity demand on the Texas grid hit a record 91.1 GW. By then, the window to The post Build a zero-shot time series forecast with Chronos-2 and InfluxDB 3 appeared first on The New Stack .",
-      "published": "2026-12-13T14:30:00Z",
-      "source": "The New Stack"
-    },
-    {
-      "title": "Owl attacks persist outside Boston, despite capture of top suspect",
-      "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+      "title": "Path to Flying FPV Quads",
+      "url": "https://spaq.in/blog/pov-fpv-path",
       "summary": "Comments",
-      "published": "2026-12-13T01:53:21Z",
+      "published": "2026-12-13T10:30:27Z",
       "source": "Hacker News"
     },
     {
-      "title": "Historic England's Vanishing Archive",
-      "url": "https://www.sarsen.org/2026/09/historic-englands-photos-didnt-vanish.html",
+      "title": "Why Do Animals Keep Evolving into Crabs? (2023)",
+      "url": "https://www.scientificamerican.com/article/why-do-animals-keep-evolving-into-crabs/",
       "summary": "Comments",
-      "published": "2026-12-12T23:22:19Z",
+      "published": "2026-12-13T09:03:12Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Myths of Maths: The Golden Ratio",
+      "url": "https://plus.maths.org/myths-maths-golden-ratio",
+      "summary": "Comments",
+      "published": "2026-12-13T07:04:43Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
+      "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/",
+      "summary": "Comments",
+      "published": "2026-12-12T21:38:17Z",
       "source": "Hacker News"
     },
     {
@@ -833,13 +896,6 @@
       "summary": "Co-authors: Jason Davenport , Engineering Manager Wei Hsia, Developer Relations Research Engineer What surprised us in 1,300+ agent runs Give an autonomous coding agent a spec and go do something else. Come back later and the job looks done. The code compiles, the unit suites pass, and the agent's summary says that it checked all of the edge cases. Now grade that build against a secret answer key that the agent didn't write. Nearly…",
       "published": "2026-12-11T21:00:00Z",
       "source": "Google Cloud Blog"
-    },
-    {
-      "title": "Why devs shouldn't concatenate translated strings",
-      "url": "https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings",
-      "summary": "Comments",
-      "published": "2026-12-11T19:00:05Z",
-      "source": "Hacker News"
     },
     {
       "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
@@ -884,25 +940,11 @@
       "source": "Google Cloud Blog"
     },
     {
-      "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
-      "summary": "Amazon Aurora DSQL now supports AWS CloudFormation for change data capture (CDC) streams. With the new AWS::DSQL::Stream resource, you can manage CDC streams as code, in the same stack as your cluster and its Kinesis target. A CDC stream delivers committed changes to a Kinesis data stream in your account, as one JSON record for each row with a net change. Using a CloudFormation template, you can pass the Aurora DSQL stream ARN and ID…",
-      "published": "2026-12-11T16:56:00Z",
-      "source": "AWS What's New"
-    },
-    {
       "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
       "url": "https://blog.cloudflare.com/pq-your-domain/",
       "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
       "published": "2026-12-11T15:59:41Z",
       "source": "Cloudflare Blog"
-    },
-    {
-      "title": "Malicious GitHub Campaign Exposes Security Risks on Developer Workstations",
-      "url": "https://devops.com/malicious-github-campaign-exposes-security-risks-on-developer-workstations",
-      "summary": "A Mops Stealer campaign spread across more than 3,500 GitHub repositories shows how a single download on a developer workstation can expose credentials, AI coding tools and cloud environments.",
-      "published": "2026-12-11T15:37:39Z",
-      "source": "DevOps.com"
     },
     {
       "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
@@ -931,27 +973,6 @@
       "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
       "published": "2026-12-10T22:01:44Z",
       "source": "GitHub Blog"
-    },
-    {
-      "title": "What's new with Cortex Framework: Build Gemini agents faster with ERP, CRM and edge data",
-      "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster/",
-      "summary": "Enterprises running core operations on SAP need cross-domain AI agents that can anticipate supply disruptions, optimize working capital, and resolve customer service issues before they escalate. Today, to accelerate this transition, we are announcing Google Cloud Cortex Framework 7.1 and opening applications to join the preview program for our new Operational Data Engine (ODE) solution. Together, these solution accelerators address one…",
-      "published": "2026-12-10T17:00:00Z",
-      "source": "Google Cloud Blog"
-    },
-    {
-      "title": "Dataflow in 2026: Scaling AI inference, resilient streaming, and open lakehouse workloads",
-      "url": "https://cloud.google.com/blog/products/data-analytics/dataflow-in-2026-new-ai-streaming-compute-and-lakehouse-tools/",
-      "summary": "As enterprises scale real-time analytics, AI, and agentic workflows, a serverless platform makes building and operating data pipelines easier and more efficient. Dataflow is a critical component of Google Cloud's data and AI stack, enabling teams to run unified batch and streaming pipelines at massive scale. In 2026, we delivered a wave of capabilities across Dataflow that enable you to address your top production challenges, from…",
-      "published": "2026-12-10T17:00:00Z",
-      "source": "Google Cloud Blog"
-    },
-    {
-      "title": "Build and query Looker from Antigravity",
-      "url": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/",
-      "summary": "Many data teams want to use AI agents to answer business questions, build dashboards, and maintain LookML projects. Without a connection to Looker's semantic layer, an agent has to guess table schemas and write raw SQL directly against the warehouse. That approach bypasses governed LookML metrics, joins, and row-level access controls. Two prompts asking for the same metric can easily return two different numbers. Connecting an agent to…",
-      "published": "2026-12-10T17:00:00Z",
-      "source": "Google Cloud Blog"
     },
     {
       "title": "What we learned from scaling Git to 40 million repos in 3 months",
@@ -1029,27 +1050,6 @@
       "summary": "By Masato Endo, Japan Evangelist, The Linux Foundation",
       "published": "2026-12-09T18:01:40Z",
       "source": "Linux Foundation"
-    },
-    {
-      "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
-      "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
-      "summary": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical workloads. The post Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications appeared first on Microsoft Azure Blog .",
-      "published": "2026-12-09T18:00:00Z",
-      "source": "Microsoft Azure Blog"
-    },
-    {
-      "title": "12 years of the GitHub Security Bug Bounty program",
-      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog .",
-      "published": "2026-12-09T17:01:50Z",
-      "source": "GitHub Blog"
-    },
-    {
-      "title": "Ito.ai is Joining Docker",
-      "url": "https://www.docker.com/blog/ito-ai-is-joining-docker/",
-      "summary": "Among the many reasons I was personally so excited to join Docker was it was clear to me that the company is determined to find and hire the best. Everywhere you look at Docker, you find innovative, fast-moving teams who know the developer space like the backs of their hands. They know what keeps developers up at night, often because it’s the same thing that keeps them up at night, too. Docker was built on developers and will continue…",
-      "published": "2026-12-09T15:00:00Z",
-      "source": "Docker Blog"
     }
   ],
   "sources": [
