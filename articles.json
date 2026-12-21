@@ -1,88 +1,200 @@
 {
-  "updatedAt": "2026-12-20T10:58:48Z",
+  "updatedAt": "2026-12-21T13:21:51Z",
   "articles": [
     {
-      "title": "Google confirms sign-in requirement for extensive search results",
-      "url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+      "title": "The Voynich Manuscript: What we tried so far",
+      "url": "https://science.caseyhandmer.com/voynich/",
       "summary": "Comments",
-      "published": "2026-12-20T10:19:42Z",
+      "published": "2026-12-21T12:41:57Z",
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "url": "https://news.ycombinator.com/item?id=50975131",
+      "title": "Meta Spies on Muse Conversations",
+      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
       "summary": "Comments",
-      "published": "2026-12-20T09:50:06Z",
+      "published": "2026-12-21T12:23:01Z",
       "source": "Hacker News"
     },
     {
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "url": "https://actionmeshv2.rsabathier.com/",
       "summary": "Comments",
-      "published": "2026-12-20T07:48:49Z",
+      "published": "2026-12-21T12:01:44Z",
       "source": "Hacker News"
     },
     {
-      "title": "AMD's Venice SoC: Navigating the Data Canals",
-      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "title": "Fluid-Sinapis: Intelligent cloud native cache management",
+      "url": "https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management/",
+      "summary": "Fluid is a cloud-native, distributed elastic cache acceleration framework. It caches data from remote storage into the local Kubernetes cluster and provides unified orchestration and management of cache resources, improving applications’ data access performance. As Fluid...",
+      "published": "2026-12-21T12:00:00Z",
+      "source": "CNCF Blog"
+    },
+    {
+      "title": "Sao Paulo gym offers workouts and dignity for homeless and recovering addicts",
+      "url": "https://apnews.com/article/brazil-free-gym-homeless-addicts-0cfe036f5c0c06d3cd934f677c7566d2",
       "summary": "Comments",
-      "published": "2026-12-20T03:36:13Z",
+      "published": "2026-12-21T11:17:19Z",
       "source": "Hacker News"
     },
     {
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "title": "Working on Servo and improving the web platform for everyone",
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
       "summary": "Comments",
-      "published": "2026-12-20T02:44:21Z",
+      "published": "2026-12-21T09:47:28Z",
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "url": "https://github.com/gianklug/esp-dect",
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
       "summary": "Comments",
-      "published": "2026-12-20T02:43:03Z",
+      "published": "2026-12-21T09:32:34Z",
       "source": "Hacker News"
     },
     {
-      "title": "Claudnt: A chatbot that refuses every request",
-      "url": "https://www.daniellitt.com/research-preview/",
+      "title": "We Investigated Modern Slavery for 4 Years. It's Worse [video]",
+      "url": "https://www.youtube.com/watch?v=A2WoI4e50XU",
       "summary": "Comments",
-      "published": "2026-12-20T02:16:33Z",
+      "published": "2026-12-21T09:02:41Z",
       "source": "Hacker News"
     },
     {
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "title": "Free the Firmware",
+      "url": "https://freethefirmware.org/",
       "summary": "Comments",
-      "published": "2026-12-20T00:59:15Z",
+      "published": "2026-12-21T07:45:21Z",
       "source": "Hacker News"
     },
     {
-      "title": "Don't pay Claude API rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "title": "NVIDIA’s Nemotron Cascade 3 Puts Agentic Coding in a 3B-Active Open Model",
+      "url": "https://devops.com/nvidias-nemotron-cascade-3-puts-agentic-coding-in-a-3b-active-open-model",
+      "summary": "NVIDIA's Nemotron-Labs Cascade-3 offers enterprises an alternative to API-dependent coding agents, combining efficient model architecture with self-hosting potential and competitive vendor-reported benchmarks.",
+      "published": "2026-12-21T06:21:19Z",
+      "source": "DevOps.com"
+    },
+    {
+      "title": "Anthropic Releases Rattle, a Rust-Like Language That Proves Code Correct Down to the Machine",
+      "url": "https://devops.com/anthropic-releases-rattle-a-rust-like-language-that-proves-code-correct-down-to-the-machine",
+      "summary": "Anthropic's experimental Rattle programming language explores how mathematical proofs could help close the AI-generated code verification gap, shifting human oversight from reviewing implementations to validating software contracts.",
+      "published": "2026-12-21T06:13:38Z",
+      "source": "DevOps.com"
+    },
+    {
+      "title": "Gemini Helium Elevates Developer Coding Tasks & Cuts Reversals",
+      "url": "https://devops.com/gemini-helium-elevates-developer-coding-tasks-cuts-reversals",
+      "summary": "Google's Gemini 4 Helium promises to accelerate agentic coding while reducing costs, unnecessary code changes and developer intervention. But can improved execution discipline translate into dependable enterprise automation?",
+      "published": "2026-12-21T06:04:00Z",
+      "source": "DevOps.com"
+    },
+    {
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
       "summary": "Comments",
-      "published": "2026-12-19T22:47:07Z",
+      "published": "2026-12-21T03:14:44Z",
       "source": "Hacker News"
     },
     {
-      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "title": "MIT IAP 2027",
+      "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
       "summary": "Comments",
-      "published": "2026-12-19T20:02:01Z",
+      "published": "2026-12-21T02:36:01Z",
       "source": "Hacker News"
     },
     {
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
+      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "url": "https://words.filippo.io/yubikey-agent-pqc/",
       "summary": "Comments",
-      "published": "2026-12-19T18:29:30Z",
+      "published": "2026-12-21T01:59:29Z",
       "source": "Hacker News"
     },
     {
-      "title": "Brilliant computer chip Diné weaving",
-      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
       "summary": "Comments",
-      "published": "2026-12-19T17:58:06Z",
+      "published": "2026-12-21T00:22:16Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "summary": "Comments",
+      "published": "2026-12-20T23:50:36Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Grok Build Adds Windows and macOS VMs for Cloud Coding Agents",
+      "url": "https://devops.com/grok-build-adds-windows-and-macos-vms-for-cloud-coding-agents",
+      "summary": "Grok Build, the AI coding platform formerly known as Cursor, can now coordinate software development and testing across Linux, Windows and macOS cloud environments within a single project. Over the past week, SpaceXSI has equipped its coding agents with new Windows and macOS virtual machines and the ability to run Android emulators. SpaceX acquired Cursor […]",
+      "published": "2026-12-20T23:47:41Z",
+      "source": "DevOps.com"
+    },
+    {
+      "title": "Unexpected goal drift during use of an internal model",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "summary": "Comments",
+      "published": "2026-12-20T23:00:07Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Mixture-of-Loops Transformer",
+      "url": "https://arxiv.org/abs/2611.34923",
+      "summary": "Comments",
+      "published": "2026-12-20T22:37:03Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Iskierka – programming language for synthetic data generation",
+      "url": "https://github.com/wojfil/iskierka",
+      "summary": "Comments",
+      "published": "2026-12-20T20:53:11Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "summary": "Comments",
+      "published": "2026-12-20T19:52:05Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Developers hand agents a human’s credentials. Then the logs say the human did it.",
+      "url": "https://thenewstack.io/ory-ai-agent-permissions/",
+      "summary": "Nearly half of the technology and security executives surveyed for a new study commissioned by identity management company Ory said The post Developers hand agents a human’s credentials. Then the logs say the human did it. appeared first on The New Stack .",
+      "published": "2026-12-20T19:30:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "A 17 year old macOS bug",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "summary": "Comments",
+      "published": "2026-12-20T18:11:16Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Your AI agent finished the job. Why does it still have access?",
+      "url": "https://thenewstack.io/1password-agents-standing-access/",
+      "summary": "As the current chief product officer at 1Password and former longtime employee at Amazon and Amazon Web Services (AWS), Aashish The post Your AI agent finished the job. Why does it still have access? appeared first on The New Stack .",
+      "published": "2026-12-20T18:00:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "summary": "Comments",
+      "published": "2026-12-20T15:06:01Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone",
+      "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
+      "summary": "We knew it was likely coming, but Bun, the JavaScript runtime acquired by Anthropic last year, has shipped the compiler The post Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone appeared first on The New Stack .",
+      "published": "2026-12-20T14:58:30Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "40C3 – Schedule Calendar",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "summary": "Comments",
+      "published": "2026-12-20T10:20:00Z",
       "source": "Hacker News"
     },
     {
@@ -91,13 +203,6 @@
       "summary": "When AI writes most of the syntax, the scarce skill on an engineering team changes. Producing a working endpoint is The post One engineer just rebuilt code review around his AI outages. Here’s why it matters for reviewers. appeared first on The New Stack .",
       "published": "2026-12-19T16:30:00Z",
       "source": "The New Stack"
-    },
-    {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "url": "https://github.com/the-shop/mitnc",
-      "summary": "Comments",
-      "published": "2026-12-19T16:14:51Z",
-      "source": "Hacker News"
     },
     {
       "title": "Your agent’s answer was wrong. Every dashboard showed green.",
@@ -109,36 +214,15 @@
     {
       "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
       "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
-      "summary": "Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process, potentially changing how engineering The post Anthropic built a programming language to verify AI-generated code — but there’s a catch appeared first on The New Stack .",
+      "summary": "Anthropic released Rattle on Thursday, a Rust-like programming language that incorporates formal verification into the build process, which could potentially The post Anthropic built a programming language to verify AI-generated code — but there’s a catch appeared first on The New Stack .",
       "published": "2026-12-19T15:30:00Z",
       "source": "The New Stack"
     },
     {
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "title": "Good Rag: Typography details and meticulous typesetting",
+      "url": "https://goodrag.design/",
       "summary": "Comments",
-      "published": "2026-12-19T15:15:45Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "What code looks like when you're blind",
-      "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "summary": "Comments",
-      "published": "2026-12-19T14:10:05Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "summary": "Comments",
-      "published": "2026-12-19T14:06:24Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-      "summary": "Comments",
-      "published": "2026-12-19T03:48:35Z",
+      "published": "2026-12-19T00:03:29Z",
       "source": "Hacker News"
     },
     {
@@ -177,13 +261,6 @@
       "source": "AWS What's New"
     },
     {
-      "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
-      "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
-      "summary": "Comments",
-      "published": "2026-12-18T22:15:24Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "A Banner Year for Insights: Reflecting on The State of Open Source Key Findings From 29 Studies, Including Return on Investment, Governance, and the Impact of AI",
       "url": "https://www.linuxfoundation.org/blog/a-banner-year-for-insights-reflecting-on-2026-research",
       "summary": "As 2026 draws to a close, I am proud to pause and reflect on a truly banner year for Linux Foundation Research. Over the past twelve months, our team published 29 empirical studies exploring the global dynamics of open source software, emerging technologies, and collaborative innovation. From examining the skills gap in our 2026 State of Tech Talent report to establishing the business case for upstream engagement in ROI for Open Source…",
@@ -203,6 +280,20 @@
       "summary": "On Friday, Meta launched Muse Glimmer 1.5, a new dense 30B open-weight model that easily outperforms recent Chinese models in The post Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac appeared first on The New Stack .",
       "published": "2026-12-18T21:00:00Z",
       "source": "The New Stack"
+    },
+    {
+      "title": "Where does one find a surviving compact X terminal?",
+      "url": "https://retrocomputing.stackexchange.com/questions/24088/small-format-x-terminal-with-el-screen",
+      "summary": "Comments",
+      "published": "2026-12-18T20:51:27Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM",
+      "url": "https://forkscript.com/",
+      "summary": "Comments",
+      "published": "2026-12-18T20:36:57Z",
+      "source": "Hacker News"
     },
     {
       "title": "How 10 cybersecurity startups are turning autonomous defense into a growth engine",
@@ -240,25 +331,11 @@
       "source": "The New Stack"
     },
     {
-      "title": "City Wikis could make the internet kinda fun again",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "summary": "Comments",
-      "published": "2026-12-18T18:47:10Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
       "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
       "summary": "With the recent release Kubernetes v1.38, file user ownership (UID) fields for configMap , secret , downwardAPI and projected volumes were promoted to beta. This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate. The problem Many popular software requires strict file ownerships, such as MongoDB replica set key files and SSHD host keys . The existing implementation creates files owned by root and therefore…",
       "published": "2026-12-18T18:30:00Z",
       "source": "Kubernetes Blog"
-    },
-    {
-      "title": "Replicas halved p99 for my vector search; shards didn't",
-      "url": "https://philipychen.com/writing/replicate-vs-shard/",
-      "summary": "Comments",
-      "published": "2026-12-18T18:23:16Z",
-      "source": "Hacker News"
     },
     {
       "title": "OpenAI’s new voice agent can hear you say ‘stop’ and keep working anyway",
@@ -317,13 +394,6 @@
       "source": "Google Cloud Blog"
     },
     {
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Generative media: Nano Banana 3, Veo 3.1, Gemini Omni 1.2 Flash, Lyria 3 Pro, and…",
-      "published": "2026-12-18T17:00:00Z",
-      "source": "Google Cloud Blog"
-    },
-    {
       "title": "The year in Google Cloud - 2026",
       "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
       "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product announcements, the year was defined by practical engineering guides, infrastructure breakthroughs, security playbooks and…",
@@ -345,6 +415,13 @@
       "source": "Google Cloud Blog"
     },
     {
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Generative media: Nano Banana 3, Veo 3.1, Gemini Omni 1.2 Flash, Lyria 3 Pro, and…",
+      "published": "2026-12-18T17:00:00Z",
+      "source": "Google Cloud Blog"
+    },
+    {
       "title": "What we shipped on Docker Hub in 2026",
       "url": "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/",
       "summary": "Docker Hub is the world's largest container registry, serving more than 20 billion pulls a month. It is the default upstream source for teams building with containers, including those running production environments from their own registries. In 2026, coding agents got really good at building software. They can now make many of the decisions developers...",
@@ -352,16 +429,16 @@
       "source": "Docker Blog"
     },
     {
-      "title": "ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI",
-      "url": "https://thenewstack.io/chatgpt-intelligent-ui-compiler/",
-      "summary": "“Seeing is believing,” “a picture is worth a thousand words,” “actions speak louder than words,” and a million other sayings The post ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI appeared first on The New Stack .",
+      "title": "Tokens, trust and ROI: Business lessons from 11 tech leaders on AI",
+      "url": "https://thenewstack.io/tokens-trust-roi-ai/",
+      "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post Tokens, trust and ROI: Business lessons from 11 tech leaders on AI appeared first on The New Stack .",
       "published": "2026-12-18T17:00:00Z",
       "source": "The New Stack"
     },
     {
-      "title": "Tokens, trust and ROI: Business lessons from 11 tech leaders on AI",
-      "url": "https://thenewstack.io/tokens-trust-roi-ai/",
-      "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post Tokens, trust and ROI: Business lessons from 11 tech leaders on AI appeared first on The New Stack .",
+      "title": "ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI",
+      "url": "https://thenewstack.io/chatgpt-intelligent-ui-compiler/",
+      "summary": "“Seeing is believing,” “a picture is worth a thousand words,” “actions speak louder than words,” and a million other sayings The post ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI appeared first on The New Stack .",
       "published": "2026-12-18T17:00:00Z",
       "source": "The New Stack"
     },
@@ -443,17 +520,31 @@
       "source": "DevOps.com"
     },
     {
-      "title": "Notes from atop the A.I. summit",
-      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "title": "Formal Methods Theater",
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
       "summary": "Comments",
-      "published": "2026-12-18T13:52:39Z",
+      "published": "2026-12-18T14:58:17Z",
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
-      "url": "https://github.com/jordanful/supergif",
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
       "summary": "Comments",
-      "published": "2026-12-18T13:13:40Z",
+      "published": "2026-12-18T14:51:24Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The rise and fall of hallucinated citations",
+      "url": "https://paperpile.com/blog/rise-and-fall-hallucinations/",
+      "summary": "Comments",
+      "published": "2026-12-18T14:00:38Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "It took me 13 years to build a successor to Excel VBA",
+      "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+      "summary": "Comments",
+      "published": "2026-12-18T13:09:41Z",
       "source": "Hacker News"
     },
     {
@@ -462,6 +553,20 @@
       "summary": "Discussion regarding the recent NSA advisory on post-quantum cryptography and its implications for Istio. The Istio Product Security Working Group (PSWG), Steering Committee and Technical Oversight Committee would like to acknowledge and discuss the recent NSA...",
       "published": "2026-12-18T12:30:00Z",
       "source": "CNCF Blog"
+    },
+    {
+      "title": "Rocq4All: A certified kernel for Lean and Rocq",
+      "url": "https://galilei.com/research/who-specs-the-provers/",
+      "summary": "Comments",
+      "published": "2026-12-18T12:08:22Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Speculative Design in Unreasonable Times",
+      "url": "https://maggieappleton.com/unreasonable-times",
+      "summary": "Comments",
+      "published": "2026-12-18T09:37:49Z",
+      "source": "Hacker News"
     },
     {
       "title": "The Hidden Cost of Open Vulnerabilities: What Unfixed Flaws Really Cost Engineering Teams",
@@ -534,13 +639,6 @@
       "source": "AWS What's New"
     },
     {
-      "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
-      "summary": "Amazon SageMaker AI Generative AI Inference Recommendations now lets customers set numeric performance targets. Customers enter targets such as p90 end-to-end latency of 8,500 milliseconds or less, at least 20 requests per second, or at most $1.00 per million output tokens. SageMaker AI shows which benchmarked configurations meet the target and their costs. Teams deploying models to production have performance requirements, such as 90%…",
-      "published": "2026-12-18T08:00:00Z",
-      "source": "AWS What's New"
-    },
-    {
       "title": "AWS WAF introduces granular IP category labels for anonymization sources",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
       "summary": "AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the anonymizing source can be identified, AWS WAF also labels the request with the provider name. Compared with the Anonymous IP list managed rule group, IP category labels are more granular and cover a broader set of IP addresses. You don't need to…",
@@ -548,11 +646,11 @@
       "source": "AWS What's New"
     },
     {
-      "title": "GitHub Noodles Gives Developers and Coding Agents a Shared Place to Plan",
-      "url": "https://devops.com/github-noodles-gives-developers-and-coding-agents-a-shared-place-to-plan",
-      "summary": "GitHub is moving AI-assisted software development upstream with Noodles, a collaborative workspace that connects project planning, architectural decisions and prototypes directly to code. Meanwhile, expanded Copilot capabilities bring new opportunities and governance challenges for engineering teams.",
-      "published": "2026-12-18T07:50:17Z",
-      "source": "DevOps.com"
+      "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
+      "summary": "Amazon SageMaker AI Generative AI Inference Recommendations now lets customers set numeric performance targets. Customers enter targets such as p90 end-to-end latency of 8,500 milliseconds or less, at least 20 requests per second, or at most $1.00 per million output tokens. SageMaker AI shows which benchmarked configurations meet the target and their costs. Teams deploying models to production have performance requirements, such as 90%…",
+      "published": "2026-12-18T08:00:00Z",
+      "source": "AWS What's New"
     },
     {
       "title": "Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch",
@@ -562,32 +660,11 @@
       "source": "AWS What's New"
     },
     {
-      "title": "Your CI/CD Pipeline Is the New Perimeter — And Most Teams Leave It Unlocked",
-      "url": "https://devops.com/your-ci-cd-pipeline-is-the-new-perimeter-and-most-teams-leave-it-unlocked",
-      "summary": "For years, the security conversation around DevOps was mostly about what ships: scanning the code, scanning the container, scanning the artifact before it hits production. That conversation missed the part of the system attackers have increasingly found easier to target — the pipeline itself. 2026 has made that hard to ignore. According to CloudSEK, a […]",
-      "published": "2026-12-18T02:26:10Z",
-      "source": "DevOps.com"
-    },
-    {
-      "title": "FLAME: Modified LAME MP3 encoder",
-      "url": "https://github.com/marcoarment/flame",
-      "summary": "Comments",
-      "published": "2026-12-18T01:47:45Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
       "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
       "summary": "Antler , a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a year. Their commitment to founders is renowned, and aligns closely with our own ethos here at Google for Startups . We both recognize how important the technical choices founders make in their earliest weeks are to shaping how far and how…",
       "published": "2026-12-18T01:00:00Z",
       "source": "Google Cloud Blog"
-    },
-    {
-      "title": "We Still Need to Memorise",
-      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-      "summary": "Comments",
-      "published": "2026-12-18T00:31:00Z",
-      "source": "Hacker News"
     },
     {
       "title": "The NSPM-19 clock is running on your agency's code",
@@ -681,20 +758,6 @@
       "source": "The New Stack"
     },
     {
-      "title": "Kargo and Argo CD Take Software Delivery to Fleet Scale in the AI Era",
-      "url": "https://devops.com/kargo-and-argo-cd-take-software-delivery-to-fleet-scale-in-the-ai-era",
-      "summary": "Akuity CEO Hong Wang joins Alan Shimel to discuss GitOps at fleet scale, using Kargo and Argo CD to promote releases and roll them out progressively.",
-      "published": "2026-12-17T19:02:59Z",
-      "source": "DevOps.com"
-    },
-    {
-      "title": "The AI Software Factory Needs More Than Two Robots in a Desert",
-      "url": "https://devops.com/the-ai-software-factory-needs-more-than-two-robots-in-a-desert",
-      "summary": "Port’s Baruch Sadogursky joins Alan Shimel to explain why an AI software factory needs developer platforms, focused agent tools and risk-based review.",
-      "published": "2026-12-17T19:02:51Z",
-      "source": "DevOps.com"
-    },
-    {
       "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
       "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
       "summary": "AI/ML training, batch processing and other distributed workloads need the scheduler to treat a group of Pods as one unit: place all of it or none of it, keep it close together on the network, and preempt it as a whole rather than Pod by Pod. Since Kubernetes v1.35, the Workload-Aware Scheduling (WAS) effort has been building these capabilities into kube-scheduler , one release at a time. In Kubernetes v1.38, topology-aware scheduling…",
@@ -709,16 +772,16 @@
       "source": "AWS What's New"
     },
     {
-      "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
-      "summary": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is already available in both Regions. This expansion helps government agencies and regulated industries orchestrate workflows at scale in AWS GovCloud (US) using Apache Airflow. You can create Amazon MWAA Provisioned environments in AWS GovCloud…",
+      "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
+      "summary": "Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a new tool that helps you plan your Amazon EVS host and storage needs based on your existing VMware footprint. Amazon EC2 i7ie instances are powered by 5th generation Intel Xeon Scalable processors. Each i7ie.metal-24xl…",
       "published": "2026-12-17T18:00:00Z",
       "source": "AWS What's New"
     },
     {
-      "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
-      "summary": "Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a new tool that helps you plan your Amazon EVS host and storage needs based on your existing VMware footprint. Amazon EC2 i7ie instances are powered by 5th generation Intel Xeon Scalable processors. Each i7ie.metal-24xl…",
+      "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
+      "summary": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is already available in both Regions. This expansion helps government agencies and regulated industries orchestrate workflows at scale in AWS GovCloud (US) using Apache Airflow. You can create Amazon MWAA Provisioned environments in AWS GovCloud…",
       "published": "2026-12-17T18:00:00Z",
       "source": "AWS What's New"
     },
@@ -800,13 +863,6 @@
       "source": "Google Cloud Blog"
     },
     {
-      "title": "The Icing Problem",
-      "url": "https://icinganalysis.github.io/the-icing-problem.html",
-      "summary": "Comments",
-      "published": "2026-12-17T16:40:17Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "Docker Sandboxes Now Come with Built-in Inference",
       "url": "https://www.docker.com/blog/docker-sandboxes-built-in-inference/",
       "summary": "Developers can now directly access leading open-weight models with no API keys to configure and no external inference accounts to manage.",
@@ -842,17 +898,10 @@
       "source": "The New Stack"
     },
     {
-      "title": "The idea was so cool I just had to try it",
-      "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
       "summary": "Comments",
-      "published": "2026-12-17T13:20:14Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "5k chariots: the largest chariot battle ever fought",
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
-      "summary": "Comments",
-      "published": "2026-12-17T12:43:59Z",
+      "published": "2026-12-17T14:00:17Z",
       "source": "Hacker News"
     },
     {
@@ -919,13 +968,6 @@
       "source": "Google Cloud Blog"
     },
     {
-      "title": "The reconstructed Simula 1986 standard is now available",
-      "url": "https://news.ycombinator.com/item?id=50929628",
-      "summary": "Comments",
-      "published": "2026-12-17T02:15:52Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "Argo CD v3.7: The GitOps Singularity",
       "url": "https://blog.argoproj.io/argo-cd-v3-7-the-gitops-singularity-492ac33aaf44?source=rss----21be29067291---4",
       "summary": "We’re happy to announce the release of Argo CD 3.7 RC1! We can’t promise 3.7 is the release where GitOps becomes self-aware, but it is the one where Argo CD gets a lot faster and leaner at scale, and closes several long-standing feature requests, some open since 2020. In this post, we’ll highlight the most significant updates. Repository Server Enhancements Sparse Checkout for Git Repositories Thanks to @blakepettersson (Akuity), the…",
@@ -975,13 +1017,6 @@
       "source": "The New Stack"
     },
     {
-      "title": "Anthropic wants AI agents to control physical hardware — interest was 46 times higher than expected",
-      "url": "https://thenewstack.io/anthropic-arm-hardware-standard/",
-      "summary": "Anthropic announced Wednesday that Arm is a leading co-developer of the Model Hardware Standard (MHS), extending the specification to let The post Anthropic wants AI agents to control physical hardware — interest was 46 times higher than expected appeared first on The New Stack .",
-      "published": "2026-12-16T22:25:06Z",
-      "source": "The New Stack"
-    },
-    {
       "title": "CVE-2026-153332",
       "url": "https://github.com/kubernetes/kubernetes/issues/145015",
       "summary": "@kubernetes/client-node legacy gcp and azure auth providers bypass ExecCredentialPluginPolicy",
@@ -1010,46 +1045,11 @@
       "source": "Google Cloud Blog"
     },
     {
-      "title": "Developers are putting AI agents to work. Can they see the full picture?",
-      "url": "https://thenewstack.io/opensearchcon-2027-europe-speaker-proposals/",
-      "summary": "OpenSearchCon Europe is back for another two-day event on April 7-8, 2027, in Berlin, bringing together the growing OpenSearch community The post Developers are putting AI agents to work. Can they see the full picture? appeared first on The New Stack .",
-      "published": "2026-12-16T18:05:47Z",
-      "source": "The New Stack"
-    },
-    {
-      "title": "Google gave researchers 48 hours with Gemini Titanium — they found more than 100 zero-days",
-      "url": "https://thenewstack.io/gemini-titanium-cybersecurity-model/",
-      "summary": "Five security researchers and research groups discovered and reported more than 100 zero-day vulnerabilities during 48 hours of early access The post Google gave researchers 48 hours with Gemini Titanium — they found more than 100 zero-days appeared first on The New Stack .",
-      "published": "2026-12-16T17:52:46Z",
-      "source": "The New Stack"
-    },
-    {
       "title": "How to use evals to make GitHub Copilot more effective",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
       "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
       "published": "2026-12-16T17:31:44Z",
       "source": "GitHub Blog"
-    },
-    {
-      "title": "The best of Cyber Defense Summit 2026, now on demand",
-      "url": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/",
-      "summary": "Threat actors in 2026 built networks of agents that can automate scans and accelerate operations — and in some cases, even compromise systems in under six hours. To help defenders stay ahead of today’s threats, Google Cloud gathered security experts, practitioners, and government leaders at our annual Cyber Defense Summit in Washington, D.C., to candidly share observations, engage in strategic discussions on defense architectures, and…",
-      "published": "2026-12-16T17:00:00Z",
-      "source": "Google Cloud Blog"
-    },
-    {
-      "title": "A year in milliseconds: 2026 Radar Year in Review",
-      "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
-      "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
-      "published": "2026-12-16T14:01:07Z",
-      "source": "Cloudflare Blog"
-    },
-    {
-      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
-      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
-      "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
-      "published": "2026-12-16T14:00:00Z",
-      "source": "Cloudflare Blog"
     }
   ],
   "sources": [
