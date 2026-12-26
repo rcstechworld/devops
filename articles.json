@@ -1,6 +1,216 @@
 {
-  "updatedAt": "2026-12-25T12:27:28Z",
+  "updatedAt": "2026-12-26T11:49:22Z",
   "articles": [
+    {
+      "title": "London's facial recognition cameras blur the lines between security and privacy",
+      "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+      "summary": "Comments",
+      "published": "2026-12-26T11:10:31Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "summary": "Comments",
+      "published": "2026-12-26T10:26:18Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Happy Eyeballs v3 in Firefox",
+      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "summary": "Comments",
+      "published": "2026-12-26T06:49:32Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Bookworm is a 3D PDF reader",
+      "url": "https://github.com/resarytrew/bookworm",
+      "summary": "Comments",
+      "published": "2026-12-26T06:32:15Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "summary": "Comments",
+      "published": "2026-12-26T06:21:09Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "summary": "Comments",
+      "published": "2026-12-26T01:53:14Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "summary": "Comments",
+      "published": "2026-12-26T00:39:14Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "summary": "Comments",
+      "published": "2026-12-25T23:17:07Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "150 Years of the Telephone",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "summary": "Comments",
+      "published": "2026-12-25T22:34:07Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "summary": "Comments",
+      "published": "2026-12-25T21:29:57Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "summary": "Comments",
+      "published": "2026-12-25T20:26:59Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead",
+      "url": "https://thenewstack.io/ruby-ai-agent-debugger/",
+      "summary": "AI coding agents can run into a peculiar problem when debugging Ruby applications. If the agent’s shell tool waits for The post An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead appeared first on The New Stack .",
+      "published": "2026-12-25T20:09:27Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "summary": "Comments",
+      "published": "2026-12-25T20:05:39Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "summary": "Comments",
+      "published": "2026-12-25T19:58:31Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "summary": "Comments",
+      "published": "2026-12-25T19:53:20Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "summary": "Comments",
+      "published": "2026-12-25T18:32:19Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Challenging projects every programmer should try (2019)",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "summary": "Comments",
+      "published": "2026-12-25T18:26:27Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "summary": "Comments",
+      "published": "2026-12-25T18:01:56Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Best of 2026: Atlassian Extends AI Reach of Jira Into Agentic Engineering Workflows",
+      "url": "https://devops.com/best-of-2026-atlassian-extends-ai-reach-of-jira-into-agentic-engineering-workflows",
+      "summary": "Editor’s note: Originally published July 15, 2026, this was one of DevOps.com’s most-read stories of the year. Atlassian today extended the scope of tasks that artificial intelligence (AI) can automate directly from its Jira project management software, including assigning work to an AI coding agent. Initially, Jira integration with AI coding tools includes Claude Code […]",
+      "published": "2026-12-25T18:00:00Z",
+      "source": "DevOps.com"
+    },
+    {
+      "title": "World's largest telescope dome perform its first half-turn",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "summary": "Comments",
+      "published": "2026-12-25T17:57:49Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Leonard Bernstein – What is a Melody? [video]",
+      "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+      "summary": "Comments",
+      "published": "2026-12-25T17:44:51Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Earendil, the team behind Pi, thinks coding agents are too lonely",
+      "url": "https://thenewstack.io/pi-roam-agent-multiplayer/",
+      "summary": "Earendil’s Pi Roam moves the Pi coding agent into a shared workspace with roles for each person. But the public alpha ships without sandboxing. The post Earendil, the team behind Pi, thinks coding agents are too lonely appeared first on The New Stack .",
+      "published": "2026-12-25T16:16:42Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "summary": "Comments",
+      "published": "2026-12-25T15:49:54Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "summary": "Comments",
+      "published": "2026-12-25T15:34:21Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Post-Millennium Problem 1",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+      "summary": "Comments",
+      "published": "2026-12-25T14:11:51Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "summary": "Comments",
+      "published": "2026-12-25T14:05:26Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Best of 2026: IBM Bob Takes AI Coding Assistants to the Next Level",
+      "url": "https://devops.com/best-of-2026-ibm-bob-takes-ai-coding-assistants-to-the-next-level",
+      "summary": "IBM Bob goes beyond AI-assisted coding to support the full software development lifecycle — with governance, security, and multi-model orchestration built in.",
+      "published": "2026-12-25T14:00:00Z",
+      "source": "DevOps.com"
+    },
+    {
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "summary": "Comments",
+      "published": "2026-12-25T13:35:44Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "When can you retire a signing algorithm?",
+      "url": "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/",
+      "summary": "A path to cryptoagility with SPIRE If you maintain a software library, you probably know when you last shipped a security fix. It’s usually harder to say when the last application that depends on your library...",
+      "published": "2026-12-25T12:30:00Z",
+      "source": "CNCF Blog"
+    },
+    {
+      "title": "The Teletext Museum",
+      "url": "https://teletext.mb21.co.uk/",
+      "summary": "Comments",
+      "published": "2026-12-25T12:03:11Z",
+      "source": "Hacker News"
+    },
     {
       "title": "When OpenTelemetry context survives a message broker, and when it doesn’t",
       "url": "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/",
@@ -9,87 +219,24 @@
       "source": "CNCF Blog"
     },
     {
-      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
-      "url": "https://yle.fi/a/74-20264001",
+      "title": "A V.92 software modem that connects to real modems, plus the BBS",
+      "url": "https://github.com/D-Modem",
       "summary": "Comments",
-      "published": "2026-12-25T11:44:04Z",
+      "published": "2026-12-25T10:52:14Z",
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "url": "https://pixelart.studio/",
+      "title": "C-Portify: USB-B to USB-C conversion kit",
+      "url": "https://github.com/1c3d1v3r/C-Portify",
       "summary": "Comments",
-      "published": "2026-12-25T11:34:31Z",
+      "published": "2026-12-25T09:12:35Z",
       "source": "Hacker News"
     },
     {
-      "title": "CollectWise (YC F24) Is Hiring",
-      "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+      "title": "A proposal for a new KDE design system",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
       "summary": "Comments",
-      "published": "2026-12-25T07:01:20Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "url": "https://regolith-desktop.com/",
-      "summary": "Comments",
-      "published": "2026-12-25T06:44:12Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Evenlab, a new color space",
-      "url": "https://meetevenlab.vercel.app/",
-      "summary": "Comments",
-      "published": "2026-12-25T05:54:30Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "summary": "Comments",
-      "published": "2026-12-25T05:34:38Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Windows 3.1 source code from OS/2 leaked",
-      "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-      "summary": "Comments",
-      "published": "2026-12-25T04:43:34Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Anacron was backdoored, what now",
-      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-      "summary": "Comments",
-      "published": "2026-12-25T03:05:17Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "What's New in Ruby 4.1",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/",
-      "summary": "Comments",
-      "published": "2026-12-25T02:58:54Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Zerotier Data Security Incident",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "summary": "Comments",
-      "published": "2026-12-25T02:49:27Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "url": "https://calif.io/research/airdrop",
-      "summary": "Comments",
-      "published": "2026-12-24T21:42:31Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Roc is sans-io",
-      "url": "https://arjunbajaj.com/roc-is-sans-io/",
-      "summary": "Comments",
-      "published": "2026-12-24T20:40:16Z",
+      "published": "2026-12-25T04:38:21Z",
       "source": "Hacker News"
     },
     {
@@ -107,25 +254,11 @@
       "source": "The New Stack"
     },
     {
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "summary": "Comments",
-      "published": "2026-12-24T19:48:05Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air",
       "url": "https://thenewstack.io/fermion-neutrino-2-local/",
       "summary": "On Wednesday, Fermion Research released Neutrino-2. This compressed version of Thinking Machines Lab’s 26.4-billion-parameter reasoning model, Inkling-2-Mini, lowers the model’s The post A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air appeared first on The New Stack .",
       "published": "2026-12-24T19:09:02Z",
       "source": "The New Stack"
-    },
-    {
-      "title": "An Ode to Header Files (2025)",
-      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-      "summary": "Comments",
-      "published": "2026-12-24T18:33:57Z",
-      "source": "Hacker News"
     },
     {
       "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
@@ -142,60 +275,11 @@
       "source": "DevOps.com"
     },
     {
-      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-      "summary": "Comments",
-      "published": "2026-12-24T17:05:01Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Tell HN: Merry Christmas",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "summary": "Comments",
-      "published": "2026-12-24T15:58:26Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "summary": "Comments",
-      "published": "2026-12-24T15:42:51Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "Best of 2026: A Blog Post About COBOL Just Cost IBM $30 Billion. Here’s What Actually Happened.",
       "url": "https://devops.com/best-of-2026-a-blog-post-about-cobol-just-cost-ibm-30-billion-heres-what-actually-happened",
       "summary": "A single Anthropic blog post wiped billions off IBM’s market value—but the AI-driven COBOL modernization it described has existed for years. This is a case study in how AI hype, not fundamentals, is driving market volatility.",
       "published": "2026-12-24T14:00:00Z",
       "source": "DevOps.com"
-    },
-    {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "summary": "Comments",
-      "published": "2026-12-24T11:33:09Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "summary": "Comments",
-      "published": "2026-12-24T11:23:22Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-      "url": "https://mackgrenfell.com/berlin-wall",
-      "summary": "Comments",
-      "published": "2026-12-24T11:07:04Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "I built a live commentator for my kids' table hockey game",
-      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-      "summary": "Comments",
-      "published": "2026-12-24T10:33:33Z",
-      "source": "Hacker News"
     },
     {
       "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
@@ -205,25 +289,11 @@
       "source": "AWS What's New"
     },
     {
-      "title": "The IBM mainframe: How it runs and why it survives (2023)",
-      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-      "summary": "Comments",
-      "published": "2026-12-24T03:58:11Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "Why Our Server Won’t Let a School Bus Trip Close Early",
       "url": "https://devops.com/why-our-server-wont-let-a-school-bus-trip-close-early",
       "summary": "School transportation safety failures can share a pattern: a required step existed, and the workflow let someone skip it. I ran into this building a platform for school bus operators (disclosure: I co-founded the company). A bus run has steps that must happen: a pre-trip inspection, a check at every stop, and a sweep at […]",
       "published": "2026-12-24T01:07:57Z",
       "source": "DevOps.com"
-    },
-    {
-      "title": "The hard problem of consciousness doesn't correlate with anything",
-      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-      "summary": "Comments",
-      "published": "2026-12-23T23:50:16Z",
-      "source": "Hacker News"
     },
     {
       "title": "Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch",
@@ -240,25 +310,11 @@
       "source": "AWS What's New"
     },
     {
-      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-      "summary": "Comments",
-      "published": "2026-12-23T20:50:59Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
       "summary": "AWS announces in-place upgrades for Windows 11 Bring Your Own License (BYOL) WorkSpaces, so customers can move to a newer Windows version in place. Users keep their apps and data during the upgrade. The benefit for customers is a direct path to a current Windows release on the WorkSpaces they already run. Upgrades happen in place as new Windows versions arrive, keeping pace with Microsoft's release cadence. Users keep their apps and…",
       "published": "2026-12-23T20:37:00Z",
       "source": "AWS What's New"
-    },
-    {
-      "title": "Show HN: Say Sans – see how English sounds",
-      "url": "https://adam.am/saysans/",
-      "summary": "Comments",
-      "published": "2026-12-23T20:34:29Z",
-      "source": "Hacker News"
     },
     {
       "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
@@ -359,13 +415,6 @@
       "source": "The New Stack"
     },
     {
-      "title": "I spent three months investigating Pangram's false positives",
-      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-      "summary": "Comments",
-      "published": "2026-12-23T14:39:11Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "Hyrum’s law: When AI coding choices become dependencies",
       "url": "https://thenewstack.io/inferred-behavior-ai-authored-code/",
       "summary": "AI coding agents fill gaps in your specifications with their own decisions. Here's how to spot, ratify or override that inferred behavior before users depend on it. The post Hyrum’s law: When AI coding choices become dependencies appeared first on The New Stack .",
@@ -392,13 +441,6 @@
       "summary": "Back-to-back CVE announcements bring a stack of work: identify affected components, test the fixes, track upstream releases, and get patches into production. When the vulnerabilities affect different layers of your Kubernetes environments, each update comes with...",
       "published": "2026-12-23T12:00:00Z",
       "source": "CNCF Blog"
-    },
-    {
-      "title": "Cutting files is a broken abstraction",
-      "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
-      "summary": "Comments",
-      "published": "2026-12-23T10:29:11Z",
-      "source": "Hacker News"
     },
     {
       "title": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
@@ -821,20 +863,6 @@
       "source": "AWS What's New"
     },
     {
-      "title": "Getting Started with Open Models",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "summary": "Comments",
-      "published": "2026-12-21T14:59:51Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ten Great DevOps Job Opportunities",
-      "url": "https://devops.com/ten-great-devops-job-opportunities-37",
-      "summary": "DevOps.com is now providing a weekly DevOps jobs report through which opportunities for DevOps professionals will be highlighted as part of an effort to better serve our audience. Our goal in these challenging economic times is to make it just that much easier for DevOps professionals to advance their careers. Of course, the pool of […]",
-      "published": "2026-12-21T14:35:13Z",
-      "source": "DevOps.com"
-    },
-    {
       "title": "Store and query sensor data in Python without running a database",
       "url": "https://thenewstack.io/python-sensor-data-influxdb/",
       "summary": "Reading a sensor from Python takes a few lines of code, but figuring out where to keep the readings is The post Store and query sensor data in Python without running a database appeared first on The New Stack .",
@@ -856,13 +884,6 @@
       "source": "Cloudflare Blog"
     },
     {
-      "title": "AI agents can write the query. They still don’t know what “revenue” means.",
-      "url": "https://thenewstack.io/agentic-analytics-business-ontology/",
-      "summary": "Ask an analytics agent for last quarter’s net revenue in EMEA, and watch what happens before it answers. It finds The post AI agents can write the query. They still don’t know what “revenue” means. appeared first on The New Stack .",
-      "published": "2026-12-21T14:00:00Z",
-      "source": "The New Stack"
-    },
-    {
       "title": "AWS Storage Gateway now supports LDAPS for Active Directory on S3 File Gateway",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/storage-gateway-ldaps-s3-file-gateway/",
       "summary": "AWS Storage Gateway now supports LDAP over TLS (LDAPS) between Amazon S3 File Gateway and Microsoft Active Directory for SMB file shares. This encrypts directory traffic between your gateway and your domain controllers. Many organizations require LDAPS for all Active Directory connections as part of their security standards. S3 File Gateway trusts only domain controllers whose certificates are signed by a certificate authority (CA) you…",
@@ -877,25 +898,11 @@
       "source": "CNCF Blog"
     },
     {
-      "title": "NVIDIA’s Nemotron Cascade 3 Puts Agentic Coding in a 3B-Active Open Model",
-      "url": "https://devops.com/nvidias-nemotron-cascade-3-puts-agentic-coding-in-a-3b-active-open-model",
-      "summary": "NVIDIA's Nemotron-Labs Cascade-3 offers enterprises an alternative to API-dependent coding agents, combining efficient model architecture with self-hosting potential and competitive vendor-reported benchmarks.",
-      "published": "2026-12-21T06:21:19Z",
-      "source": "DevOps.com"
-    },
-    {
       "title": "What's new in Git 2.98.0?",
       "url": "https://about.gitlab.com/blog/whats-new-in-git-2-98-0/",
       "summary": "The Git project released Git 2.98.0 on December 21, 2026. Let's look at some of the highlights of the release, including contributions from the Git team at GitLab. Getting ready for Git 3.0 As we covered in our Git 2.56 article , Git jumps from 2.56 straight to 2.98 to signal that Git 3.0 is close. The plan is now one more release, 2.99, followed by 2.99.1 and 3.0 shipping together in Spring 2027. The two will differ only in whether…",
       "published": "2026-12-21T00:00:00Z",
       "source": "GitLab Blog"
-    },
-    {
-      "title": "Developers hand agents a human’s credentials. Then the logs say the human did it.",
-      "url": "https://thenewstack.io/ory-ai-agent-permissions/",
-      "summary": "Nearly half of the technology and security executives surveyed for a new study commissioned by identity management company Ory said The post Developers hand agents a human’s credentials. Then the logs say the human did it. appeared first on The New Stack .",
-      "published": "2026-12-20T19:30:00Z",
-      "source": "The New Stack"
     },
     {
       "title": "CVE-2026-153061",
@@ -975,13 +982,6 @@
       "source": "Google Cloud Blog"
     },
     {
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Generative media: Nano Banana 3, Veo 3.1, Gemini Omni 1.2 Flash, Lyria 3 Pro, and…",
-      "published": "2026-12-18T17:00:00Z",
-      "source": "Google Cloud Blog"
-    },
-    {
       "title": "The year in Google Cloud - 2026",
       "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
       "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product announcements, the year was defined by practical engineering guides, infrastructure breakthroughs, security playbooks and…",
@@ -999,6 +999,13 @@
       "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
       "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
       "summary": "Today, we’re introducing the Looker plugin for the Data agent in ChatGPT Work . The plugin connects ChatGPT Work directly to the Looker semantic layer, so your teams can ask business questions in plain language and build interactive charts and dashboards from governed enterprise data. Because Looker compiles every query using LookML , its semantic modeling language, answers stay grounded in consistent metric definitions while enforcing…",
+      "published": "2026-12-18T17:00:00Z",
+      "source": "Google Cloud Blog"
+    },
+    {
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Generative media: Nano Banana 3, Veo 3.1, Gemini Omni 1.2 Flash, Lyria 3 Pro, and…",
       "published": "2026-12-18T17:00:00Z",
       "source": "Google Cloud Blog"
     },
@@ -1043,13 +1050,6 @@
       "summary": "Antler , a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a year. Their commitment to founders is renowned, and aligns closely with our own ethos here at Google for Startups . We both recognize how important the technical choices founders make in their earliest weeks are to shaping how far and how…",
       "published": "2026-12-18T01:00:00Z",
       "source": "Google Cloud Blog"
-    },
-    {
-      "title": "The NSPM-19 clock is running on your agency's code",
-      "url": "https://about.gitlab.com/blog/nspm-19-clock-running-agency-code/",
-      "summary": "On December 11, 2026, the White House signed National Security Presidential Memorandum 19 (NSPM-19). It gives federal civilian agencies 15 days to name an Action Officer, 30 days to inventory every internet-facing system they run, and 90 days to assess and fix what they find, using artificial intelligence (AI) tools to do it. The timelines are short because the attacks are already here. In the week before the memo, AI-driven attacks…",
-      "published": "2026-12-18T00:00:00Z",
-      "source": "GitLab Blog"
     }
   ],
   "sources": [
