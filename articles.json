@@ -1,46 +1,242 @@
 {
-  "updatedAt": "2026-12-30T12:59:37Z",
+  "updatedAt": "2026-12-31T13:19:46Z",
   "articles": [
     {
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
       "summary": "Comments",
-      "published": "2026-12-30T10:37:45Z",
+      "published": "2026-12-31T12:15:39Z",
       "source": "Hacker News"
     },
     {
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "url": "https://arxiv.org/abs/2612.42643",
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
+      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
       "summary": "Comments",
-      "published": "2026-12-30T07:55:12Z",
+      "published": "2026-12-31T11:11:00Z",
       "source": "Hacker News"
     },
     {
-      "title": "Beating Neural Nets with Code",
-      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "title": "Tell HN: Happy New Year",
+      "url": "https://news.ycombinator.com/item?id=51130763",
       "summary": "Comments",
-      "published": "2026-12-30T06:35:19Z",
+      "published": "2026-12-31T10:11:24Z",
       "source": "Hacker News"
     },
     {
-      "title": "Beating Super Mario Bros. In Under 1 Minute",
-      "url": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
+      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "url": "https://news.ycombinator.com/item?id=51130664",
       "summary": "Comments",
-      "published": "2026-12-30T05:06:33Z",
+      "published": "2026-12-31T09:58:59Z",
       "source": "Hacker News"
     },
     {
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "title": "ARTEX attacks and how to stop them",
+      "url": "https://stopartex.com/ttps",
       "summary": "Comments",
-      "published": "2026-12-30T04:39:27Z",
+      "published": "2026-12-31T09:42:04Z",
       "source": "Hacker News"
     },
     {
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
       "summary": "Comments",
-      "published": "2026-12-29T23:33:38Z",
+      "published": "2026-12-31T09:16:33Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "summary": "Comments",
+      "published": "2026-12-31T08:50:46Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "summary": "Comments",
+      "published": "2026-12-31T08:00:01Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "url": "https://github.com/sunmodza/picgrep",
+      "summary": "Comments",
+      "published": "2026-12-31T07:55:34Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "summary": "Comments",
+      "published": "2026-12-31T07:49:12Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "summary": "Comments",
+      "published": "2026-12-31T06:05:35Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Computer, Please",
+      "url": "https://computerplease.dev/",
+      "summary": "Comments",
+      "published": "2026-12-31T01:19:32Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents",
+      "url": "https://thenewstack.io/github-stars-ai-agents/",
+      "summary": "2026 was a momentous year for open source software, with the rise of AI agents fundamentally changing how software is The post 244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents appeared first on The New Stack .",
+      "published": "2026-12-31T00:16:29Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "summary": "Comments",
+      "published": "2026-12-30T22:47:32Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "summary": "Comments",
+      "published": "2026-12-30T22:09:49Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Pull once, serve every replica: faster vLLM model loading with MatrixHub",
+      "url": "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/",
+      "summary": "When a vLLM cluster scales out, every new GPU node downloads the same model from the public Hugging Face Hub. It is one of the most common startup bottlenecks in self-hosted inference: the weights of a...",
+      "published": "2026-12-30T21:45:28Z",
+      "source": "CNCF Blog"
+    },
+    {
+      "title": "ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm.",
+      "url": "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/",
+      "summary": "Nearly six months after ByteDance merged a security fix on GitHub, the latest versions of two MCP servers bundled with The post ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm. appeared first on The New Stack .",
+      "published": "2026-12-30T20:16:11Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "RSS is the modern web at a more sensible pace",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "summary": "Comments",
+      "published": "2026-12-30T20:12:23Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Best of 2026: HashiCorp Suspends HCP Terraform Cloud Service After Intrusion",
+      "url": "https://devops.com/best-of-2026-hashicorp-suspends-hcp-terraform-cloud-service-after-intrusion",
+      "summary": "HashiCorp has temporarily suspended its hosted HCP Terraform service following the discovery of unauthorized access. The incident, alongside a separate investigation into compromised CI systems, highlights the risks posed by trusted automation accounts, release credentials and software supply chain attacks.",
+      "published": "2026-12-30T18:00:00Z",
+      "source": "DevOps.com"
+    },
+    {
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
+      "summary": "Comments",
+      "published": "2026-12-30T17:21:28Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license.",
+      "url": "https://thenewstack.io/telegram-tinyasr-apache-license/",
+      "summary": "In early December, Kamoliddin Ashurov, a developer building an AI desktop assistant called Momiq, offered Telegram’s speech recognition library maintainer The post A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license. appeared first on The New Stack .",
+      "published": "2026-12-30T17:18:12Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "summary": "Comments",
+      "published": "2026-12-30T16:50:14Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The ‘No Claude’ license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic",
+      "url": "https://thenewstack.io/no-claude-license-mitnc/",
+      "summary": "A new “No Claude” software license lets anyone use your code except Anthropic. A newer version could bar other AI labs, too. The post The ‘No Claude’ license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic appeared first on The New Stack .",
+      "published": "2026-12-30T16:42:24Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Vegetables are now half as nutritious than 60 years ago?",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "summary": "Comments",
+      "published": "2026-12-30T16:38:42Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "summary": "Comments",
+      "published": "2026-12-30T16:38:29Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "summary": "Comments",
+      "published": "2026-12-30T16:34:35Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+      "published": "2026-12-30T16:00:00Z",
+      "source": "GitHub Blog"
+    },
+    {
+      "title": "6 Best Tools to Pair with Claude Code",
+      "url": "https://www.docker.com/blog/best-tools-claude-code/",
+      "summary": "Six tools that make Claude Code safer and more effective, with install commands: Docker Sandboxes, Context7, LSP plugins, Playwright MCP, gh, and ccusage.",
+      "published": "2026-12-30T16:00:00Z",
+      "source": "Docker Blog"
+    },
+    {
+      "title": "In 2027, more AI will run on your laptop",
+      "url": "https://thenewstack.io/ai-models-predictions-2027/",
+      "summary": "While proprietary AI models continue to push the frontier forward, the more interesting story of 2026 was that open-weight models The post In 2027, more AI will run on your laptop appeared first on The New Stack .",
+      "published": "2026-12-30T16:00:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Why the most successful software factories in 2027 will be dim",
+      "url": "https://thenewstack.io/dim-software-factories-2027/",
+      "summary": "Much of the conversation around AI-assisted software development this year centered on how much work coding agents could take on. The post Why the most successful software factories in 2027 will be dim appeared first on The New Stack .",
+      "published": "2026-12-30T15:30:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Best of 2026: GitHub Hit by Widespread Outage, Halting Work for Global Developers",
+      "url": "https://devops.com/best-of-2026-github-hit-by-widespread-outage-halting-work-for-global-developers",
+      "summary": "Editor’s note: Originally published August 17, 2026, this was one of DevOps.com’s most-read stories of the year. A major technical outage struck GitHub on Monday morning, disrupting workflows for millions of developers worldwide for several hours as critical services, automated testing pipelines, and artificial intelligence (AI) coding tools suffered high error rates. The hosting platform […]",
+      "published": "2026-12-30T14:00:00Z",
+      "source": "DevOps.com"
+    },
+    {
+      "title": "Google says Gemini 4 code was stolen. It hasn’t said whether the weights were, too.",
+      "url": "https://thenewstack.io/google-gemini-code-theft/",
+      "summary": "Twas the night before Christmas. No, really it was! When somewhere at Google, security went wildly wrong. There may not The post Google says Gemini 4 code was stolen. It hasn’t said whether the weights were, too. appeared first on The New Stack .",
+      "published": "2026-12-30T13:30:00Z",
+      "source": "The New Stack"
+    },
+    {
+      "title": "Why I love Julia",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "summary": "Comments",
+      "published": "2026-12-30T09:22:20Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Oooops they did it again [video]",
+      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+      "summary": "Comments",
+      "published": "2026-12-30T00:04:58Z",
       "source": "Hacker News"
     },
     {
@@ -51,38 +247,17 @@
       "source": "The New Stack"
     },
     {
-      "title": "Why is everyone making the same game?",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "title": "Transforming Fanfiction: Enriched Metadata for Fanfiction about Greek Myth [pdf]",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/690/files/6b32469b244bb.pdf",
       "summary": "Comments",
-      "published": "2026-12-29T22:09:08Z",
+      "published": "2026-12-29T21:38:24Z",
       "source": "Hacker News"
     },
     {
-      "title": "String operations are evil",
-      "url": "https://boppreh.com/strings",
+      "title": "Dark Magic with Matrix",
+      "url": "https://www.nijho.lt/post/dark-magic-with-matrix/",
       "summary": "Comments",
-      "published": "2026-12-29T21:29:12Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ask HN: Best short but information dense books?",
-      "url": "https://news.ycombinator.com/item?id=51109767",
-      "summary": "Comments",
-      "published": "2026-12-29T20:50:58Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "summary": "Comments",
-      "published": "2026-12-29T20:17:47Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "summary": "Comments",
-      "published": "2026-12-29T20:01:30Z",
+      "published": "2026-12-29T20:35:44Z",
       "source": "Hacker News"
     },
     {
@@ -91,20 +266,6 @@
       "summary": "Amazon EC2 now allows customers to stamp their organization path onto Amazon Machine Images (AMIs), and use that path in Allowed AMIs to allowlist AMIs from an organization or organizational units (OUs). This makes it easy to enforce AMI governance at scale through a single configuration instead of managing a list of individual account lists. Customers can turn on organization path stamping, and EC2 will add the owning account's…",
       "published": "2026-12-29T19:50:00Z",
       "source": "AWS What's New"
-    },
-    {
-      "title": "We have forgotten that privacy is a means, not a goal [video]",
-      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-      "summary": "Comments",
-      "published": "2026-12-29T19:14:09Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
-      "url": "https://pentester.ca/blog/troomi",
-      "summary": "Comments",
-      "published": "2026-12-29T19:11:52Z",
-      "source": "Hacker News"
     },
     {
       "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
@@ -142,11 +303,11 @@
       "source": "The New Stack"
     },
     {
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "summary": "Comments",
-      "published": "2026-12-29T17:06:32Z",
-      "source": "Hacker News"
+      "title": "Amazon WorkSpaces now supports Identity and Access Management (IAM) roles for WorkSpaces Personal",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal/",
+      "summary": "Amazon WorkSpaces Personal now supports AWS Identity and Access Management (IAM) roles, so a WorkSpace, or every WorkSpace in a directory, can access AWS services without long-term access keys stored on the desktop. Previously, reaching services such as Amazon S3 or Amazon CloudWatch meant creating IAM users and distributing access keys to each desktop. With IAM roles, applications, scripts, and the AWS Command Line Interface (CLI) and…",
+      "published": "2026-12-29T17:10:00Z",
+      "source": "AWS What's New"
     },
     {
       "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
@@ -154,20 +315,6 @@
       "summary": "Amazon Relational Database Service (Amazon RDS) Blue/Green Deployments now support encrypting the green environment with a different AWS Key Management Service (KMS) key than the blue environment. You can use this to encrypt an unencrypted database with an AWS managed key or a customer managed key, or to change an encrypted database from one KMS key to another. Previously, changing the encryption configuration of a production database…",
       "published": "2026-12-29T17:00:13Z",
       "source": "AWS What's New"
-    },
-    {
-      "title": "Europe's Electricity, Live",
-      "url": "https://380kv.eu/",
-      "summary": "Comments",
-      "published": "2026-12-29T16:56:17Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Small, quirky, needy: building language models from scratch [video]",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "summary": "Comments",
-      "published": "2026-12-29T16:30:26Z",
-      "source": "Hacker News"
     },
     {
       "title": "Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it",
@@ -191,39 +338,11 @@
       "source": "The New Stack"
     },
     {
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin",
-      "summary": "Comments",
-      "published": "2026-12-29T15:45:09Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "The next wave of software innovation will come from removing layers",
-      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-      "summary": "Comments",
-      "published": "2026-12-29T15:33:56Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "What comes after the IDE?",
       "url": "https://thenewstack.io/future-ide-coding-agents/",
       "summary": "Two years ago, AI coding tools were still mostly relegated to autocomplete and a chat pane in an IDE like The post What comes after the IDE? appeared first on The New Stack .",
       "published": "2026-12-29T15:30:00Z",
       "source": "The New Stack"
-    },
-    {
-      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-      "url": "https://john-leitch.github.io/win31.html",
-      "summary": "Comments",
-      "published": "2026-12-29T15:16:26Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "summary": "Comments",
-      "published": "2026-12-29T14:16:35Z",
-      "source": "Hacker News"
     },
     {
       "title": "Best of 2026: Google’s Next Coding Agent Could Change How Developers Think About Their Work",
@@ -233,6 +352,13 @@
       "source": "DevOps.com"
     },
     {
+      "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+      "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
+      "summary": "Comments",
+      "published": "2026-12-29T13:00:09Z",
+      "source": "Hacker News"
+    },
+    {
       "title": "Running shared MCP memory for coding agents on Kubernetes: Stateless replicas, lease coordination, and guardrails",
       "url": "https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails/",
       "summary": "Most teams start with AI coding agents the same way: a local markdown file in the repo, or a single-container Model Context Protocol (MCP) server on a laptop. For one engineer on one repo, that’s fine....",
@@ -240,31 +366,17 @@
       "source": "CNCF Blog"
     },
     {
-      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "url": "https://github.com/colombo-77/trapman",
+      "title": "Show HN: Night Photography Planner",
+      "url": "https://starposure.com/",
       "summary": "Comments",
-      "published": "2026-12-29T11:30:35Z",
+      "published": "2026-12-29T11:21:28Z",
       "source": "Hacker News"
     },
     {
-      "title": "Why is it so hard to buy things that work?",
-      "url": "https://danluu.com/nothing-works/",
+      "title": "Cosmic Triangles Open a Window to the Origin of Time (2019)",
+      "url": "https://www.quantamagazine.org/the-origin-of-time-bootstrapped-from-fundamental-symmetries-20191029/",
       "summary": "Comments",
-      "published": "2026-12-29T11:16:11Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "An image diffusion model inside a font",
-      "url": "https://glyphs.maxbridgland.com/",
-      "summary": "Comments",
-      "published": "2026-12-29T06:07:01Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "A £6 radar motion sensor that detects people through a closed door",
-      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
-      "summary": "Comments",
-      "published": "2026-12-29T03:36:59Z",
+      "published": "2026-12-29T10:29:59Z",
       "source": "Hacker News"
     },
     {
@@ -275,17 +387,10 @@
       "source": "The New Stack"
     },
     {
-      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
-      "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+      "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
       "summary": "Comments",
-      "published": "2026-12-28T21:12:02Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Si4825-A10 Broadcast Mechanical Tuning Am/FM/SW Radio Receiver [pdf]",
-      "url": "https://www.skyworksinc.com/-/media/Skyworks/SL/documents/public/data-sheets/Si4825-A10.pdf",
-      "summary": "Comments",
-      "published": "2026-12-28T19:37:21Z",
+      "published": "2026-12-28T22:04:32Z",
       "source": "Hacker News"
     },
     {
@@ -308,13 +413,6 @@
       "summary": "Anthropic’s Claude Code users report Max tier quotas exhausting in under 20 minutes. Explore the \"Cache-22\" of prompt caching, session limits, and why AI coding \"opacity\" is stalling developer workflows.",
       "published": "2026-12-28T18:00:00Z",
       "source": "DevOps.com"
-    },
-    {
-      "title": "The Usefulness of Useless Knowledge",
-      "url": "https://www.ias.edu/ideas/usefulness-useless-knowledge",
-      "summary": "Comments",
-      "published": "2026-12-28T17:44:53Z",
-      "source": "Hacker News"
     },
     {
       "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
@@ -394,13 +492,6 @@
       "source": "DevOps.com"
     },
     {
-      "title": "Ttf.wtf – Lying with Ligatures",
-      "url": "https://ttf.wtf/",
-      "summary": "Comments",
-      "published": "2026-12-27T13:18:52Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "Best of 2026: Anthropic Hits Pause on Claude Agent SDK Billing Change, For Now",
       "url": "https://devops.com/best-of-2026-anthropic-hits-pause-on-claude-agent-sdk-billing-change-for-now",
       "summary": "Anthropic paused its Claude Agent SDK billing overhaul hours before launch. Here's what changed, why, and what IT leaders should track now.",
@@ -429,25 +520,11 @@
       "source": "The New Stack"
     },
     {
-      "title": "Best of 2026: Atlassian Extends AI Reach of Jira Into Agentic Engineering Workflows",
-      "url": "https://devops.com/best-of-2026-atlassian-extends-ai-reach-of-jira-into-agentic-engineering-workflows",
-      "summary": "Editor’s note: Originally published July 15, 2026, this was one of DevOps.com’s most-read stories of the year. Atlassian today extended the scope of tasks that artificial intelligence (AI) can automate directly from its Jira project management software, including assigning work to an AI coding agent. Initially, Jira integration with AI coding tools includes Claude Code […]",
-      "published": "2026-12-25T18:00:00Z",
-      "source": "DevOps.com"
-    },
-    {
       "title": "Earendil, the team behind Pi, thinks coding agents are too lonely",
       "url": "https://thenewstack.io/pi-roam-agent-multiplayer/",
       "summary": "Earendil’s Pi Roam moves the Pi coding agent into a shared workspace with roles for each person. But the public alpha ships without sandboxing. The post Earendil, the team behind Pi, thinks coding agents are too lonely appeared first on The New Stack .",
       "published": "2026-12-25T16:16:42Z",
       "source": "The New Stack"
-    },
-    {
-      "title": "Best of 2026: IBM Bob Takes AI Coding Assistants to the Next Level",
-      "url": "https://devops.com/best-of-2026-ibm-bob-takes-ai-coding-assistants-to-the-next-level",
-      "summary": "IBM Bob goes beyond AI-assisted coding to support the full software development lifecycle — with governance, security, and multi-model orchestration built in.",
-      "published": "2026-12-25T14:00:00Z",
-      "source": "DevOps.com"
     },
     {
       "title": "When can you retire a signing algorithm?",
@@ -597,13 +674,6 @@
       "source": "The New Stack"
     },
     {
-      "title": "Hyrum’s law: When AI coding choices become dependencies",
-      "url": "https://thenewstack.io/inferred-behavior-ai-authored-code/",
-      "summary": "AI coding agents fill gaps in your specifications with their own decisions. Here's how to spot, ratify or override that inferred behavior before users depend on it. The post Hyrum’s law: When AI coding choices become dependencies appeared first on The New Stack .",
-      "published": "2026-12-23T14:30:00Z",
-      "source": "The New Stack"
-    },
-    {
       "title": "Remediating CVEs across the stack",
       "url": "https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/",
       "summary": "Back-to-back CVE announcements bring a stack of work: identify affected components, test the fixes, track upstream releases, and get patches into production. When the vulnerabilities affect different layers of your Kubernetes environments, each update comes with...",
@@ -646,13 +716,6 @@
       "source": "AWS What's New"
     },
     {
-      "title": "Google monitored 30 million AI coding agent actions — here’s what it caught",
-      "url": "https://thenewstack.io/deepmind-security-oversight-agent/",
-      "summary": "Google’s security oversight agent cut successful attacks by 75% compared with an AI-only monitor in adversarial testing. While cleaning up The post Google monitored 30 million AI coding agent actions — here’s what it caught appeared first on The New Stack .",
-      "published": "2026-12-22T18:33:41Z",
-      "source": "The New Stack"
-    },
-    {
       "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
       "url": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
       "summary": "A seccomp profile restricts which system calls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, the same way it pulls its container images. With the alpha SecurityProfileOCI feature gate enabled, you set the type of the seccompProfile to OCI and point oci.ref at a profile that you published to a registry. The container runtime merges the pulled profile with a base profile on the node, so…",
@@ -674,20 +737,6 @@
       "source": "AWS What's New"
     },
     {
-      "title": "Replit’s AI agents cut billing writes by 77% — but a 5-cent error could have slipped through",
-      "url": "https://thenewstack.io/replit-billing-agent-swarms/",
-      "summary": "If you have enough credits in your Replit account to run an AI agent for five minutes, running 10 agents The post Replit’s AI agents cut billing writes by 77% — but a 5-cent error could have slipped through appeared first on The New Stack .",
-      "published": "2026-12-22T17:48:03Z",
-      "source": "The New Stack"
-    },
-    {
-      "title": "Claude Code broke out last Christmas. Here are 7 other coding agents to try going into 2027",
-      "url": "https://thenewstack.io/claude-code-antigravity-codex-open-source/",
-      "summary": "Codex, Antigravity and Grok Build are the big names, and four more are open source. In one new study, the same model cost less than half as much in Pi as it did in Claude Code. The post Claude Code broke out last Christmas. Here are 7 other coding agents to try going into 2027 appeared first on The New Stack .",
-      "published": "2026-12-22T17:13:30Z",
-      "source": "The New Stack"
-    },
-    {
       "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
       "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
       "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
@@ -707,13 +756,6 @@
       "summary": "In March, I told a colleague: \"We won't give AI write access to our GitHub repos. Full stop.\" Now, in December, my team of agents pushes signed commits to my repos every day, and my part is mostly decisions. I changed my mind. In March, the only way I knew to keep an agent in...",
       "published": "2026-12-22T17:00:00Z",
       "source": "Docker Blog"
-    },
-    {
-      "title": "What I expect from enterprise AI in 2027",
-      "url": "https://thenewstack.io/enterprise-ai-shifts-2027/",
-      "summary": "I can’t tell you which AI model your company will use by the end of 2027. I doubt anyone can. The post What I expect from enterprise AI in 2027 appeared first on The New Stack .",
-      "published": "2026-12-22T16:30:00Z",
-      "source": "The New Stack"
     },
     {
       "title": "What if your data analytics agent can learn in between requests?",
@@ -756,20 +798,6 @@
       "summary": "Amazon Elastic Compute Cloud (Amazon EC2) C8gd instances with up to 11.4 TB of local NVMe-based SSD block-level storage are now available in Europe (Paris) Region. These instances are powered by AWS Graviton4 processors, delivering up to 30% better performance over Graviton3-based instances. They have up to 40% higher performance for I/O intensive database workloads, and up to 20% faster query results for I/O intensive real-time data…",
       "published": "2026-12-22T15:34:00Z",
       "source": "AWS What's New"
-    },
-    {
-      "title": "The kill switch that AI forgot: refactoring an agent that kept retrying after it should have stopped",
-      "url": "https://thenewstack.io/ai-agent-kill-switch/",
-      "summary": "AI-assisted development often produces retry logic that looks resilient on the surface while quietly bypassing the limits meant to control The post The kill switch that AI forgot: refactoring an agent that kept retrying after it should have stopped appeared first on The New Stack .",
-      "published": "2026-12-22T15:30:00Z",
-      "source": "The New Stack"
-    },
-    {
-      "title": "Your AI agents don’t know about the hidden data debt of an acquisition",
-      "url": "https://thenewstack.io/acquisition-data-debt-ai/",
-      "summary": "Buy a company, and you buy its data. All of it. The customers it serves, the prospects it never contacted, The post Your AI agents don’t know about the hidden data debt of an acquisition appeared first on The New Stack .",
-      "published": "2026-12-22T14:30:00Z",
-      "source": "The New Stack"
     },
     {
       "title": "KubeCon + CloudNativeCon North America 2026: Observability notes from a 13,000-Kilometer journey to Salt Lake City",
@@ -877,20 +905,6 @@
       "source": "Kubernetes Blog"
     },
     {
-      "title": "Amazon Connect Customer now supports four new locales for agentic voice experiences",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/",
-      "summary": "Amazon Connect Customer now supports four new locales for agentic voice, with 18 new natural-sounding voices across Catalan (ca-ES), Basque (eu-ES), Galician (gl-ES), and Cantonese (zh-HK). With this launch, you can deliver natural, human-like voice AI experiences to a broader range of customers across more regions and languages. To learn about Amazon Connect Customer’s agentic self-service capabilities and how to deliver voice AI…",
-      "published": "2026-12-21T18:30:00Z",
-      "source": "AWS What's New"
-    },
-    {
-      "title": "Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes",
-      "url": "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/",
-      "summary": "Platform teams know how to run stateless microservices and long-lived stateful databases on Kubernetes. Autonomous AI agents behave like neither. An AI agent, whether a coding assistant, a research workflow, or a stateful Model Context Protocol...",
-      "published": "2026-12-21T17:59:47Z",
-      "source": "CNCF Blog"
-    },
-    {
       "title": "Highlights from Git 2.98",
       "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
       "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
@@ -898,16 +912,16 @@
       "source": "GitHub Blog"
     },
     {
-      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
-      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
-      "summary": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog . If you’re reading this on the website and you’d like to receive the email version, you can subscribe here . aside_block <ListValue: [StructValue([('title', 'Get…",
+      "title": "What’s new in AI infrastructure and orchestration in December",
+      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
+      "summary": "In the final weeks of the year, the pace of Google Cloud’s AI infrastructure and orchestration news didn’t slow down one bit. Whether it was launching a million reinforcement learning sandboxes in under 28 seconds, scaling GKE clusters to 5,000 nodes on demand, or tightening agent governance, observability, and controls across the stack, we showed you concrete and actionable ways to implement AI workloads that deliver the performance…",
       "published": "2026-12-21T17:00:00Z",
       "source": "Google Cloud Blog"
     },
     {
-      "title": "What’s new in AI infrastructure and orchestration in December",
-      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
-      "summary": "In the final weeks of the year, the pace of Google Cloud’s AI infrastructure and orchestration news didn’t slow down one bit. Whether it was launching a million reinforcement learning sandboxes in under 28 seconds, scaling GKE clusters to 5,000 nodes on demand, or tightening agent governance, observability, and controls across the stack, we showed you concrete and actionable ways to implement AI workloads that deliver the performance…",
+      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+      "summary": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog . If you’re reading this on the website and you’d like to receive the email version, you can subscribe here . aside_block <ListValue: [StructValue([('title', 'Get…",
       "published": "2026-12-21T17:00:00Z",
       "source": "Google Cloud Blog"
     },
@@ -1010,16 +1024,16 @@
       "source": "Microsoft Azure Blog"
     },
     {
-      "title": "What’s new with Google Cloud",
-      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
-      "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources . aside_block <ListValue: []> Dec 14 - Dec 18 Developers and architects can now connect a…",
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Generative media: Nano Banana 3, Veo 3.1, Gemini Omni 1.2 Flash, Lyria 3 Pro, and…",
       "published": "2026-12-18T17:00:00Z",
       "source": "Google Cloud Blog"
     },
     {
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Generative media: Nano Banana 3, Veo 3.1, Gemini Omni 1.2 Flash, Lyria 3 Pro, and…",
+      "title": "What’s new with Google Cloud",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources . aside_block <ListValue: []> Dec 14 - Dec 18 Developers and architects can now connect a…",
       "published": "2026-12-18T17:00:00Z",
       "source": "Google Cloud Blog"
     },
@@ -1036,20 +1050,6 @@
       "summary": "Public sector IT leaders face a familiar pitfall: feeling locked into massive, complex software bundles. For state, local, education, and federal agencies bound by rigid procurement cycles, looming renewals bring rising costs, inflexible licensing, and the challenge of untangling deeply embedded legacy systems. Driving value in the agentic era requires more than just layering new tools on top of old processes; it requires rethinking…",
       "published": "2026-12-18T17:00:00Z",
       "source": "Google Cloud Blog"
-    },
-    {
-      "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
-      "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
-      "summary": "Today, we’re introducing the Looker plugin for the Data agent in ChatGPT Work . The plugin connects ChatGPT Work directly to the Looker semantic layer, so your teams can ask business questions in plain language and build interactive charts and dashboards from governed enterprise data. Because Looker compiles every query using LookML , its semantic modeling language, answers stay grounded in consistent metric definitions while enforcing…",
-      "published": "2026-12-18T17:00:00Z",
-      "source": "Google Cloud Blog"
-    },
-    {
-      "title": "What we shipped on Docker Hub in 2026",
-      "url": "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/",
-      "summary": "Docker Hub is the world's largest container registry, serving more than 20 billion pulls a month. It is the default upstream source for teams building with containers, including those running production environments from their own registries. In 2026, coding agents got really good at building software. They can now make many of the decisions developers...",
-      "published": "2026-12-18T17:00:00Z",
-      "source": "Docker Blog"
     }
   ],
   "sources": [
